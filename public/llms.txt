@@ -1,0 +1,42 @@
+# Vitops
+
+> Vitops manages the cloud software small businesses run on and handles their digital marketing, from one team and one monthly bill. Based in Ottawa, Ontario. Serves small businesses across Ontario and Canada. Cloud software only: no hardware, networks or on-site visits.
+
+Vitops is the trade name of Monad Media Inc.
+
+## Managed software
+- [Managed software](https://vitops.ca/managed-software): choose, set up, connect and manage cloud software
+- [Software selection and setup](https://vitops.ca/software-selection-setup)
+- [Connected software](https://vitops.ca/connected-software)
+- [Joining and leaving](https://vitops.ca/joining-and-leaving): accounts for new staff and leavers
+- [Licences and cost control](https://vitops.ca/licences-cost-control)
+- [Backup and security](https://vitops.ca/backup-security)
+- [Support and vendor management](https://vitops.ca/support-vendor-management)
+- [AI for small business](https://vitops.ca/ai)
+- [Business Health Dashboard](https://vitops.ca/dashboard)
+
+## Software we set up
+- [CRM](https://vitops.ca/software-crm)
+- [Quotes, invoices and payments](https://vitops.ca/software-invoicing)
+- [HR systems](https://vitops.ca/software-hr)
+- [Communication](https://vitops.ca/software-communication)
+- [Productivity suites](https://vitops.ca/software-productivity)
+- [Bookkeeping and payroll](https://vitops.ca/software-bookkeeping-payroll)
+- [Job and project tracking](https://vitops.ca/software-job-tracking)
+
+## Digital marketing
+- [Digital marketing](https://vitops.ca/digital-marketing)
+- [Websites](https://vitops.ca/websites)
+- [Ads](https://vitops.ca/ads)
+- [SEO and AI search](https://vitops.ca/seo-ai-search)
+- [Business profiles](https://vitops.ca/business-profiles)
+- [Social media](https://vitops.ca/social-media)
+- [Reviews and email](https://vitops.ca/reviews-email)
+
+## Company
+- [Pricing](https://vitops.ca/pricing)
+- [Cost estimator](https://vitops.ca/estimate)
+- [Industries](https://vitops.ca/industries)
+- [Ontario technology funding](https://vitops.ca/funding)
+- [About](https://vitops.ca/about)
+- [Contact](https://vitops.ca/contact)
