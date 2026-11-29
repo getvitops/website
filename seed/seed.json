@@ -4066,7 +4066,7 @@
               "cta_label": "Send us a note",
               "cta_href": "#form",
               "secondary_label": "Call 613-518-7984",
-              "secondary_href": "tel:6135187984",
+              "secondary_href": "tel:+16135187984",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -4089,12 +4089,12 @@
                     {
                       "_key": "i902",
                       "title": "Phone",
-                      "body": "613-518-7984. Goes straight to a partner."
+                      "body": "[613-518-7984](tel:+16135187984). Goes straight to a partner."
                     },
                     {
                       "_key": "i903",
                       "title": "Email",
-                      "body": "hi@vitops.ca. We reply the same or next business day."
+                      "body": "[hi@vitops.ca](mailto:hi@vitops.ca). We reply the same or next business day."
                     },
                     {
                       "_key": "i904",
@@ -4104,7 +4104,7 @@
                     {
                       "_key": "i905",
                       "title": "Where we work",
-                      "body": "Ottawa, Ontario. Across Ontario, and the rest of Canada remotely."
+                      "body": "Ottawa, Ontario. Across Ontario and the rest of Canada remotely."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -4154,7 +4154,7 @@
                     },
                     {
                       "_key": "f911",
-                      "label": "Want a free review? Pick what we should look at",
+                      "label": "Want a free website or marketing review? Pick what to look at",
                       "name": "topics",
                       "type": "checkboxes",
                       "required": false,

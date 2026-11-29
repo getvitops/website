@@ -86,7 +86,8 @@ const pageCtx = createPublicPageContext({
   pageTitle: seo?.ogTitle ?? title ?? siteTitle,
   description: seo?.description || description || siteDescription,
   canonical: seo?.canonical || `${origin}${path === '/' ? '/' : path}`,
-  image: seo?.ogImage ?? image,
+  // Pages with no share image of their own use the site default (public/og-default.png, 1200x630).
+  image: seo?.ogImage ?? image ?? `${origin}/og-default.png`,
   siteName: siteTitle,
   ...(entry ? { content: { collection: 'pages', id: (entry.data as Record<string, unknown>).id as string, slug: (entry.data as Record<string, unknown>).slug as string } } : {}),
 });
