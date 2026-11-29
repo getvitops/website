@@ -4,7 +4,7 @@
 //
 //   local dev:  vp exec node scripts/apply-seo.mjs --url=http://localhost:4321
 //   deployed:   vp exec node scripts/apply-seo.mjs --url=https://... --token=<API token>
-// Add --dry-run to list what would be written.
+// Add --dry-run to list what would be written, --wait to poll until the server is up.
 import { readFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
@@ -12,10 +12,23 @@ const flag = (n) => args.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 
 const url = (flag('url') ?? 'http://localhost:4321').replace(/\/$/, '');
 const token = flag('token');
 const dry = args.includes('--dry-run');
+const wait = args.includes('--wait'); // poll until the dev server answers (CI)
 const seo = JSON.parse(readFileSync(new URL('../seed/seo.json', import.meta.url), 'utf8'));
 
 // The layout appends the separator and site title, so store the title without " | Vitops".
 const bare = (t) => t.replace(/ \| Vitops$/, '');
+if (wait) {
+  for (let i = 0; i < 60; i++) {
+    try {
+      if (
+        (await fetch(`${url}/_emdash/api/auth/dev-bypass?redirect=/`, { redirect: 'manual' }))
+          .status < 500
+      )
+        break;
+    } catch {}
+    await new Promise((r) => setTimeout(r, 2000));
+  }
+}
 const headers = { 'content-type': 'application/json', 'x-emdash-request': '1' };
 if (token) headers.authorization = `Bearer ${token}`;
 else if (/^https?:\/\/localhost/.test(url)) {

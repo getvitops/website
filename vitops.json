@@ -482,7 +482,7 @@
         "url": "https://vitops.ca"
       },
       "dev": {
-        "url": "https://vitops-ca-v2-dev.monadmedia.workers.dev",
+        "url": "https://vitops-ca-v2-dev.getvitops.workers.dev",
         "robots": "noindex,nofollow"
       }
     },
