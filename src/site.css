@@ -590,3 +590,19 @@ a.link:hover {
   color: var(--vt-subnav-dot);
   font-weight: 600;
 }
+
+/* ── Pricing cards ─────────────────────────────────────────────────────────────────────
+   The mocks left-align a plan (name, price, button), show the price larger, and mark the featured plan
+   with a brand-coloured edge rather than by scaling it. */
+.pricing-card .pricing-card__header,
+.pricing-card .pricing-card__price,
+.pricing-card .pricing-card__cta {
+  text-align: start;
+}
+.pricing-card .pricing-card__price {
+  font-size: var(--text-3xl);
+}
+.pricing-card.pricing-card--featured {
+  scale: 1;
+  border-color: var(--color-pine-400);
+}
