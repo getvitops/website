@@ -46,6 +46,10 @@ if (!db) {
   process.exit(1);
 }
 
+// PULL_CONTENT_DB: export from this remote database (name or id) instead of the one in
+// wrangler.jsonc. The dev deploy sets it to the dev D1, whose content is the truth for dev.
+const remote = process.env.PULL_CONTENT_DB || db;
+
 const dump = '.vitops/content.sql';
 mkdirSync('.vitops', { recursive: true });
 
@@ -55,7 +59,7 @@ const wrangler = (args) =>
 const exported = wrangler([
   'd1',
   'export',
-  db,
+  remote,
   '--remote',
   '--output',
   dump,
@@ -65,12 +69,12 @@ if (exported.status !== 0) {
   const text = `${exported.stdout}\n${exported.stderr}`;
   if (/not found|does not exist|no such database|couldn'?t find|could not find|7404/i.test(text)) {
     console.warn(
-      `pull-content: remote database "${db}" does not exist yet (first deploy?) — ` +
+      `pull-content: remote database "${remote}" does not exist yet (first deploy?) — ` +
         'prerendering from the seed.',
     );
     process.exit(0);
   }
-  console.error(`pull-content: could not export "${db}" from production:\n${text}`);
+  console.error(`pull-content: could not export "${remote}":\n${text}`);
   console.error('Refusing to build — prerendering now would publish an empty site.');
   process.exit(1);
 }
@@ -80,4 +84,4 @@ rmSync('.wrangler/state/v3/d1', { recursive: true, force: true });
 execFileSync('wrangler', ['d1', 'execute', db, '--local', '--file', dump, '--yes'], {
   stdio: 'inherit',
 });
-console.log(`pull-content: loaded production "${db}" into the local build database.`);
+console.log(`pull-content: loaded "${remote}" into the local build database.`);

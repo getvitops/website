@@ -60,8 +60,11 @@ jobs:
             echo "::notice::vitops.json has no site.environments.dev.url; block images will render without a srcset."
           fi
 
+      # The dev database is the truth for dev content (pages, SEO, menus), so prerender from it.
       - name: Pull content for prerender
         run: pnpm run pull-content
+        env:
+          PULL_CONTENT_DB: ${{ secrets.DEV_D1_ID }}
 
       - name: Prepare local database for prerender
         run: |
@@ -72,16 +75,6 @@ jobs:
             sleep 5
           done
           exit 1
-
-      # The seed format cannot carry per-page titles and descriptions (seed/seo.json), so write them
-      # into the local database the build prerenders from. Port 4321 is astro's default.
-      - name: Apply page titles and descriptions
-        run: |
-          pnpm exec astro dev &
-          node scripts/apply-seo.mjs --url=http://localhost:4321 --wait
-          status=$?
-          pnpm exec astro dev stop || true
-          exit $status
 
       - name: Build
         run: pnpm run build && node scripts/build-dev-wrangler.mjs
