@@ -9,7 +9,8 @@
 /managed-it /managed-software 301
 /business-software /software-selection-setup 301
 
-# Old managed IT services section
+# Old managed IT services section. No catch-all here: a splat rule outranked the exact rules below on
+# the Workers static assets platform, and these seven are every old page.
 /managed-it-services /managed-software 301
 /managed-it-services/bookkeeping-payroll-software /software-bookkeeping-payroll 301
 /managed-it-services/communication-software /software-communication 301
@@ -18,7 +19,6 @@
 /managed-it-services/invoicing-software /software-invoicing 301
 /managed-it-services/job-tracking-software /software-job-tracking 301
 /managed-it-services/productivity-software /software-productivity 301
-/managed-it-services/* /managed-software 301
 
 # Old per-industry pages: the new site has one industries page
 /industries/* /industries 301
