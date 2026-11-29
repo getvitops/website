@@ -495,3 +495,98 @@ a.link {
 a.link:hover {
   text-decoration: underline;
 }
+
+/* ── Service rows ──────────────────────────────────────────────────────────────────────
+   A one-column `vitops_cards` with `className: vt-rows` and a `href` per card: title, description and
+   link on one line, a rule between rows. Composed from the cards block; no site-specific block. */
+.vt-rows {
+  gap: 0;
+}
+.vt-rows > .card {
+  display: grid;
+  grid-template-rows: none;
+  grid-row: auto;
+  grid-template-columns: 15rem minmax(0, 1fr) 17rem;
+  align-items: center;
+  gap: 0.5rem 2rem;
+  padding-block: 1.25rem;
+  padding-inline: 0;
+  border: 0;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+}
+.vt-rows > .card:first-child {
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+}
+.vt-rows > .card > * {
+  margin: 0;
+}
+.vt-rows > .card p {
+  color: var(--color-text-neutral-muted, inherit);
+}
+.vt-rows > .card > a {
+  justify-self: end;
+  text-align: end;
+}
+@media (max-width: 48rem) {
+  .vt-rows > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Four steps as two-by-two cards (the mocks), from `steps--cards` plus `vt-steps-2up` on the block. */
+.steps.vt-steps-2up {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.steps.vt-steps-2up > .steps__item {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-inline-size: 18rem;
+}
+.steps.vt-steps-2up .steps__item::after {
+  display: none;
+}
+
+/* ── Sub-navigation bar ────────────────────────────────────────────────────────────────
+   A `vitops_widgetArea` at the top of a page whose widget is one paragraph: the page name in bold, then
+   links; the last link sits at the far end. Edited under Widgets in the admin. */
+.vt-subnav {
+  --vt-subnav-dot: var(--color-pine-400);
+  font-size: var(--text-s);
+}
+.section:has(.vt-subnav) {
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-subnav--amber {
+  --vt-subnav-dot: var(--color-amber-300);
+}
+.vt-subnav p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.75rem;
+  margin: 0;
+}
+.vt-subnav strong::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--vt-subnav-dot);
+}
+.vt-subnav a {
+  color: var(--color-text-neutral-muted, inherit);
+  text-decoration: none;
+}
+.vt-subnav a:hover {
+  color: inherit;
+}
+.vt-subnav a:last-child {
+  margin-inline-start: auto;
+  color: var(--vt-subnav-dot);
+  font-weight: 600;
+}

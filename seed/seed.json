@@ -787,7 +787,7 @@
               "_version": 1,
               "_key": "h22",
               "kicker": "What we do",
-              "heading": "Two services. One team.",
+              "heading": "Software and marketing from one team.",
               "level": "2",
               "sub": "Choose one service or both.",
               "anchor": "services",
@@ -1324,7 +1324,7 @@
               "_version": 1,
               "_key": "abo21-sec27",
               "width": "spotlight",
-              "heading": "Four promises we keep.",
+              "heading": "What we promise.",
               "level": "2",
               "body": [
                 {
@@ -3092,6 +3092,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "h103",
               "kicker": "Managed software for Ontario businesses",
@@ -3176,7 +3193,7 @@
               "_version": 1,
               "_key": "h119",
               "layout": "stack",
-              "heading": "Four steps in the right order.",
+              "heading": "The order we work in.",
               "width": "spotlight",
               "kicker": "What we do",
               "sub": "Connecting tools you don’t need, or adding AI to messy data, just creates more work later. So we go one step at a time.",
@@ -3206,16 +3223,18 @@
                       "title": "Run it day to day",
                       "text": "As you hire, accounts and licences are set up the same way every time. Growth doesn’t create a mess. We also keep licences in check and help your team when something goes wrong."
                     }
-                  ]
+                  ],
+                  "className": "steps--cards steps--animated vt-steps-2up"
                 }
-              ]
+              ],
+              "anchor": "how"
             },
             {
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h128",
               "layout": "stack",
-              "heading": "Seven services. One team.",
+              "heading": "What we look after.",
               "width": "spotlight",
               "kicker": "Software services",
               "sub": "Each service has its own page with more detail.",
@@ -3223,47 +3242,62 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "c120",
-                  "columns": "3",
+                  "columns": "1",
                   "cards": [
                     {
                       "_key": "i121",
                       "title": "Software selection and setup",
-                      "body": "We help you choose the right tools, move your data and set everything up, with your next stage of growth in mind."
+                      "body": "We help you choose the right tools, move your data and set everything up, with your next stage of growth in mind.",
+                      "href": "/software-selection-setup",
+                      "linkLabel": "Explore selection and setup"
                     },
                     {
                       "_key": "i122",
                       "title": "Connected software",
-                      "body": "Your tools share information automatically. Nobody types the same thing twice."
+                      "body": "Your tools share information automatically. Nobody types the same thing twice.",
+                      "href": "/connected-software",
+                      "linkLabel": "Explore connected software"
                     },
                     {
                       "_key": "i123",
                       "title": "Joining and leaving",
-                      "body": "New staff get the right access on day one. People who leave lose it the same day."
+                      "body": "New staff get the right access on day one. People who leave lose it the same day.",
+                      "href": "/joining-and-leaving",
+                      "linkLabel": "Explore joining and leaving"
                     },
                     {
                       "_key": "i124",
                       "title": "Licences and cost control",
-                      "body": "We track who uses what and cut licences you don’t need. You only pay for what you use."
+                      "body": "We track who uses what and cut licences you don’t need. You only pay for what you use.",
+                      "href": "/licences-cost-control",
+                      "linkLabel": "Explore cost control"
                     },
                     {
                       "_key": "i125",
                       "title": "Backup and security",
-                      "body": "2-step login on every account, plus backup you control for your email and files."
+                      "body": "2-step login on every account, plus backup you control for your email and files.",
+                      "href": "/backup-security",
+                      "linkLabel": "Explore backup and security"
                     },
                     {
                       "_key": "i126",
                       "title": "Support and vendor management",
-                      "body": "One number to call. We fix most problems ourselves and deal with your vendors for the rest."
+                      "body": "One number to call. We fix most problems ourselves and deal with your vendors for the rest.",
+                      "href": "/support-vendor-management",
+                      "linkLabel": "Explore support"
                     },
                     {
                       "_key": "i127",
                       "title": "AI where it helps",
-                      "body": "We add AI to repeated tasks where it saves real time, with the right permissions set up first."
+                      "body": "We add AI to repeated tasks where it saves real time, with the right permissions set up first.",
+                      "href": "/ai",
+                      "linkLabel": "Explore AI"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-rows"
                 }
-              ]
+              ],
+              "anchor": "services"
             },
             {
               "_type": "vitops_section",
@@ -3532,6 +3566,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "h166",
               "kicker": "Digital marketing for Ontario businesses",
@@ -3617,7 +3668,7 @@
               "_version": 1,
               "_key": "h187",
               "layout": "stack",
-              "heading": "Six services. One team.",
+              "heading": "What we handle.",
               "width": "spotlight",
               "kicker": "What we do",
               "sub": "Pick the ones you need, or let us handle all of them.",
@@ -3625,40 +3676,52 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "c177",
-                  "columns": "3",
+                  "columns": "1",
                   "cards": [
                     {
                       "_key": "i178",
                       "title": "Websites",
-                      "body": "Fast, modern websites that work well on phones and make it easy to contact you. We host it, update it and keep it secure."
+                      "body": "Fast, modern websites that work well on phones and make it easy to contact you. We host it, update it and keep it secure.",
+                      "href": "/websites",
+                      "linkLabel": "Explore websites"
                     },
                     {
                       "_key": "i179",
                       "title": "Ads",
-                      "body": "Ads on Google, Facebook and Instagram, shown to people near you. We check them every month and move your budget to what works."
+                      "body": "Ads on Google, Facebook and Instagram, shown to people near you. We check them every month and move your budget to what works.",
+                      "href": "/ads",
+                      "linkLabel": "Explore ads"
                     },
                     {
                       "_key": "i180",
                       "title": "SEO and AI search",
-                      "body": "Show up when people search on Google or ask AI tools like ChatGPT who to call. We set up your site so both can understand your business."
+                      "body": "Show up when people search on Google or ask AI tools like ChatGPT who to call. We set up your site so both can understand your business.",
+                      "href": "/seo-ai-search",
+                      "linkLabel": "Explore SEO and AI search"
                     },
                     {
                       "_key": "i181",
                       "title": "Business profiles",
-                      "body": "Your Google, Bing and Apple listings kept accurate, with the right hours, photos and contact details."
+                      "body": "Your Google, Bing and Apple listings kept accurate, with the right hours, photos and contact details.",
+                      "href": "/business-profiles",
+                      "linkLabel": "Explore business profiles"
                     },
                     {
                       "_key": "i182",
                       "title": "Social media",
-                      "body": "Regular posts that match your brand, on the platforms your customers use. You stay visible without spending your evenings on it."
+                      "body": "Regular posts that match your brand, on the platforms your customers use. You stay visible without spending your evenings on it.",
+                      "href": "/social-media",
+                      "linkLabel": "Explore social media"
                     },
                     {
                       "_key": "i183",
                       "title": "Reviews and email campaigns",
-                      "body": "A regular newsletter keeps past customers in the loop, and a sign-up form on your website grows your list. A review request also goes out after every payment."
+                      "body": "A regular newsletter keeps past customers in the loop, and a sign-up form on your website grows your list. A review request also goes out after every payment.",
+                      "href": "/reviews-email",
+                      "linkLabel": "Explore reviews and email"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-rows"
                 },
                 {
                   "_type": "block",
@@ -3681,7 +3744,8 @@
                   "href": "/pricing",
                   "variant": "link"
                 }
-              ]
+              ],
+              "anchor": "services"
             },
             {
               "_type": "vitops_section",
@@ -4050,7 +4114,8 @@
                   ],
                   "className": "fade-in slide-up animate-view"
                 }
-              ]
+              ],
+              "anchor": "faq"
             }
           ]
         }
@@ -5757,7 +5822,7 @@
               "_version": 1,
               "_key": "sec1104",
               "width": "spotlight",
-              "heading": "Three programs worth knowing.",
+              "heading": "The programs worth knowing.",
               "level": "2",
               "body": [
                 {
@@ -7079,6 +7144,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-dashboard",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "das48-hero1",
               "width": "spotlight",
@@ -7216,14 +7298,15 @@
               ],
               "kicker": "How it works",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "how"
             },
             {
               "_type": "vitops_section",
               "_version": 1,
               "_key": "das48-sec25",
               "width": "spotlight",
-              "heading": "Three things at a glance.",
+              "heading": "What the dashboard shows.",
               "level": "2",
               "body": [
                 {
@@ -7256,7 +7339,8 @@
               "kicker": "What your dashboard shows you",
               "sub": "Each number on the sample dashboard at the top of this page matches one of these.",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "shows"
             },
             {
               "_type": "vitops_section",
@@ -7628,7 +7712,8 @@
               ],
               "kicker": "Questions",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "faq"
             }
           ]
         }
@@ -12265,7 +12350,7 @@
               "_version": 1,
               "_key": "prd24-sec6",
               "width": "spotlight",
-              "heading": "Three good options. We’ll help you pick.",
+              "heading": "We help you pick the right suite.",
               "level": "2",
               "body": [
                 {
@@ -12750,7 +12835,7 @@
               "_version": 1,
               "_key": "bkp25-sec7",
               "width": "spotlight",
-              "heading": "Two for your books. Two for payroll.",
+              "heading": "The tools for books and payroll.",
               "level": "2",
               "body": [
                 {
@@ -14530,6 +14615,219 @@
                   "name": "company",
                   "type": "text",
                   "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "subnav-software",
+      "label": "Sub-navigation: software pages",
+      "description": "A slim link bar at the top of the page (Widgets in the admin).",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "subnav-software-p",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-m0",
+                  "href": "#how"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-m1",
+                  "href": "#services"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-m2",
+                  "href": "/dashboard"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-m3",
+                  "href": "#contact"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-t",
+                  "text": "Managed software",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-s0",
+                  "text": "How we work",
+                  "marks": ["subnav-software-m0"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-s1",
+                  "text": "What we look after",
+                  "marks": ["subnav-software-m1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-s2",
+                  "text": "Dashboard",
+                  "marks": ["subnav-software-m2"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-s3",
+                  "text": "Get a free review ›",
+                  "marks": ["subnav-software-m3"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "subnav-marketing",
+      "label": "Sub-navigation: marketing pages",
+      "description": "A slim link bar at the top of the page (Widgets in the admin).",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "subnav-marketing-p",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-m0",
+                  "href": "#services"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-m1",
+                  "href": "/dashboard"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-m2",
+                  "href": "#faq"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-m3",
+                  "href": "#contact"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-t",
+                  "text": "Digital marketing",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-s0",
+                  "text": "What we handle",
+                  "marks": ["subnav-marketing-m0"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-s1",
+                  "text": "Dashboard",
+                  "marks": ["subnav-marketing-m1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-s2",
+                  "text": "FAQ",
+                  "marks": ["subnav-marketing-m2"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-s3",
+                  "text": "Get a free review ›",
+                  "marks": ["subnav-marketing-m3"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "subnav-dashboard",
+      "label": "Sub-navigation: dashboard",
+      "description": "A slim link bar at the top of the page (Widgets in the admin).",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "subnav-dashboard-p",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "subnav-dashboard-m0",
+                  "href": "#how"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-dashboard-m1",
+                  "href": "#shows"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-dashboard-m2",
+                  "href": "#faq"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-dashboard-m3",
+                  "href": "/contact"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "subnav-dashboard-t",
+                  "text": "Business Health Dashboard",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-dashboard-s0",
+                  "text": "How it works",
+                  "marks": ["subnav-dashboard-m0"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-dashboard-s1",
+                  "text": "What it shows",
+                  "marks": ["subnav-dashboard-m1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-dashboard-s2",
+                  "text": "FAQ",
+                  "marks": ["subnav-dashboard-m2"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-dashboard-s3",
+                  "text": "See your own numbers ›",
+                  "marks": ["subnav-dashboard-m3"]
                 }
               ]
             }
