@@ -1,0 +1,122 @@
+{
+  "managed-software": {
+    "title": "Business Software Management in Ottawa",
+    "description": "We choose, set up and manage the cloud software your business runs on. Microsoft 365, Google Workspace, Zoho and QuickBooks. Ottawa and all of Ontario."
+  },
+  "digital-marketing": {
+    "title": "Digital Marketing for Small Businesses in Ottawa",
+    "description": "Websites, ads, SEO, business profiles and social media from one Ottawa team. Month-to-month plans for small businesses across Ontario."
+  },
+  "dashboard": {
+    "title": "Business Health Dashboard for Small Business",
+    "description": "One dashboard for your marketing results, software costs and open issues. It updates on its own inside your Vitops client portal."
+  },
+  "software-selection-setup": {
+    "title": "Business Software Selection and Setup",
+    "description": "We pick business software that fits how your team works. Then we move your data and set it up. For small businesses in Ottawa and across Ontario."
+  },
+  "connected-software": {
+    "title": "Connected Business Software for Small Business",
+    "description": "Connect your accounting, CRM, website and ads so you enter information once. Software integration for small businesses in Ontario."
+  },
+  "joining-and-leaving": {
+    "title": "Employee Onboarding and Offboarding Setup",
+    "description": "New staff get the right accounts on day one. Leavers lose access the same day. Account onboarding and offboarding for Ottawa and Ontario small businesses."
+  },
+  "licences-cost-control": {
+    "title": "Software Licence Management and Cost Control",
+    "description": "We track every software licence and cancel the ones nobody uses. Your bill then matches your team. For small businesses in Ontario."
+  },
+  "backup-security": {
+    "title": "Microsoft 365 Backup and Account Security",
+    "description": "Daily backup of Microsoft 365 and Google email and files. Two-step login and locked-down accounts. For Ottawa and Ontario small businesses."
+  },
+  "support-vendor-management": {
+    "title": "Microsoft 365 and Google Workspace Support",
+    "description": "One number for help with Microsoft 365, Google Workspace, Zoho and your other cloud software. We fix what we can. We handle the vendor for the rest."
+  },
+  "ai": {
+    "title": "AI for Small Business: Where It Actually Helps",
+    "description": "We find the repetitive tasks eating your team's week and set up AI to handle them. Permissions are set first. For Ontario small businesses."
+  },
+  "websites": {
+    "title": "Web Design for Small Business in Ottawa",
+    "description": "Fast, search-ready websites for Ottawa small businesses. We host and maintain them. Keep your current site and speed it up, or start fresh."
+  },
+  "ads": {
+    "title": "Google and Meta Ads Management for Small Business",
+    "description": "Google and Meta ads managed for a flat monthly fee. We earn from results, not from your ad spend. For small businesses across Ontario."
+  },
+  "seo-ai-search": {
+    "title": "SEO Services in Ottawa and AI Search Optimization",
+    "description": "We help Ottawa businesses get found on Google and in AI answers like ChatGPT. You review every page before it goes live. Start with a free review."
+  },
+  "business-profiles": {
+    "title": "Google Business Profile Setup and Care in Ottawa",
+    "description": "We set up and look after your Google, Bing and Apple business profiles. Correct hours, photos and review replies. For Ottawa small businesses."
+  },
+  "social-media": {
+    "title": "Social Media Management in Ottawa",
+    "description": "You send the photos. We plan the schedule, write the captions and post on up to 3 channels. Social media management for Ottawa small businesses."
+  },
+  "reviews-email": {
+    "title": "Google Reviews and Email Campaigns",
+    "description": "We add a review request to every receipt and send a regular newsletter. You get more Google reviews and repeat customers. For Ontario small businesses."
+  },
+  "software-crm": {
+    "title": "CRM Software for Small Business in Canada",
+    "description": "We help you choose, set up and connect a CRM such as Zoho Bigin, HubSpot or Jobber. Every lead and customer in one place. For Canadian small businesses."
+  },
+  "software-invoicing": {
+    "title": "Quote and Invoice Software for Small Business",
+    "description": "Ignition, Zoho Invoice, QuickBooks or Jobber, set up for online quote signing, upfront deposits and automatic invoices."
+  },
+  "software-hr": {
+    "title": "HR Software for Small Business in Canada",
+    "description": "We set up Zoho People, Rippling, Collage or Rise. A start date or last day then adds or removes every account and licence. For Canadian small businesses."
+  },
+  "software-communication": {
+    "title": "Slack, Microsoft Teams or Google Chat for Business",
+    "description": "Microsoft Teams, Slack, Google Chat or Zoho Cliq. We match the suite you already pay for and tie it to the same logins as your other tools."
+  },
+  "software-productivity": {
+    "title": "Microsoft 365 vs Google Workspace for Business",
+    "description": "Microsoft 365, Google Workspace or Zoho Workplace. We choose for how your team works, set it up right and look after it every month. Ottawa and Ontario."
+  },
+  "software-bookkeeping-payroll": {
+    "title": "Bookkeeping and Payroll Software in Canada",
+    "description": "QuickBooks, Zoho Books, Payworks or ADP. We set it up, connect it to your other software and keep it running. Your books are ready for your accountant."
+  },
+  "software-job-tracking": {
+    "title": "Field Service and Job Tracking Software",
+    "description": "Jobber, Zoho FSM, Zoho Projects or monday.com. We choose for how work moves through your business and connect it so a finished job becomes an invoice."
+  },
+  "home": {
+    "title": "Software and Marketing for Small Business in Ottawa",
+    "description": "We manage the cloud software your business runs on and handle your digital marketing. One team and one monthly bill. Ottawa and across Ontario."
+  },
+  "pricing": {
+    "title": "Pricing: Digital Marketing Packages and Software",
+    "description": "Month-to-month pricing for software management, websites and digital marketing. Published prices. Cancel with 30 days' notice."
+  },
+  "industries": {
+    "title": "Software for Clinics, Trades and Professional Firms",
+    "description": "We set up and manage cloud software for Ontario clinics, trades, professional firms, brokerages, non-profits, studios and auto shops. Based in Ottawa."
+  },
+  "about": {
+    "title": "About Our Ottawa Software and Marketing Team",
+    "description": "Vitops is an Ottawa team of computer science and data specialists. We manage business software and marketing for Ontario small businesses. Meet the team."
+  },
+  "contact": {
+    "title": "Contact Us: Ottawa Software and Marketing",
+    "description": "Call, email or send a note. A partner replies the same or next business day. Software and marketing for small businesses in Ottawa and Ontario."
+  },
+  "funding": {
+    "title": "Ontario Technology Funding: DMAP, RMPG and BDC LIFT",
+    "description": "Which technology funding is open to Ontario small businesses. DMAP, RMPG and BDC LIFT explained, plus what has ended (CDAP). Checked monthly."
+  },
+  "estimate": {
+    "title": "Cost Estimator: Software and Marketing",
+    "description": "Estimate your monthly cost for software management, websites and digital marketing. Pick a package or build your own. Setup fees included."
+  }
+}
