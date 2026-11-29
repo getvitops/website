@@ -5757,21 +5757,21 @@
                     {
                       "_key": "i1098",
                       "title": "Digital Modernization and Adoption Plan (DMAP): up to $15,000",
-                      "body": "Ontario grant, matched. Pays half the cost of building a plan for your technology: what to change, in what order, and what it will cost.",
+                      "body": "Ontario grant, matched. Pays half the cost of building a plan for your technology: what to change, in what order, and what it will cost. [Official program page](https://www.oc-innovation.ca/programs/digital-competence-centre/)",
                       "checklist": "Ontario for-profit businesses\n1 to 499 employees\nFirst come, first served while funds last",
                       "color": "amber"
                     },
                     {
                       "_key": "i1099",
-                      "title": "RMPG: up to $5,000",
-                      "body": "Ontario grant, matched. Helps retailers buy and set up new tools, like point of sale, inventory, online payments and CRM.",
+                      "title": "Retail Modernization Project Grant (RMPG): up to $5,000",
+                      "body": "Ontario grant, matched. Helps retailers buy and set up new tools, like point of sale, inventory, online payments and CRM. [Official program page](https://www.oc-innovation.ca/programs/digital-competence-centre/)",
                       "checklist": "Retailers with a storefront open to the public\nCan’t be combined with DMAP\nFirst come, first served while funds last",
                       "color": "amber"
                     },
                     {
                       "_key": "i1100",
                       "title": "BDC LIFT: $25,000 and up",
-                      "body": "Federal loan, not a grant. Financing plus expert advice for AI, digital and automation projects, with incentives for Canadian-made tools.",
+                      "body": "Federal loan, not a grant. Financing plus expert advice for AI, digital and automation projects, with incentives for Canadian-made tools. [Official program page](https://www.bdc.ca/en/solutions/lift)",
                       "checklist": "Businesses anywhere in Canada\nAt least $1 million in yearly revenue for the AI and digital track\nRepaid like a loan",
                       "color": "green"
                     }
@@ -5781,7 +5781,7 @@
                 {
                   "_type": "vitops_callout",
                   "_key": "co1101",
-                  "heading": "Programs that have ended.",
+                  "heading": "Is the Canada Digital Adoption Program (CDAP) still available? No. It has ended.",
                   "body": "The Technology Demonstration Program, which helped pay to put a DMAP plan in place, closed on August 10, 2026. The Canada Digital Adoption Program (CDAP) has also ended. You’ll still see both described as open on many websites.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact",
@@ -5996,7 +5996,7 @@
                   "items": [
                     {
                       "_key": "q1128",
-                      "summary": "Is CDAP still available?",
+                      "summary": "Is the Canada Digital Adoption Program (CDAP) still available?",
                       "body": "No. The Canada Digital Adoption Program has ended, even though many websites still describe it as open."
                     },
                     {
