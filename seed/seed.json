@@ -1333,22 +1333,22 @@
                     {
                       "_key": "abo21-c22",
                       "title": "We publish our prices",
-                      "body": "Every price is on our pricing page. You know what you’ll pay before you talk to us."
+                      "body": "Every price is on our [pricing page](/pricing). You know what you’ll pay before you talk to us."
                     },
                     {
                       "_key": "abo21-c23",
                       "title": "Month to month",
-                      "body": "No long contracts. We’d rather earn your business every month."
+                      "body": "No long contracts. We’d rather earn your business every month. See [how month to month works](/pricing)."
                     },
                     {
                       "_key": "abo21-c24",
                       "title": "You own what we build",
-                      "body": "Your website, accounts and records stay in your name. If you leave, you take everything with you."
+                      "body": "Your website, accounts and records stay in your name. If you leave, you take everything with you. See [what happens when people join and leave](/joining-and-leaving)."
                     },
                     {
                       "_key": "abo21-c25",
                       "title": "We’ll tell you not to buy things",
-                      "body": "If you’re paying for tools you don’t need, we’ll say so."
+                      "body": "If you’re paying for tools you don’t need, we’ll say so. See [licences and cost control](/licences-cost-control)."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -4969,7 +4969,7 @@
                     {
                       "_key": "q1006",
                       "summary": "Is there funding for this?",
-                      "body": "Often. Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify."
+                      "body": "Often. Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding)."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -8407,7 +8407,7 @@
                     {
                       "_key": "sof16-q46",
                       "summary": "Is there funding for this?",
-                      "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify."
+                      "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding)."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
