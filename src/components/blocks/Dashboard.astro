@@ -31,7 +31,7 @@ const it: Tile[] = [
 ];
 const groups = [
   variant !== 'it' && { id: 'mk', label: 'Marketing', tiles: marketing },
-  variant !== 'marketing' && { id: 'it', label: 'IT and software', tiles: it },
+  variant !== 'marketing' && { id: 'it', label: 'Software', tiles: it },
 ].filter(Boolean) as Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }>;
 const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-neutral-muted' };
 ---
