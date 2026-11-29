@@ -472,11 +472,6 @@
           "type": "custom",
           "label": "About",
           "url": "/about"
-        },
-        {
-          "type": "custom",
-          "label": "Contact",
-          "url": "/contact"
         }
       ]
     },
