@@ -249,31 +249,33 @@
 }
 
 /* ── Tone helpers ─────────────────────────────────────────────────────────
-   Blocks set --tone-fill / -on / -text / -edge / -wash (see blocks/tone.ts:
-   role, then semantic fallback, then a palette-hue escape hatch). */
+   `resolveTone()` (@getvitops/emdash) sets --tone-bg / -fg / -border / -solid / -on-solid on the element;
+   these classes read them. (They used to read --tone-fill / -on / -text / -edge / -wash, which the
+   toolkit no longer emits, so the hero cards lost their coloured top edge, eyebrow and solid button.) */
 .vt-tone-fill {
-  background: var(--tone-fill);
-  color: var(--tone-on);
+  background: var(--tone-solid);
+  color: var(--tone-on-solid);
 }
 .vt-tone-text {
-  color: var(--tone-text);
+  color: var(--tone-solid);
 }
 .vt-tone-edge {
-  border-color: var(--tone-edge);
+  border-color: var(--tone-border);
 }
 .vt-tone-top {
-  border-block-start: 4px solid var(--tone-fill);
+  border-block-start: 4px solid var(--tone-solid);
 }
 .vt-tone-wash {
-  background: var(--tone-wash);
-  border-color: var(--tone-edge);
+  background: var(--tone-bg);
+  border-color: var(--tone-border);
 }
 .vt-tone-btn {
-  --bg-btn: var(--tone-fill);
-  color: var(--tone-on);
+  --bg-btn: var(--tone-solid);
+  background-color: var(--tone-solid);
+  color: var(--tone-on-solid);
 }
 .btn.vt-tone-btn:hover {
-  background-color: color-mix(in oklab, var(--tone-fill) 85%, white);
+  background-color: color-mix(in oklab, var(--tone-solid) 85%, white);
 }
 
 /* ── Tone ──────────────────────────────────────────────────────────────────────────────
@@ -311,10 +313,31 @@
   letter-spacing: var(--display-ls, -0.035em);
 }
 
+/* Stat tiles in the mocks: the figure sits left in the family colour, the label and source line beside it. */
+.stats--tiles .stats__item {
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 1.75rem;
+  align-items: center;
+}
+.stats--tiles .stats__figure {
+  grid-row: 1 / span 2;
+  --stats-figure-size: var(--text-3xl);
+}
+.stats--tiles .stats__label,
+.stats--tiles .stats__delta {
+  grid-column: 2;
+}
+.vt-stats-pine .stats__figure {
+  color: var(--color-pine-400);
+}
+.vt-stats-amber .stats__figure {
+  color: var(--color-amber-300);
+}
+
 /* Stat tiles: the source line (the tile's `delta`) is a small attribution on its own line at the
    bottom of the card. The tile has no markup for a citation, so `delta` carries it. UPSTREAM.md (9a). */
 .stats--tiles .stats__item {
-  grid-template-rows: auto 1fr auto;
   gap: 0.5rem;
 }
 .stats--tiles .stats__delta {
@@ -439,4 +462,36 @@
    Vertical centring is not the cluster's job: add `items-center` where a row mixes heights (UPSTREAM.md). */
 .cluster {
   --cluster-gap: var(--space-s) var(--space-xl);
+}
+
+/* ── Mock parity: section type and links ───────────────────────────────────────────────
+   The mocks set a section heading at the `heading` role (about 3rem), and its lead as a regular-weight,
+   muted paragraph. `vitops_section` uses the smaller `title` role for the heading and the bold `lead`
+   role for the sub. Level-1 headings are restored above. */
+.section h2.section__title {
+  font-size: var(--heading-fs, var(--text-3xl));
+  line-height: var(--heading-lh, 1.08);
+  letter-spacing: var(--heading-ls, -0.03em);
+}
+.section__sub.font-lead {
+  font-size: calc(var(--text-m) * 1.1);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.6;
+  max-inline-size: 42rem;
+  color: var(--color-text-neutral-muted, inherit);
+}
+/* The marketing pages carry amber accents (set as --accent-color on the section); their primary button follows. */
+.section[style*='--accent-color: var(--color-amber'] .cta {
+  background-color: var(--color-amber-300);
+  color: var(--color-amber-300-on, #0f151e);
+}
+/* Links the mocks show in the brand colour, bold, with no underline until hover. */
+a.link {
+  color: var(--color-text-brand-primary, var(--color-pine-400));
+  font-weight: 600;
+  text-decoration: none;
+}
+a.link:hover {
+  text-decoration: underline;
 }

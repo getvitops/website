@@ -755,18 +755,20 @@
                       "_key": "i15",
                       "value": "11 hrs/week",
                       "label": "Owners spend about 11 hours a week on admin. That’s almost twice the time they spend on sales and growth.",
-                      "delta": "Source: American Express SME Business Barometer, 2026"
+                      "delta": "Source: American Express SME Business Barometer, 2026",
+                      "color": ""
                     },
                     {
                       "_key": "i16",
                       "value": "82%",
                       "label": "of owners who hand off work grew their revenue in two years. Only 66% of owners who don’t hand off work did.",
-                      "delta": "Source: Time Etc / Censuswide, 2023"
+                      "delta": "Source: Time Etc / Censuswide, 2023",
+                      "color": ""
                     }
                   ],
                   "animate": true,
                   "variant": "tiles",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "width": "spotlight"
@@ -777,7 +779,8 @@
               "_key": "h18",
               "layout": "stack",
               "heading": "Or hand it to us for a fixed monthly cost that grows with your team.",
-              "body": []
+              "body": [],
+              "width": "spotlight"
             },
             {
               "_type": "vitops_section",
@@ -833,7 +836,8 @@
               "kicker": "Why both",
               "heading": "One team doing both gives you the full picture.",
               "sub": "Marketing brings in new customers. IT helps your business run well as it grows. When two different companies handle these, nobody sees the full picture. When we handle both, you do.",
-              "body": []
+              "body": [],
+              "width": "spotlight"
             },
             {
               "_type": "vt_compare",
@@ -855,7 +859,7 @@
                   "_key": "p25",
                   "label": "Learn about the dashboard",
                   "href": "/dashboard",
-                  "variant": "btn"
+                  "variant": "cta"
                 }
               ],
               "width": "spotlight"
@@ -1051,8 +1055,8 @@
                   "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify before you apply.",
                   "primaryLabel": "See funding programs",
                   "primaryHref": "/funding",
-                  "tone": "brand-secondary",
-                  "color": "amber-300",
+                  "tone": "brand-primary",
+                  "color": "pine-400",
                   "solid": false,
                   "className": "fade-in slide-up animate-view"
                 }
@@ -1087,7 +1091,8 @@
                       "title": "You get a plan",
                       "text": "We give you a simple plan and a fixed monthly price. You decide what to go ahead with."
                     }
-                  ]
+                  ],
+                  "layout": "row"
                 }
               ],
               "width": "spotlight"
@@ -3093,7 +3098,7 @@
               "heading": "Software that *works for your team.*",
               "level": "1",
               "sub": "We help you choose the right software, set it up, and manage it with cost savings in mind. Your team works more efficiently, and your systems keep up as you grow.",
-              "layout": "center",
+              "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
               "cta_label": "Get a free review",
@@ -3150,17 +3155,19 @@
                       "_key": "i111",
                       "value": "45%",
                       "label": "of software licences companies pay for are used regularly. The rest are empty seats.",
-                      "delta": "Source: Productiv, State of SaaS Sprawl, 2021"
+                      "delta": "Source: Productiv, State of SaaS Sprawl, 2021",
+                      "color": ""
                     },
                     {
                       "_key": "i112",
                       "value": "60%",
                       "label": "of software buyers regretted a purchase they made in the last 18 months.",
-                      "delta": "Source: Capterra, Tech Trends Reports, 2024/2025"
+                      "delta": "Source: Capterra, Tech Trends Reports, 2024/2025",
+                      "color": ""
                     }
                   ],
                   "variant": "tiles",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ]
             },
@@ -3459,7 +3466,7 @@
                   "_key": "a156",
                   "label": "Learn about the dashboard",
                   "href": "/dashboard",
-                  "variant": "btn"
+                  "variant": "cta"
                 }
               ]
             },
@@ -3531,13 +3538,14 @@
               "heading": "Help more customers find you *and choose you.*",
               "level": "1",
               "sub": "We manage your website, search, ads, Google listing and social media. One team keeps it all working together. More of the people who find you get in touch.",
-              "layout": "center",
+              "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
               "cta_label": "Get a free review",
               "cta_href": "#contact",
               "secondary_label": "See pricing",
-              "secondary_href": "/pricing"
+              "secondary_href": "/pricing",
+              "style": "--accent-color: var(--color-amber-300)"
             },
             {
               "_type": "vitops_section",
@@ -3588,17 +3596,19 @@
                       "_key": "i174",
                       "value": "15+ hrs/week",
                       "label": "Managing social media well takes a full-time specialist more than 15 hours a week.",
-                      "delta": "Source: Sprout Social, Social Media Productivity Report, 2023"
+                      "delta": "Source: Sprout Social, Social Media Productivity Report, 2023",
+                      "color": ""
                     },
                     {
                       "_key": "i175",
                       "value": "73%",
                       "label": "of small business owners aren’t sure their marketing is working.",
-                      "delta": "Source: Constant Contact / Ascend2, Small Business Now, 2024"
+                      "delta": "Source: Constant Contact / Ascend2, Small Business Now, 2024",
+                      "color": ""
                     }
                   ],
                   "variant": "tiles",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-amber"
                 }
               ]
             },
@@ -3805,7 +3815,7 @@
                   "_key": "a206",
                   "label": "Learn about the dashboard",
                   "href": "/dashboard",
-                  "variant": "btn"
+                  "variant": "cta"
                 }
               ]
             },
@@ -5117,10 +5127,11 @@
                     {
                       "_key": "i1024",
                       "value": "46%",
-                      "label": "of Canadians had a technology problem on their first day at a new job. Angus Reid Forum poll for TOPdesk Canada, 2020"
+                      "label": "of Canadians had a technology problem on their first day at a new job. Angus Reid Forum poll for TOPdesk Canada, 2020",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "Onboarding",
@@ -5158,10 +5169,11 @@
                     {
                       "_key": "i1029",
                       "value": "55%",
-                      "label": "of IT professionals are sure that access people no longer need is removed when they change roles. Almost half aren’t. Ivanti survey of IT professionals, 2019"
+                      "label": "of IT professionals are sure that access people no longer need is removed when they change roles. Almost half aren’t. Ivanti survey of IT professionals, 2019",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "Changing roles",
@@ -5268,7 +5280,7 @@
                   "_key": "al1044",
                   "label": "Estimate your cost",
                   "href": "/estimate",
-                  "variant": "btn"
+                  "variant": "cta"
                 }
               ],
               "kicker": "Pricing",
@@ -5371,15 +5383,17 @@
                     {
                       "_key": "i1053",
                       "value": "1 in 6",
-                      "label": "Canadian businesses were impacted by a cyber security incident in 2023. Statistics Canada, Canadian Survey of Cyber Security and Cybercrime, 2023"
+                      "label": "Canadian businesses were impacted by a cyber security incident in 2023. Statistics Canada, Canadian Survey of Cyber Security and Cybercrime, 2023",
+                      "color": ""
                     },
                     {
                       "_key": "i1054",
                       "value": "26%",
-                      "label": "of Canadian businesses had written cyber security policies in 2023. Statistics Canada, Canadian Survey of Cyber Security and Cybercrime, 2023"
+                      "label": "of Canadian businesses had written cyber security policies in 2023. Statistics Canada, Canadian Survey of Cyber Security and Cybercrime, 2023",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "Why it matters",
@@ -7491,7 +7505,7 @@
                   "_key": "das48-al58",
                   "label": "Estimate your cost",
                   "href": "/estimate",
-                  "variant": "btn"
+                  "variant": "cta"
                 },
                 {
                   "_type": "vitops_actionLink",
@@ -7696,7 +7710,7 @@
                   "_key": "web97-al6",
                   "label": "Test your website",
                   "href": "https://pagespeed.web.dev/",
-                  "variant": "btn"
+                  "variant": "cta"
                 },
                 {
                   "_type": "vitops_callout",
@@ -7721,25 +7735,29 @@
                     {
                       "_key": "web97-i9",
                       "value": "98",
-                      "label": "Performance"
+                      "label": "Performance",
+                      "color": ""
                     },
                     {
                       "_key": "web97-i10",
                       "value": "100",
-                      "label": "Accessibility"
+                      "label": "Accessibility",
+                      "color": ""
                     },
                     {
                       "_key": "web97-i11",
                       "value": "100",
-                      "label": "Best practices"
+                      "label": "Best practices",
+                      "color": ""
                     },
                     {
                       "_key": "web97-i12",
                       "value": "100",
-                      "label": "SEO"
+                      "label": "SEO",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-amber"
                 },
                 {
                   "_type": "block",
@@ -8245,15 +8263,17 @@
                     {
                       "_key": "sof16-i25",
                       "value": "40%",
-                      "label": "of Canadian software buyers are happy with their last purchase. The rest ran into setup problems, regret or both. Capterra, 2026 Software Buying Trends Report, Canadian buyers"
+                      "label": "of Canadian software buyers are happy with their last purchase. The rest ran into setup problems, regret or both. Capterra, 2026 Software Buying Trends Report, Canadian buyers",
+                      "color": ""
                     },
                     {
                       "_key": "sof16-i26",
                       "value": "89%",
-                      "label": "of Canadian buyers who had problems during setup came to regret the purchase. Capterra, 2026 Software Buying Trends Report, Canadian buyers"
+                      "label": "of Canadian buyers who had problems during setup came to regret the purchase. Capterra, 2026 Software Buying Trends Report, Canadian buyers",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 },
                 {
                   "_type": "block",
@@ -8813,10 +8833,11 @@
                     {
                       "_key": "sup35-i6",
                       "value": "3 hours",
-                      "label": "a week lost to IT issues, on average, by Canadian hybrid workers. CDW Canada, survey of over 1,000 hybrid workers"
+                      "label": "a week lost to IT issues, on average, by Canadian hybrid workers. CDW Canada, survey of over 1,000 hybrid workers",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "The problem",
@@ -9294,15 +9315,17 @@
                     {
                       "_key": "ai-26-i21",
                       "value": "71%",
-                      "label": "of Canadian small and mid-sized businesses use AI in their operations. Microsoft Canada SMB Report, 2025, survey of 300 businesses"
+                      "label": "of Canadian small and mid-sized businesses use AI in their operations. Microsoft Canada SMB Report, 2025, survey of 300 businesses",
+                      "color": ""
                     },
                     {
                       "_key": "ai-26-i22",
                       "value": "27%",
-                      "label": "cite concerns about data privacy, cybersecurity and employee training. Microsoft Canada SMB Report, 2025, survey of 300 businesses"
+                      "label": "cite concerns about data privacy, cybersecurity and employee training. Microsoft Canada SMB Report, 2025, survey of 300 businesses",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "Why it matters",
@@ -10216,15 +10239,17 @@
                     {
                       "_key": "rev92-i11",
                       "value": "97%",
-                      "label": "of consumers read reviews when choosing a local business. BrightLocal, Local Consumer Review Survey, 2026 (US)"
+                      "label": "of consumers read reviews when choosing a local business. BrightLocal, Local Consumer Review Survey, 2026 (US)",
+                      "color": ""
                     },
                     {
                       "_key": "rev92-i12",
                       "value": "94%",
-                      "label": "of consumers say they’re open to writing a review. BrightLocal, Local Consumer Review Survey, 2026 (US)"
+                      "label": "of consumers say they’re open to writing a review. BrightLocal, Local Consumer Review Survey, 2026 (US)",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-amber"
                 },
                 {
                   "_type": "block",
@@ -12893,16 +12918,18 @@
                       "_key": "bkp25-i23",
                       "value": "~20 hrs/week",
                       "label": "is what the average owner spends on accounting tasks like bookkeeping, invoicing and reporting.",
-                      "delta": "Source: Cornerstone Advisors survey, Q4 2023 (US owners)"
+                      "delta": "Source: Cornerstone Advisors survey, Q4 2023 (US owners)",
+                      "color": ""
                     },
                     {
                       "_key": "bkp25-i24",
                       "value": "~5 hrs/pay run",
                       "label": "goes into calculating, filing and remitting payroll by hand.",
-                      "delta": "Source: Intuit QuickBooks survey by Kelton Global, 2020 (US owners)"
+                      "delta": "Source: Intuit QuickBooks survey by Kelton Global, 2020 (US owners)",
+                      "color": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
               ],
               "kicker": "The problem",
