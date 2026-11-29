@@ -1199,7 +1199,7 @@
                     {
                       "_key": "abo21-c5",
                       "title": "Clearer insight",
-                      "body": "AI helps us spot patterns in your numbers, which feed into your Business Health Dashboard."
+                      "body": "AI helps us spot patterns in your numbers. They feed into your Business Health Dashboard."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -1414,7 +1414,7 @@
                 }
               ],
               "kicker": "Who we work with",
-              "sub": "We work best with businesses that have outgrown doing IT and marketing themselves, but can’t justify a full-time hire for either.",
+              "sub": "We work best with businesses that have outgrown doing IT and marketing themselves. They can’t justify a full-time hire for either.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -3291,7 +3291,7 @@
                     {
                       "_key": "i133",
                       "title": "HR systems",
-                      "body": "Your staff records, which control every other account. Rippling, Collage, Rise."
+                      "body": "Your staff records control every other account. Rippling, Collage, Rise."
                     },
                     {
                       "_key": "i134",
@@ -5383,7 +5383,7 @@
                 }
               ],
               "kicker": "Why it matters",
-              "sub": "Many attacks start with a stolen password or a fake email, not a movie-style hack. A few basics go a long way.",
+              "sub": "Many attacks start with a stolen password or a fake email. A few basics go a long way.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -5873,7 +5873,7 @@
                     {
                       "_key": "i1112",
                       "title": "DMAP and RMPG don’t mix",
-                      "body": "You can apply to one or the other, not both. For most retailers with bigger changes ahead, the larger DMAP grant is the better choice."
+                      "body": "You can apply to only one of them. For most retailers with bigger changes ahead, the larger DMAP grant is the better choice."
                     },
                     {
                       "_key": "i1113",
@@ -5887,7 +5887,7 @@
                     },
                     {
                       "_key": "i1115",
-                      "title": "The program decides, not us",
+                      "title": "The program makes the decision",
                       "body": "Approval and amounts are decided by the Ontario Centre of Innovation or BDC. Anyone who promises approval is selling something."
                     }
                   ],
@@ -6135,7 +6135,7 @@
                     {
                       "_key": "i1144",
                       "title": "We right-size plans",
-                      "body": "Each person gets the plan they need, not the most expensive one."
+                      "body": "Each person gets the plan they need. Nobody gets the most expensive one by default."
                     },
                     {
                       "_key": "i1145",
@@ -6393,7 +6393,7 @@
               "kicker": "Google and Facebook ads",
               "heading": "Ads that bring in *jobs instead of clicks.*",
               "level": "1",
-              "sub": "We work for you, not for Google or Facebook. Our job is to make every ad dollar go further and turn into more jobs.",
+              "sub": "We work for you instead of Google or Facebook. Our job is to make every ad dollar go further and turn into more jobs.",
               "body": [],
               "cta_label": "Get a free review",
               "cta_href": "#review-section",
@@ -6429,7 +6429,7 @@
                       "_key": "i1178",
                       "title": "Vitops",
                       "body": "Our incentive is your jobs.",
-                      "checklist": "A flat monthly fee, no matter what you spend\nNo markup on your ad spend\nWe report on leads and jobs, not just clicks",
+                      "checklist": "A flat monthly fee whatever you spend\nNo markup on your ad spend\nWe report on leads and jobs as well as clicks",
                       "color": "amber"
                     }
                   ],
@@ -6931,7 +6931,7 @@
                     {
                       "_key": "i1246",
                       "title": "No more lost drafts",
-                      "body": "Every proof, comment and approval is in one place, not spread across emails."
+                      "body": "Every proof, comment and approval is in one place instead of scattered across emails."
                     },
                     {
                       "_key": "i1247",
@@ -7190,7 +7190,7 @@
                     {
                       "_key": "das48-i18",
                       "title": "The numbers update on their own",
-                      "text": "You always see where things stand now, not where they were last month."
+                      "text": "You see where things stand now instead of where they were last month."
                     },
                     {
                       "_key": "das48-i19",
@@ -8140,7 +8140,7 @@
                     {
                       "_key": "sof16-c8",
                       "title": "We start with your day",
-                      "body": "The right software depends on how your team works, not on a list of features."
+                      "body": "The right software depends on how your team works. A list of features can’t tell you that."
                     },
                     {
                       "_key": "sof16-c9",
@@ -8764,7 +8764,7 @@
               "kicker": "Support and vendor management",
               "heading": "One number to call. *We handle the rest.*",
               "level": "1",
-              "sub": "When software breaks, you call us, not ten different companies. We fix most problems ourselves and deal with the vendor for the rest.",
+              "sub": "When software breaks, you call us. You don’t call ten different companies. We fix most problems ourselves and deal with the vendor for the rest.",
               "body": [],
               "cta_label": "Get a free review",
               "cta_href": "/contact#form",
@@ -10857,7 +10857,7 @@
                     {
                       "_key": "crm20-q48",
                       "summary": "We have a CRM nobody uses. Can you fix it?",
-                      "body": "Often, yes. It’s usually a setup problem, not the wrong software. We’ll tell you which it is before we suggest a switch."
+                      "body": "Often, yes. It’s usually a setup problem rather than the wrong software. We’ll tell you which it is before we suggest a switch."
                     },
                     {
                       "_key": "crm20-q49",
@@ -11106,7 +11106,7 @@
                 }
               ],
               "kicker": "Our approach",
-              "sub": "Quote templates, taxes, payment terms and reminders are set once, not retyped every time. Clients sign and pay a deposit online, and paid invoices land in your books without anyone retyping them.",
+              "sub": "Quote templates, taxes, payment terms and reminders are set once and never retyped. Clients sign and pay a deposit online, and paid invoices land in your books without anyone retyping them.",
               "layout": "stack",
               "stack": "rhythm"
             },
