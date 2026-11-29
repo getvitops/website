@@ -13,7 +13,11 @@ import { VitopsMegaPanel, VitopsWidgetArea } from '@getvitops/emdash/astro';
 import { getMenu, getSeoMeta, getSiteSettings } from 'emdash';
 import { createPublicPageContext } from 'emdash/page';
 import { EmDashHead } from 'emdash/ui';
+import LocalBusiness from '@getvitops/astro/schemas/LocalBusiness.astro';
+import Breadcrumb from '@getvitops/astro/schemas/Breadcrumb.astro';
+import Service from '@getvitops/astro/schemas/Service.astro';
 import config from '../../vitops.json' with { type: 'json' };
+import { AREA_SERVED, LOCAL_BUSINESS_PATHS, OPENING_HOURS, SERVICE_NAMES, e164 } from '../lib/structured-data';
 import SiteFooter from '../components/SiteFooter.astro';
 import logo from '../assets/vitops-mark.svg?raw';
 // Design-system CSS, layout-scoped (vitops css.inject: false): only pages
@@ -62,6 +66,18 @@ const siteDescription = settings?.tagline || (config.site as { seo?: { defaultDe
 // item's titleAttr is its description). Footer menus are read by SiteFooter.
 const nav = await loadNavMenus(getMenu);
 
+// Structured data (JSON-LD). Organization facts come from `organization` in vitops.json.
+const org = config.organization as {
+  name: string; email?: string; phone?: string; logo?: string;
+  address?: { streetAddress?: string; addressLocality?: string; addressRegion?: string; postalCode?: string; addressCountry?: string };
+};
+const pageDescription = seo?.description || description || siteDescription;
+const crumbs = path === '/' ? [] : [
+  { name: 'Home', url: `${origin}/` },
+  { name: title || siteTitle, url: `${origin}${path}` },
+];
+const serviceName = SERVICE_NAMES[path.replace(/^\//, '')];
+
 const pageCtx = createPublicPageContext({
   Astro,
   kind: 'custom',
@@ -83,6 +99,30 @@ const pageCtx = createPublicPageContext({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <EmDashHead page={pageCtx} />
+    {LOCAL_BUSINESS_PATHS.has(path) && (
+      <LocalBusiness
+        type="ProfessionalService"
+        name={org.name}
+        description={siteDescription}
+        url={origin}
+        telephone={e164(org.phone)}
+        email={org.email}
+        image={org.logo ? `${origin}${org.logo}` : undefined}
+        address={org.address}
+        openingHoursSpecification={OPENING_HOURS}
+        areaServed={AREA_SERVED}
+      />
+    )}
+    {crumbs.length > 0 && <Breadcrumb items={crumbs} />}
+    {serviceName && (
+      <Service
+        name={serviceName}
+        description={pageDescription}
+        url={`${origin}${path}`}
+        provider={{ name: org.name, url: origin }}
+        areaServed={AREA_SERVED}
+      />
+    )}
     <!-- Favicon/PWA links + the vitops web-component runtime. The runtime
          progressively enhances the @getvitops/emdash editor blocks
          (wc-carousel, wc-image-compare, ...) wherever Portable Text renders. -->
