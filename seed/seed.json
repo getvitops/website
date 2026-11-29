@@ -683,7 +683,7 @@
                     {
                       "_type": "span",
                       "_key": "s06",
-                      "text": ", so you can run your business.",
+                      "text": ". You can run your business.",
                       "marks": []
                     }
                   ]
@@ -697,7 +697,7 @@
                   "color": "pine-400",
                   "eyebrow": "Software",
                   "title": "Keep your tech working for you",
-                  "body": "We help you choose the right software and manage it with cost savings in mind, so your business runs smoothly as it grows.",
+                  "body": "We help you choose the right software and manage it with cost savings in mind. Your business runs smoothly as it grows.",
                   "cta_label": "Explore managed software",
                   "href": "/managed-software"
                 },
@@ -776,7 +776,7 @@
               "_version": 1,
               "_key": "h18",
               "layout": "stack",
-              "heading": "Or you can hand it to us, for a fixed monthly cost that scales as your team grows.",
+              "heading": "Or hand it to us for a fixed monthly cost that grows with your team.",
               "body": []
             },
             {
@@ -831,7 +831,7 @@
               "_key": "h23",
               "layout": "stack",
               "kicker": "Why both",
-              "heading": "When one team does both, you see the full picture.",
+              "heading": "One team doing both gives you the full picture.",
               "sub": "Marketing brings in new customers. IT helps your business run well as it grows. When two different companies handle these, nobody sees the full picture. When we handle both, you do.",
               "body": []
             },
@@ -1153,10 +1153,10 @@
               "_version": 1,
               "_key": "abo21-hero1",
               "width": "spotlight",
-              "kicker": "About Vitops",
+              "kicker": "About Vitops in Ottawa",
               "heading": "A tech-forward team that *does more for less.*",
               "level": "1",
-              "sub": "We use AI throughout our own work, so we get more done for every client at a lower cost. Ottawa-based, serving businesses across Ontario and Canada.",
+              "sub": "We use AI throughout our own work. We get more done for every client at a lower cost. Ottawa-based, serving businesses across Ontario and Canada.",
               "body": [],
               "cta_label": "Talk to us",
               "cta_href": "/contact#form",
@@ -1189,12 +1189,12 @@
                     {
                       "_key": "abo21-c3",
                       "title": "Checks that never stop",
-                      "body": "AI checks licences, accounts and settings for problems, so we catch issues before you notice them."
+                      "body": "AI checks licences, accounts and settings for problems. We catch issues before you notice them."
                     },
                     {
                       "_key": "abo21-c4",
                       "title": "Quicker answers",
-                      "body": "Routine questions get answered faster, so your team isn’t left waiting."
+                      "body": "Routine questions get answered faster. Your team isn’t left waiting."
                     },
                     {
                       "_key": "abo21-c5",
@@ -1304,7 +1304,7 @@
                     {
                       "_type": "span",
                       "_key": "abo21-s20",
-                      "text": "Small businesses were paying too much for services that didn’t work together, and missing out on what AI could do for them. With our backgrounds in computer science and data, we saw a better way, so we started Vitops.",
+                      "text": "Small businesses were paying too much for services that didn’t work together, and missing out on what AI could do for them. With our backgrounds in computer science and data, we saw a better way. We started Vitops.",
                       "marks": []
                     }
                   ]
@@ -1333,7 +1333,7 @@
                     {
                       "_key": "abo21-c22",
                       "title": "We publish our prices",
-                      "body": "Every price is on our pricing page, so you know what you’ll pay before you talk to us."
+                      "body": "Every price is on our pricing page. You know what you’ll pay before you talk to us."
                     },
                     {
                       "_key": "abo21-c23",
@@ -1423,7 +1423,7 @@
               "_version": 1,
               "_key": "abo21-sec42",
               "width": "spotlight",
-              "heading": "What we do, and where.",
+              "heading": "What we do and where we work.",
               "level": "2",
               "body": [
                 {
@@ -3090,7 +3090,7 @@
               "_version": 1,
               "_key": "h103",
               "kicker": "Managed software for Ontario businesses",
-              "heading": "Software that works for your team, *not against it.*",
+              "heading": "Software that *works for your team.*",
               "level": "1",
               "sub": "We help you choose the right software, set it up, and manage it with cost savings in mind. Your team works more efficiently, and your systems keep up as you grow.",
               "layout": "center",
@@ -3119,7 +3119,7 @@
                     {
                       "_key": "i106",
                       "title": "Nobody keeps track",
-                      "body": "You’re still paying for people who left and apps nobody remembers buying. The bill gets paid, so no one checks."
+                      "body": "You’re still paying for people who left and apps nobody remembers buying. The bill gets paid. No one checks."
                     },
                     {
                       "_key": "i107",
@@ -3169,7 +3169,7 @@
               "_version": 1,
               "_key": "h119",
               "layout": "stack",
-              "heading": "Four steps, in the right order.",
+              "heading": "Four steps in the right order.",
               "width": "spotlight",
               "kicker": "What we do",
               "sub": "Connecting tools you don’t need, or adding AI to messy data, just creates more work later. So we go one step at a time.",
@@ -3187,17 +3187,17 @@
                     {
                       "_key": "i116",
                       "title": "Set it up and connect it",
-                      "text": "We move your data, set everything up and connect your tools, so nobody has to type the same information twice."
+                      "text": "We move your data, set everything up and connect your tools. Nobody has to type the same information twice."
                     },
                     {
                       "_key": "i117",
                       "title": "Add AI where it helps",
-                      "text": "We use AI for repeated tasks where it saves real time. We set the right permissions first, so it can’t show files to the wrong people. If AI won’t help, we’ll tell you."
+                      "text": "We use AI for repeated tasks where it saves real time. We set the right permissions first. It can’t show files to the wrong people. If AI won’t help, we’ll tell you."
                     },
                     {
                       "_key": "i118",
                       "title": "Run it day to day",
-                      "text": "As you hire, accounts and licences are set up the same way every time, so growth doesn’t create a mess. We also keep licences in check and help your team when something goes wrong."
+                      "text": "As you hire, accounts and licences are set up the same way every time. Growth doesn’t create a mess. We also keep licences in check and help your team when something goes wrong."
                     }
                   ]
                 }
@@ -3226,7 +3226,7 @@
                     {
                       "_key": "i122",
                       "title": "Connected software",
-                      "body": "Your tools share information automatically, so nobody types the same thing twice."
+                      "body": "Your tools share information automatically. Nobody types the same thing twice."
                     },
                     {
                       "_key": "i123",
@@ -3236,7 +3236,7 @@
                     {
                       "_key": "i124",
                       "title": "Licences and cost control",
-                      "body": "We track who uses what and cut licences you don’t need, so you only pay for what you use."
+                      "body": "We track who uses what and cut licences you don’t need. You only pay for what you use."
                     },
                     {
                       "_key": "i125",
@@ -3396,7 +3396,7 @@
               "heading": "Your setup keeps up as your team grows.",
               "width": "spotlight",
               "kicker": "Built to grow with you",
-              "sub": "What works for 5 people starts to break at 15. We plan for your next stage from the start, so you don’t have to switch providers or redo everything later.",
+              "sub": "What works for 5 people starts to break at 15. We plan for your next stage from the start. You don’t have to switch providers or redo everything later.",
               "body": [
                 {
                   "_type": "vitops_cards",
@@ -3430,7 +3430,7 @@
                     {
                       "_type": "span",
                       "_key": "sp153",
-                      "text": "Your price scales per user, so your cost grows only as your team does.",
+                      "text": "Your price scales per user. Your cost grows only as your team does.",
                       "marks": []
                     }
                   ]
@@ -3530,7 +3530,7 @@
               "kicker": "Digital marketing for Ontario businesses",
               "heading": "Help more customers find you *and choose you.*",
               "level": "1",
-              "sub": "We manage your website, search, ads, Google listing and social media. One team keeps it all working together, so more of the people who find you get in touch.",
+              "sub": "We manage your website, search, ads, Google listing and social media. One team keeps it all working together. More of the people who find you get in touch.",
               "layout": "center",
               "stack": "rhythm",
               "width": "spotlight",
@@ -3729,7 +3729,7 @@
                     {
                       "_type": "span",
                       "_key": "sp196",
-                      "text": "When different people handle each piece, things stop matching. We keep them working together, so you look the same everywhere and more people reach out.",
+                      "text": "When different people handle each piece, things stop matching. We keep them working together. You look the same everywhere and more people reach out.",
                       "marks": []
                     }
                   ]
@@ -3798,7 +3798,7 @@
               "heading": "All your marketing numbers in one place",
               "width": "spotlight",
               "kicker": "Business health dashboard",
-              "sub": "See your ads, website, search and Google listing results together in your client portal. It updates on its own, so you always know what’s working.",
+              "sub": "See your ads, website, search and Google listing results together in your client portal. It updates on its own. You always know what’s working.",
               "body": [
                 {
                   "_type": "vitops_actionLink",
@@ -3823,7 +3823,7 @@
               "_version": 1,
               "_key": "h219",
               "layout": "stack",
-              "heading": "Built for steady, ongoing marketing.",
+              "heading": "Built for ongoing marketing.",
               "width": "spotlight",
               "kicker": "Who it’s for",
               "sub": "We keep your website, search, listings and social media working every month.",
@@ -4058,7 +4058,7 @@
               "_version": 1,
               "_key": "hero900",
               "width": "spotlight",
-              "kicker": "Contact",
+              "kicker": "Contact Vitops in Ottawa",
               "heading": "Let’s talk about *what you need.*",
               "level": "1",
               "sub": "Call, email or send a note below. A partner will reply, usually the same or next business day.",
@@ -4075,7 +4075,7 @@
               "_version": 1,
               "_key": "sec908",
               "width": "spotlight",
-              "heading": "Call, email or meet us in Ottawa.",
+              "heading": "Call, email or send a note.",
               "level": "2",
               "body": [
                 {
@@ -4220,7 +4220,7 @@
                     {
                       "_key": "q919",
                       "summary": "Where do you work?",
-                      "body": "We’re based in Ottawa and work across Ontario. Most of our work is done remotely, so we also work with businesses across Canada."
+                      "body": "We’re based in Ottawa and work across Ontario. Most of our work is done remotely. We also work with businesses across Canada."
                     },
                     {
                       "_key": "q920",
@@ -4302,7 +4302,7 @@
               "_version": 1,
               "_key": "sec934",
               "kicker": "Managed software",
-              "heading": "One plan, priced per user.",
+              "heading": "One plan priced per user.",
               "level": "2",
               "sub": "A user is anyone with a paid software licence. Staff who don’t use any software aren’t on the bill.",
               "layout": "stack",
@@ -4335,7 +4335,7 @@
                     {
                       "_type": "span",
                       "_key": "s930",
-                      "text": "$100 minimum a month. Each user includes 2 software licences, extra licences are $5 each a month. $500 setup, waived with a yearly commitment. We don’t resell software. You keep your own licences at the vendor’s price, so cutting unused licences saves you money right away.",
+                      "text": "$100 minimum a month. Each user includes 2 software licences, extra licences are $5 each a month. $500 setup, waived with a yearly commitment. We don’t resell software. You keep your own licences at the vendor’s price. Cutting unused licences saves you money right away.",
                       "marks": []
                     }
                   ]
@@ -4350,7 +4350,7 @@
                   "cards": [
                     {
                       "_key": "i932",
-                      "title": "Managed backup – $8 /user/mo",
+                      "title": "Managed backup: $8 /user/mo",
                       "body": "Backup for Microsoft 365 or Google Workspace, stored in Canada. Get back deleted emails and files when you need them.",
                       "href": "/backup-security",
                       "linkLabel": "Learn more",
@@ -4358,7 +4358,7 @@
                     },
                     {
                       "_key": "i933",
-                      "title": "Faster response – $10 /user/mo",
+                      "title": "Faster response: $10 /user/mo",
                       "body": "A reply within one business hour instead of the next business day, with a named person to contact.",
                       "href": "/support-vendor-management",
                       "linkLabel": "Learn more",
@@ -4731,7 +4731,7 @@
                     {
                       "_key": "q976",
                       "summary": "Are there any hidden fees?",
-                      "body": "No. Ad spend and one-time projects are always listed separately, so you know exactly what you’re paying for."
+                      "body": "No. Ad spend and one-time projects are always listed separately. You know exactly what you’re paying for."
                     },
                     {
                       "_key": "q977",
@@ -4762,7 +4762,7 @@
               "kicker": "Who we work with",
               "heading": "We know your industry’s tools, rules and *busy seasons.*",
               "level": "1",
-              "sub": "We work with Ontario businesses of about 5 to 150 people. These are the industries we know best, so we’re useful from the first week.",
+              "sub": "We work with Ontario businesses of about 5 to 150 people. These are the industries we know best. We’re useful from the first week.",
               "body": [],
               "cta_label": "Talk to us",
               "cta_href": "/contact",
@@ -5024,7 +5024,7 @@
                     {
                       "_type": "span",
                       "_key": "s1010",
-                      "text": "When HR or a busy manager creates accounts without a technical background, each person ends up set up a little differently. Some get too much access, some too little. We build a standard setup for each role, so everyone gets the same thing with the right permissions.",
+                      "text": "When HR or a busy manager creates accounts without a technical background, each person ends up set up a little differently. Some get too much access, some too little. We build a standard setup for each role. Everyone gets the same thing with the right permissions.",
                       "marks": []
                     }
                   ]
@@ -5094,7 +5094,7 @@
                     {
                       "_key": "i1020",
                       "title": "Accounts come from the role",
-                      "text": "Every account, licence and folder comes from the role’s setup, so nothing is guessed or forgotten."
+                      "text": "Every account, licence and folder comes from the role’s setup. Nothing is guessed or forgotten."
                     },
                     {
                       "_key": "i1021",
@@ -5104,7 +5104,7 @@
                     {
                       "_key": "i1022",
                       "title": "A simple welcome",
-                      "text": "They get a short note on how to log in, so their first morning starts with work."
+                      "text": "They get a short note on how to log in. Their first morning starts with work."
                     }
                   ]
                 },
@@ -5144,7 +5144,7 @@
                     {
                       "_type": "span",
                       "_key": "s1027",
-                      "text": "When someone moves to a new role, there’s one place to ask. You don’t have to find someone with the time and know-how. We add what the new role needs and remove what it doesn’t, so access doesn’t pile up over the years.",
+                      "text": "When someone moves to a new role, there’s one place to ask. You don’t have to find someone with the time and know-how. We add what the new role needs and remove what it doesn’t. Access doesn’t pile up over the years.",
                       "marks": []
                     }
                   ]
@@ -5185,7 +5185,7 @@
                     {
                       "_type": "span",
                       "_key": "s1032",
-                      "text": "Leavers get the same care as new hires. We close every account, so former staff can’t log in months later. We also cancel their licences, so you don’t keep paying for someone who left in the spring. And we change any passwords they shared, like the front desk login or your social media account, so nobody gets back in through an old shared login.",
+                      "text": "Leavers get the same care as new hires. We close every account. Former staff can’t log in months later. We also cancel their licences. You don’t keep paying for someone who left in the spring. And we change any passwords they shared, like the front desk login or your social media account. Nobody gets back in through an old shared login.",
                       "marks": []
                     }
                   ]
@@ -5430,7 +5430,7 @@
               "_version": 1,
               "_key": "sec1067",
               "width": "spotlight",
-              "heading": "The basics, set up and checked.",
+              "heading": "Security basics that stay checked.",
               "level": "2",
               "body": [
                 {
@@ -5449,7 +5449,7 @@
                     {
                       "_key": "i1062",
                       "title": "Lost devices",
-                      "body": "If a laptop or phone goes missing, we sign it out of every account and reset passwords, so it can’t get into your email or files."
+                      "body": "If a laptop or phone goes missing, we sign it out of every account and reset passwords. It can’t get into your email or files."
                     },
                     {
                       "_key": "i1063",
@@ -5690,7 +5690,7 @@
                     {
                       "_key": "q1092",
                       "summary": "Can you help with our cyber insurance form?",
-                      "body": "Yes, for the account and backup questions, like 2-step login and backups. Insurers also ask about device protection, which we don’t provide, so we’ll point you to someone who does."
+                      "body": "Yes, for the account and backup questions, like 2-step login and backups. Insurers also ask about device protection, which we don’t provide. We’ll point you to someone who does."
                     },
                     {
                       "_key": "q1093",
@@ -5726,8 +5726,8 @@
               "_version": 1,
               "_key": "hero1096",
               "width": "spotlight",
-              "kicker": "Funding",
-              "heading": "Government funding for your technology, *explained plainly.*",
+              "kicker": "Ontario technology funding",
+              "heading": "Ontario technology funding, *explained plainly.*",
               "level": "1",
               "sub": "Ontario and federal programs can pay for part of planning and adopting new software. Here’s what’s available, who it’s for, and what we’ll tell you before you apply.",
               "body": [],
@@ -5756,14 +5756,14 @@
                   "cards": [
                     {
                       "_key": "i1098",
-                      "title": "DMAP – up to $15,000",
+                      "title": "Digital Modernization and Adoption Plan (DMAP): up to $15,000",
                       "body": "Ontario grant, matched. Pays half the cost of building a plan for your technology: what to change, in what order, and what it will cost.",
                       "checklist": "Ontario for-profit businesses\n1 to 499 employees\nFirst come, first served while funds last",
                       "color": "amber"
                     },
                     {
                       "_key": "i1099",
-                      "title": "RMPG – up to $5,000",
+                      "title": "RMPG: up to $5,000",
                       "body": "Ontario grant, matched. Helps retailers buy and set up new tools, like point of sale, inventory, online payments and CRM.",
                       "checklist": "Retailers with a storefront open to the public\nCan’t be combined with DMAP\nFirst come, first served while funds last",
                       "color": "amber"
@@ -5781,7 +5781,7 @@
                 {
                   "_type": "vitops_callout",
                   "_key": "co1101",
-                  "heading": "No longer available.",
+                  "heading": "Programs that have ended.",
                   "body": "The Technology Demonstration Program, which helped pay to put a DMAP plan in place, closed on August 10, 2026. The Canada Digital Adoption Program (CDAP) has also ended. You’ll still see both described as open on many websites.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact",
@@ -5799,7 +5799,7 @@
                     {
                       "_type": "span",
                       "_key": "s1103",
-                      "text": "Last checked October 2026. Programs change often, so we re-check every month.",
+                      "text": "Last checked October 2026. Programs change often. We re-check every month.",
                       "marks": []
                     }
                   ]
@@ -5883,7 +5883,7 @@
                     {
                       "_key": "i1114",
                       "title": "Funds can run out",
-                      "body": "Ontario’s programs are first come, first served. An intake can close without much notice, so it’s worth asking early."
+                      "body": "Ontario’s programs are first come, first served. An intake can close without much notice. It’s worth asking early."
                     },
                     {
                       "_key": "i1115",
@@ -5946,7 +5946,7 @@
                     {
                       "_key": "i1123",
                       "title": "What to do next, and when",
-                      "text": "With dates, so you don’t miss an intake."
+                      "text": "With dates. You don’t miss an intake."
                     }
                   ]
                 }
@@ -6051,7 +6051,7 @@
               "kicker": "Managed software",
               "heading": "Pay for the software you use. *Nothing more.*",
               "level": "1",
-              "sub": "We review what you pay for, track every licence and find ways to lower the bill, so software costs stay in check as you grow.",
+              "sub": "We review what you pay for, track every licence and find ways to lower the bill. Software costs stay in check as you grow.",
               "body": [],
               "cta_label": "Get a free review",
               "cta_href": "/contact#form",
@@ -6095,7 +6095,7 @@
                     {
                       "_type": "span",
                       "_key": "s1139",
-                      "text": "We go through every line, so you know what each dollar pays for.",
+                      "text": "We go through every line. You know what each dollar pays for.",
                       "marks": []
                     }
                   ]
@@ -6111,7 +6111,7 @@
               "_version": 1,
               "_key": "sec1149",
               "width": "spotlight",
-              "heading": "Every licence checked, every month.",
+              "heading": "Every licence checked every month.",
               "level": "2",
               "body": [
                 {
@@ -6140,7 +6140,7 @@
                     {
                       "_key": "i1145",
                       "title": "We find apps bought on company cards",
-                      "body": "We check card statements for subscriptions nobody told us about, so they’re counted, secured or cancelled."
+                      "body": "We check card statements for subscriptions nobody told us about. They’re counted, secured or cancelled."
                     },
                     {
                       "_key": "i1146",
@@ -6207,7 +6207,7 @@
                 }
               ],
               "kicker": "Renewals",
-              "sub": "Yearly plans renew on their own, often at a higher price. We warn you weeks ahead, so you have time to drop seats, change plans or switch.",
+              "sub": "Yearly plans renew on their own, often at a higher price. We warn you weeks ahead. You have time to drop seats, change plans or switch.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -6290,7 +6290,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "Included with Managed software: $15 per user per month, $100 minimum. We don’t resell software, so every saving we find goes to you. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "Included with Managed software: $15 per user per month, $100 minimum. We don’t resell software. Every saving we find goes to you. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -6344,17 +6344,17 @@
                     {
                       "_key": "q1169",
                       "summary": "Do you mark up the licences you sell?",
-                      "body": "No. We don’t resell software. You keep your own licences at the vendor’s price, so every saving we find goes straight to you."
+                      "body": "No. We don’t resell software. You keep your own licences at the vendor’s price. Every saving we find goes straight to you."
                     },
                     {
                       "_key": "q1170",
                       "summary": "What if we’re locked into a yearly plan?",
-                      "body": "We note when it renews and plan the change for then, so you don’t pay twice."
+                      "body": "We note when it renews and plan the change for then. You don’t pay twice."
                     },
                     {
                       "_key": "q1171",
                       "summary": "How much will we save?",
-                      "body": "It depends on your setup, so we won’t promise a number. Your free review shows the real savings before you decide."
+                      "body": "It depends on your setup. We won’t promise a number. Your free review shows the real savings before you decide."
                     },
                     {
                       "_key": "q1172",
@@ -6391,7 +6391,7 @@
               "_key": "hero1175",
               "width": "spotlight",
               "kicker": "Google and Facebook ads",
-              "heading": "Ads that bring in jobs, *not just clicks.*",
+              "heading": "Ads that bring in *jobs instead of clicks.*",
               "level": "1",
               "sub": "We work for you, not for Google or Facebook. Our job is to make every ad dollar go further and turn into more jobs.",
               "body": [],
@@ -6437,7 +6437,7 @@
                 }
               ],
               "kicker": "Who we work for",
-              "sub": "Some agencies earn more when you spend more. We don’t. You pay us a flat monthly fee, so our only goal is getting you more jobs from the budget you already have.",
+              "sub": "Some agencies earn more when you spend more. We don’t. You pay us a flat monthly fee. Our only goal is getting you more jobs from the budget you already have.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -6477,7 +6477,7 @@
                     {
                       "_key": "i1183",
                       "title": "Ad groups that match your services",
-                      "text": "Each service gets its own ads and its own landing page, so visitors find what they searched for."
+                      "text": "Each service gets its own ads and its own landing page. Visitors find what they searched for."
                     },
                     {
                       "_key": "i1184",
@@ -6487,7 +6487,7 @@
                     {
                       "_key": "i1185",
                       "title": "Negative keywords to block junk",
-                      "text": "We build lists of searches to block, like job seekers or people looking for free help, so you don’t pay for those clicks."
+                      "text": "We build lists of searches to block, like job seekers or people looking for free help. You don’t pay for those clicks."
                     },
                     {
                       "_key": "i1186",
@@ -6593,7 +6593,7 @@
                 }
               ],
               "kicker": "Facebook and Instagram ads",
-              "sub": "On Facebook and Instagram, people aren’t searching for you, so the right audience and the right ad matter even more.",
+              "sub": "On Facebook and Instagram, people aren’t searching for you. The right audience and the right ad matter even more.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -6926,7 +6926,7 @@
                     {
                       "_key": "i1245",
                       "title": "Email when it’s your turn",
-                      "body": "You get a notification when a page is ready for review, so nothing waits on you by accident."
+                      "body": "You get a notification when a page is ready for review. Nothing waits on you by accident."
                     },
                     {
                       "_key": "i1246",
@@ -6936,7 +6936,7 @@
                     {
                       "_key": "i1247",
                       "title": "A full history",
-                      "body": "Every page we’ve created is saved in your archive, so you can always look back."
+                      "body": "Every page we’ve created is saved in your archive. You can always look back."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -7209,7 +7209,7 @@
               "_version": 1,
               "_key": "das48-sec25",
               "width": "spotlight",
-              "heading": "Three things, at a glance.",
+              "heading": "Three things at a glance.",
               "level": "2",
               "body": [
                 {
@@ -7223,12 +7223,12 @@
                     {
                       "_key": "das48-c21",
                       "title": "Marketing results",
-                      "body": "Ad spend, clicks, new leads and jobs won, so you can see which marketing actually brings in money."
+                      "body": "Ad spend, clicks, new leads and jobs won. You can see which marketing actually brings in money."
                     },
                     {
                       "_key": "das48-c22",
                       "title": "IT and software",
-                      "body": "What your software costs, licences in use, security and open requests, so nothing quietly costs you money."
+                      "body": "What your software costs, licences in use, security and open requests. Nothing quietly costs you money."
                     },
                     {
                       "_key": "das48-c23",
@@ -7249,7 +7249,7 @@
               "_version": 1,
               "_key": "das48-sec37",
               "width": "spotlight",
-              "heading": "Everything we do for you, in one place.",
+              "heading": "Everything we do for you in one place.",
               "level": "2",
               "body": [
                 {
@@ -7650,7 +7650,7 @@
               "_version": 1,
               "_key": "web97-sec5",
               "width": "spotlight",
-              "heading": "Keep what you have, or start fresh.",
+              "heading": "Keep your site or start fresh.",
               "level": "2",
               "body": [
                 {
@@ -7766,7 +7766,7 @@
               "_version": 1,
               "_key": "web97-sec19",
               "width": "spotlight",
-              "heading": "Hosting and care, handled for you.",
+              "heading": "We handle hosting and care.",
               "level": "2",
               "body": [
                 {
@@ -7781,7 +7781,7 @@
                       "_key": "web97-c16",
                       "title": "Hosting",
                       "body": "",
-                      "checklist": "Fast hosting that loads quickly anywhere in Canada\nA security certificate for a safe, trusted connection\nProtection from attacks that try to take your site down\nDaily backups, so nothing gets lost"
+                      "checklist": "Fast hosting that loads quickly anywhere in Canada\nA security certificate for a safe, trusted connection\nProtection from attacks that try to take your site down\nDaily backups. Nothing gets lost"
                     },
                     {
                       "_key": "web97-c17",
@@ -7804,7 +7804,7 @@
               "_version": 1,
               "_key": "web97-sec24",
               "width": "spotlight",
-              "heading": "English and French, built in.",
+              "heading": "English and French built in.",
               "level": "2",
               "body": [
                 {
@@ -7870,7 +7870,7 @@
                 }
               ],
               "kicker": "Privacy and accessibility",
-              "sub": "We set up the privacy and accessibility basics, so you don’t have to work them out yourself.",
+              "sub": "We set up the privacy and accessibility basics. You don’t have to work them out yourself.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -7903,14 +7903,14 @@
                     {
                       "_key": "web97-c31",
                       "title": "What works",
-                      "body": "Which pages and ads bring in the most leads, so you know where to spend your time and budget."
+                      "body": "Which pages and ads bring in the most leads. You know where to spend your time and budget."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Analytics and tracking",
-              "sub": "We set up tracking on every website, so you can see what’s working and where your leads come from.",
+              "sub": "We set up tracking on every website. You can see what’s working and where your leads come from.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -8064,7 +8064,7 @@
               "kicker": "Software selection and setup",
               "heading": "Pick software that fits *from day one.*",
               "level": "1",
-              "sub": "There are dozens of options for every job, and comparing them can take days. We’ve already done that work, so you get a clear answer and a setup done right.",
+              "sub": "There are dozens of options for every job, and comparing them can take days. We’ve already done that work. You get a clear answer and a setup done right.",
               "body": [],
               "cta_label": "Get a free review",
               "cta_href": "/contact#form",
@@ -8202,7 +8202,7 @@
               "_version": 1,
               "_key": "sof16-sec30",
               "width": "spotlight",
-              "heading": "Set up right, because we run it after.",
+              "heading": "Set up right by the team that runs it.",
               "level": "2",
               "body": [
                 {
@@ -8278,7 +8278,7 @@
                 }
               ],
               "kicker": "Setup",
-              "sub": "Setting up software takes background knowledge. Working with each software company’s support team has its own learning curve. We run your software day to day, so we set it up the way it needs to run from the start. We move your data, set who can see what, and deal with the software company for you.",
+              "sub": "Setting up software takes background knowledge. Working with each software company’s support team has its own learning curve. We run your software day to day. We set it up the way it needs to run from the start. We move your data, set who can see what, and deal with the software company for you.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -8450,7 +8450,7 @@
               "_version": 1,
               "_key": "con19-sec7",
               "width": "spotlight",
-              "heading": "Type it once, not four times.",
+              "heading": "Type it once.",
               "level": "2",
               "body": [
                 {
@@ -8730,7 +8730,7 @@
                     {
                       "_key": "con19-q37",
                       "summary": "Can AI see private information?",
-                      "body": "We set permissions before any AI step goes live, so it only sees what that step needs. A person approves anything that matters."
+                      "body": "We set permissions before any AI step goes live. It only sees what that step needs. A person approves anything that matters."
                     },
                     {
                       "_key": "con19-q38",
@@ -8829,7 +8829,7 @@
               "_version": 1,
               "_key": "sup35-sec20",
               "width": "spotlight",
-              "heading": "We take the call, and the follow-up.",
+              "heading": "We take the call and the follow-up.",
               "level": "2",
               "body": [
                 {
@@ -8853,7 +8853,7 @@
                     {
                       "_key": "sup35-c10",
                       "title": "We know your setup",
-                      "body": "Your software, connections and accounts are written down, so nobody starts from scratch."
+                      "body": "Your software, connections and accounts are written down. Nobody starts from scratch."
                     },
                     {
                       "_key": "sup35-c11",
@@ -8913,7 +8913,7 @@
               "_version": 1,
               "_key": "sup35-sec30",
               "width": "spotlight",
-              "heading": "Every vendor, in one place.",
+              "heading": "Every vendor in one place.",
               "level": "2",
               "body": [
                 {
@@ -9141,7 +9141,7 @@
               "_version": 1,
               "_key": "ai-26-sec7",
               "width": "spotlight",
-              "heading": "We start with the task, not the tool.",
+              "heading": "We start with the task.",
               "level": "2",
               "body": [
                 {
@@ -9251,7 +9251,7 @@
               "_version": 1,
               "_key": "ai-26-sec19",
               "width": "spotlight",
-              "heading": "Permissions first, then AI.",
+              "heading": "Permissions come before AI.",
               "level": "2",
               "body": [
                 {
@@ -9266,14 +9266,14 @@
                       "_key": "ai-26-c17",
                       "title": "Before AI is turned on",
                       "body": "",
-                      "checklist": "Permissions cleaned up, so people only see their own files\nApproved AI tools chosen for the team\nClient information kept out of public AI tools\nA one-page AI use policy, in plain words\nA person approves anything that matters"
+                      "checklist": "Permissions cleaned up. People only see their own files\nApproved AI tools chosen for the team\nClient information kept out of public AI tools\nA one-page AI use policy, in plain words\nA person approves anything that matters"
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Safety",
-              "sub": "AI tools see whatever the person using them can see. If a salary file is shared too widely, AI can find it in seconds. So we fix who can see what before we turn anything on. We also give your team approved tools, so nobody pastes client details into a free AI account.",
+              "sub": "AI tools see whatever the person using them can see. If a salary file is shared too widely, AI can find it in seconds. So we fix who can see what before we turn anything on. We also give your team approved tools. Nobody pastes client details into a free AI account.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -9420,7 +9420,7 @@
               "_key": "soc62-hero1",
               "width": "spotlight",
               "kicker": "Social media",
-              "heading": "Show up in their feed, *every week.*",
+              "heading": "Show up in their feed *every week.*",
               "level": "1",
               "sub": "You send the photos and videos. We plan the schedule, write the captions and post at the times your customers are online.",
               "body": [],
@@ -9533,7 +9533,7 @@
                 }
               ],
               "kicker": "Our approach",
-              "sub": "A big push posts a lot for one week, then goes quiet. People forget you in the gaps. We post on set days every week, so you stay in their feed.",
+              "sub": "A big push posts a lot for one week, then goes quiet. People forget you in the gaps. We post on set days every week. You stay in their feed.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -9542,7 +9542,7 @@
               "_version": 1,
               "_key": "soc62-sec28",
               "width": "spotlight",
-              "heading": "A month planned, posted at the right time.",
+              "heading": "A month planned and posted on time.",
               "level": "2",
               "body": [
                 {
@@ -9782,7 +9782,7 @@
               "_key": "bus49-hero1",
               "width": "spotlight",
               "kicker": "Business profiles",
-              "heading": "Show up on the map, *wherever people look.*",
+              "heading": "Show up on the map *wherever people look.*",
               "level": "1",
               "sub": "We set up your Google, Bing and Apple business profiles, complete them so they’re on brand, and keep them active with monthly posts and replies to your reviews.",
               "body": [],
@@ -9799,7 +9799,7 @@
               "_version": 1,
               "_key": "bus49-sec8",
               "width": "spotlight",
-              "heading": "Your business, on every major map.",
+              "heading": "Your business on every major map.",
               "level": "2",
               "body": [
                 {
@@ -9853,7 +9853,7 @@
               "_version": 1,
               "_key": "bus49-sec23",
               "width": "spotlight",
-              "heading": "The same details, everywhere.",
+              "heading": "The same details everywhere.",
               "level": "2",
               "body": [
                 {
@@ -10130,7 +10130,7 @@
               "_key": "rev92-hero1",
               "width": "spotlight",
               "kicker": "Reviews and email campaigns",
-              "heading": "More Google reviews, *more repeat jobs.*",
+              "heading": "More Google reviews and *more repeat jobs.*",
               "level": "1",
               "sub": "We add a review request to your receipts and payment thank-you notes, and keep past clients in touch with a regular newsletter.",
               "body": [],
@@ -10195,7 +10195,7 @@
                 }
               ],
               "kicker": "Our approach",
-              "sub": "The best time to ask is right after the job, while it’s fresh. We add the ask to the receipt or thank-you note your payment system already sends. It goes out after every payment, so nobody on your team has to remember to ask.",
+              "sub": "The best time to ask is right after the job, while it’s fresh. We add the ask to the receipt or thank-you note your payment system already sends. It goes out after every payment. Nobody on your team has to remember to ask.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -10249,7 +10249,7 @@
                 }
               ],
               "kicker": "Why reviews matter",
-              "sub": "People check your reviews before they call, book or visit. Most happy customers will leave one if you ask. Recent reviews count the most, so a steady flow after every job beats one big push.",
+              "sub": "People check your reviews before they call, book or visit. Most happy customers will leave one if you ask. Recent reviews count the most. A steady flow after every job beats one big push.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -10475,7 +10475,7 @@
               "_version": 1,
               "_key": "crm20-sec1",
               "width": "spotlight",
-              "heading": "Every lead and customer, *in one place.*",
+              "heading": "Every lead and customer *in one place.*",
               "level": "1",
               "body": [],
               "kicker": "CRM software",
@@ -10526,7 +10526,7 @@
                 }
               ],
               "kicker": "Three common choices",
-              "sub": "Some businesses follow a sales pipeline. Others book jobs. A CRM built for the wrong one gets ignored, so we start with how your team actually works.",
+              "sub": "Some businesses follow a sales pipeline. Others book jobs. A CRM built for the wrong one gets ignored. We start with how your team actually works.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -10664,7 +10664,7 @@
               "_version": 1,
               "_key": "crm20-sec33",
               "width": "spotlight",
-              "heading": "A lead entered once, followed all the way to paid.",
+              "heading": "A lead entered once and followed to paid.",
               "level": "2",
               "body": [
                 {
@@ -10762,7 +10762,7 @@
                     {
                       "_type": "span",
                       "_key": "crm20-s37",
-                      "text": "When a salesperson leaves, their leads and deals are handed to someone else that day, so no customer falls out of sight.",
+                      "text": "When a salesperson leaves, their leads and deals are handed to someone else that day. No customer falls out of sight.",
                       "marks": []
                     }
                   ]
@@ -10778,7 +10778,7 @@
               "_version": 1,
               "_key": "crm20-sec44",
               "width": "spotlight",
-              "heading": "Off spreadsheets, or onto a better CRM.",
+              "heading": "Off spreadsheets and onto a better CRM.",
               "level": "2",
               "body": [
                 {
@@ -10872,7 +10872,7 @@
                     {
                       "_key": "crm20-q51",
                       "summary": "What happens when a salesperson leaves?",
-                      "body": "Their leads and deals are reassigned the day they leave, and their access is removed, so no customer is forgotten."
+                      "body": "Their leads and deals are reassigned the day they leave, and their access is removed. No customer is forgotten."
                     },
                     {
                       "_key": "crm20-q52",
@@ -10908,7 +10908,7 @@
               "_version": 1,
               "_key": "inv21-sec1",
               "width": "spotlight",
-              "heading": "From quote to paid, *with less chasing.*",
+              "heading": "From quote to paid *with less chasing.*",
               "level": "1",
               "body": [],
               "kicker": "Quotes, invoices and payments",
@@ -10951,7 +10951,7 @@
                     {
                       "_key": "inv21-c5",
                       "title": "QuickBooks",
-                      "body": "Estimates and invoices built into your books, so paid invoices are already in the right place.",
+                      "body": "Estimates and invoices built into your books. Paid invoices are already in the right place.",
                       "checklist": "Estimates\nBookkeeping"
                     },
                     {
@@ -11067,7 +11067,7 @@
               "_version": 1,
               "_key": "inv21-sec26",
               "width": "spotlight",
-              "heading": "Set up once, so every quote and invoice runs the same way.",
+              "heading": "Set up once. Every quote and invoice runs the same way.",
               "level": "2",
               "body": [
                 {
@@ -11184,7 +11184,7 @@
               "_version": 1,
               "_key": "inv21-sec41",
               "width": "spotlight",
-              "heading": "Checked every month, so quoting and billing never stall.",
+              "heading": "Checked every month so billing never stalls.",
               "level": "2",
               "body": [
                 {
@@ -11213,7 +11213,7 @@
                     {
                       "_type": "span",
                       "_key": "inv21-s40",
-                      "text": "When prices or taxes change, we update your quote and invoice templates once, so everything after that is right.",
+                      "text": "When prices or taxes change, we update your quote and invoice templates once. Everything after that is right.",
                       "marks": []
                     }
                   ]
@@ -11229,7 +11229,7 @@
               "_version": 1,
               "_key": "inv21-sec47",
               "width": "spotlight",
-              "heading": "Off Word and spreadsheets, or onto a better tool.",
+              "heading": "Off Word and spreadsheets and onto a better tool.",
               "level": "2",
               "body": [
                 {
@@ -11252,7 +11252,7 @@
                     {
                       "_key": "inv21-i45",
                       "title": "Move your clients",
-                      "text": "Clients, open quotes and unpaid invoices come across, so nothing gets lost."
+                      "text": "Clients, open quotes and unpaid invoices come across. Nothing gets lost."
                     },
                     {
                       "_key": "inv21-i46",
@@ -11396,7 +11396,7 @@
                     {
                       "_key": "hr22-c4",
                       "title": "Rippling",
-                      "body": "HR that connects to hundreds of apps, so new hires get their accounts on day one.",
+                      "body": "HR that connects to hundreds of apps. New hires get their accounts on day one.",
                       "checklist": "Records\nApp access"
                     },
                     {
@@ -11500,7 +11500,7 @@
               "_version": 1,
               "_key": "hr22-sec23",
               "width": "spotlight",
-              "heading": "The HR record should set up the accounts, not an email chain.",
+              "heading": "The HR record should set up the accounts instead of an email chain.",
               "level": "2",
               "body": [
                 {
@@ -11551,7 +11551,7 @@
               "_version": 1,
               "_key": "hr22-sec33",
               "width": "spotlight",
-              "heading": "One change in HR, followed everywhere.",
+              "heading": "One change in HR reaches everything.",
               "level": "2",
               "body": [
                 {
@@ -11649,14 +11649,14 @@
                     {
                       "_type": "span",
                       "_key": "hr22-s37",
-                      "text": "Each month we compare the staff list with every account, so access never outlives a job.",
+                      "text": "Each month we compare the staff list with every account. Access never outlives a job.",
                       "marks": []
                     }
                   ]
                 }
               ],
               "kicker": "How we look after it",
-              "sub": "Employee records hold some of your most private information. We set who can see what, so managers see their team and only a few people see pay.",
+              "sub": "Employee records hold some of your most private information. We set who can see what. Managers see their team and only a few people see pay.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -11693,7 +11693,7 @@
                     {
                       "_key": "hr22-i43",
                       "title": "Connect it",
-                      "text": "We link it to your other apps, so joining and leaving runs on its own."
+                      "text": "We link it to your other apps. Joining and leaving runs on its own."
                     }
                   ]
                 }
@@ -11795,7 +11795,7 @@
               "_version": 1,
               "_key": "com23-sec1",
               "width": "spotlight",
-              "heading": "Chat and meetings, *in one place your team actually uses.*",
+              "heading": "Chat and meetings *in one place your team uses.*",
               "level": "1",
               "body": [],
               "kicker": "Communication software",
@@ -11812,7 +11812,7 @@
               "_version": 1,
               "_key": "com23-sec7",
               "width": "spotlight",
-              "heading": "Usually, the right one comes with your suite.",
+              "heading": "The right one usually comes with your suite.",
               "level": "2",
               "body": [
                 {
@@ -11936,7 +11936,7 @@
               "_version": 1,
               "_key": "com23-sec23",
               "width": "spotlight",
-              "heading": "One place to talk, not four.",
+              "heading": "One place to talk.",
               "level": "2",
               "body": [
                 {
@@ -11984,7 +11984,7 @@
               "_version": 1,
               "_key": "com23-sec32",
               "width": "spotlight",
-              "heading": "The right message, in the right channel.",
+              "heading": "The right message in the right channel.",
               "level": "2",
               "body": [
                 {
@@ -12093,7 +12093,7 @@
               "_version": 1,
               "_key": "com23-sec43",
               "width": "spotlight",
-              "heading": "Moving from Slack to Teams, or the other way?",
+              "heading": "Moving from Slack to Teams or the other way?",
               "level": "2",
               "body": [
                 {
@@ -12223,7 +12223,7 @@
               "_version": 1,
               "_key": "prd24-sec1",
               "width": "spotlight",
-              "heading": "Email, files and documents. *Set up right, and kept that way.*",
+              "heading": "Email, files and documents. *Set up right and kept that way.*",
               "level": "1",
               "body": [],
               "kicker": "Productivity software",
@@ -12370,7 +12370,7 @@
               "_version": 1,
               "_key": "prd24-sec26",
               "width": "spotlight",
-              "heading": "AI that knows your files, set up safely.",
+              "heading": "AI that knows your files and is set up safely.",
               "level": "2",
               "body": [
                 {
@@ -12385,7 +12385,7 @@
                       "_key": "prd24-c20",
                       "title": "Before AI tools are turned on, every time",
                       "body": "",
-                      "checklist": "File sharing checked, so AI only finds what each person should see\nBusiness plans, not personal accounts\nLicences only for the people who’ll use them\nA short how-to for the tasks it does well"
+                      "checklist": "File sharing checked. AI only finds what each person should see\nBusiness plans, not personal accounts\nLicences only for the people who’ll use them\nA short how-to for the tasks it does well"
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -12569,7 +12569,7 @@
                 }
               ],
               "kicker": "How we look after it",
-              "sub": "Productivity suites change often. New features arrive, prices move, and sharing settings drift as people come and go. We keep an eye on all of it, so you don’t have to.",
+              "sub": "Productivity suites change often. New features arrive, prices move, and sharing settings drift as people come and go. We keep an eye on all of it. You don’t have to.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -12677,12 +12677,12 @@
                     {
                       "_key": "prd24-q59",
                       "summary": "Do our files stay private when we use AI?",
-                      "body": "With the right setup, yes. We use business plans and fix file sharing first, so AI only sees what each person is allowed to see."
+                      "body": "With the right setup, yes. We use business plans and fix file sharing first. AI only sees what each person is allowed to see."
                     },
                     {
                       "_key": "prd24-q60",
                       "summary": "Do you manage our laptops and phones?",
-                      "body": "No. We don’t set up or wipe devices. We remove access to every account, so a returned or lost device can’t get in."
+                      "body": "No. We don’t set up or wipe devices. We remove access to every account. A returned or lost device can’t get in."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -12855,7 +12855,7 @@
               "_version": 1,
               "_key": "bkp25-sec25",
               "width": "spotlight",
-              "heading": "When systems disagree, someone fixes it by hand.",
+              "heading": "Someone fixes disagreeing systems by hand.",
               "level": "2",
               "body": [
                 {
@@ -12984,7 +12984,7 @@
               "_version": 1,
               "_key": "bkp25-sec41",
               "width": "spotlight",
-              "heading": "The line, stated plainly.",
+              "heading": "Where the line sits.",
               "level": "2",
               "body": [
                 {
@@ -13035,7 +13035,7 @@
               "_version": 1,
               "_key": "bkp25-sec46",
               "width": "spotlight",
-              "heading": "Checked every month, before your accountant needs it.",
+              "heading": "Checked every month before your accountant needs it.",
               "level": "2",
               "body": [
                 {
@@ -13071,7 +13071,7 @@
                 }
               ],
               "kicker": "How we look after it",
-              "sub": "A bank feed that quietly stops syncing can leave months of gaps. We check every connection monthly, so your accountant isn’t the one who finds the problem at year end.",
+              "sub": "A bank feed that quietly stops syncing can leave months of gaps. We check every connection monthly. Your accountant isn’t the one who finds the problem at year end.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -13210,7 +13210,7 @@
               "_version": 1,
               "_key": "job26-sec1",
               "width": "spotlight",
-              "heading": "What’s promised, *and what’s actually done.*",
+              "heading": "What’s promised *and what’s actually done.*",
               "level": "1",
               "body": [],
               "kicker": "Job and project tracking software",
@@ -13227,7 +13227,7 @@
               "_version": 1,
               "_key": "job26-sec7",
               "width": "spotlight",
-              "heading": "Jobs in the field, or projects in the office.",
+              "heading": "Jobs in the field or projects in the office.",
               "level": "2",
               "body": [
                 {
@@ -13267,7 +13267,7 @@
                 }
               ],
               "kicker": "Two kinds of work",
-              "sub": "Field crews need scheduling, directions and job notes on a phone. Office teams need tasks, deadlines and time tracking. Picking the wrong kind shows up fast, so we start with how your work actually moves.",
+              "sub": "Field crews need scheduling, directions and job notes on a phone. Office teams need tasks, deadlines and time tracking. Picking the wrong kind shows up fast. We start with how your work actually moves.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -13357,7 +13357,7 @@
               "_version": 1,
               "_key": "job26-sec24",
               "width": "spotlight",
-              "heading": "Promised and done, in the same place.",
+              "heading": "Promised and done in the same place.",
               "level": "2",
               "body": [
                 {
@@ -13474,7 +13474,7 @@
               "_version": 1,
               "_key": "job26-sec39",
               "width": "spotlight",
-              "heading": "Ready for busy season, and quiet season.",
+              "heading": "Ready for busy and quiet seasons.",
               "level": "2",
               "body": [
                 {
@@ -13503,7 +13503,7 @@
                     {
                       "_type": "span",
                       "_key": "job26-s38",
-                      "text": "Each month we test that finished jobs still turn into invoices, so nothing slips through between the field and the office.",
+                      "text": "Each month we test that finished jobs still turn into invoices. Nothing slips through between the field and the office.",
                       "marks": []
                     }
                   ]
@@ -13519,7 +13519,7 @@
               "_version": 1,
               "_key": "job26-sec45",
               "width": "spotlight",
-              "heading": "Off the whiteboard, or onto a better tool.",
+              "heading": "Off the whiteboard and onto a better tool.",
               "level": "2",
               "body": [
                 {
@@ -13613,7 +13613,7 @@
                     {
                       "_key": "job26-q52",
                       "summary": "What about seasonal crews?",
-                      "body": "We add them when the season starts and remove them when it ends, so you only pay for the months they’re working."
+                      "body": "We add them when the season starts and remove them when it ends. You only pay for the months they’re working."
                     },
                     {
                       "_key": "job26-q53",
