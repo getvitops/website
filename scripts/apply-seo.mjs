@@ -44,7 +44,8 @@ const api = async (path, init) => {
 };
 
 let failed = 0;
-for (const [slug, { title, description }] of Object.entries(seo)) {
+for (const [slug, entry] of Object.entries(seo)) {
+  const { title, description, noIndex } = entry;
   try {
     if (dry) {
       console.log(`${slug}: ${title}`);
@@ -53,7 +54,14 @@ for (const [slug, { title, description }] of Object.entries(seo)) {
     const { item, _rev } = await api(`/content/pages/${slug}`);
     await api(`/content/pages/${item.id}`, {
       method: 'PUT',
-      body: JSON.stringify({ seo: { title: bare(title), description }, _rev }),
+      body: JSON.stringify({
+        seo: {
+          ...(title ? { title: bare(title) } : {}),
+          ...(description ? { description } : {}),
+          ...(noIndex ? { noIndex: true } : {}),
+        },
+        _rev,
+      }),
     });
     console.log(`ok ${slug}`);
   } catch (e) {

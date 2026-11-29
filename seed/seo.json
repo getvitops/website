@@ -118,5 +118,14 @@
   "estimate": {
     "title": "Cost Estimator: Software and Marketing",
     "description": "Estimate your monthly cost for software management, websites and digital marketing. Pick a package or build your own. Setup fees included."
+  },
+  "privacy": {
+    "noIndex": true
+  },
+  "terms": {
+    "noIndex": true
+  },
+  "cookies": {
+    "noIndex": true
   }
 }
