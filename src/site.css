@@ -606,3 +606,14 @@ a.link:hover {
   scale: 1;
   border-color: var(--color-pine-400);
 }
+
+/* ── Mock parity: quiet neutral cards and estimator group titles ───────────────────────
+   A card on a neutral tone paints a bright edge; the mocks use the faint line. Estimator group
+   legends use the `heading` role, which is too large for a fieldset title. */
+.card.tone:not(.tone--tint):not(.tone--solid) {
+  border-color: var(--color-border-neutral-muted);
+}
+fieldset > legend.font-heading {
+  font-size: var(--text-l);
+  font-weight: 600;
+}

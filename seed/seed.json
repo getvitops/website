@@ -4864,49 +4864,49 @@
                       "_key": "i981",
                       "title": "Dental and health clinics",
                       "body": "Front desks that can’t wait on a software fix while patients are in the room, and patient privacy rules under PHIPA.",
-                      "checklist": "IT: Patient software and access by role\nMarketing: Online booking and Google reviews\nTools: Jane, OSCAR, Dentrix, ClearDent"
+                      "checklist": "Software: Patient software and access by role\nMarketing: Online booking and Google reviews\nTools: Jane, OSCAR, Dentrix, ClearDent"
                     },
                     {
                       "_key": "i982",
                       "title": "Trades and home services",
                       "body": "Crews on job sites, calls that need a quick quote, and busy seasons that don’t wait.",
-                      "checklist": "IT: Jobs, quotes and seasonal crews\nMarketing: Google profile, Local Services Ads, reviews\nTools: Jobber, Housecall Pro, CompanyCam"
+                      "checklist": "Software: Jobs, quotes and seasonal crews\nMarketing: Google profile, Local Services Ads, reviews\nTools: Jobber, Housecall Pro, CompanyCam"
                     },
                     {
                       "_key": "i983",
                       "title": "Professional services",
                       "body": "Accounting, legal and consulting firms, where client files must only be seen by the right people.",
-                      "checklist": "IT: File access, proposals and billing\nMarketing: Website, search and LinkedIn\nTools: Clio, Ignition, Karbon, QuickBooks"
+                      "checklist": "Software: File access, proposals and billing\nMarketing: Website, search and LinkedIn\nTools: Clio, Ignition, Karbon, QuickBooks"
                     },
                     {
                       "_key": "i984",
                       "title": "Insurance and mortgage brokerages",
                       "body": "Licensed advisors, private client information and FSRA rules on how you work and advertise.",
-                      "checklist": "IT: CRM, e-signatures and advisor accounts\nMarketing: Reviews and client newsletters\nTools: Zoho CRM, HubSpot, DocuSign"
+                      "checklist": "Software: CRM, e-signatures and advisor accounts\nMarketing: Reviews and client newsletters\nTools: Zoho CRM, HubSpot, DocuSign"
                     },
                     {
                       "_key": "i985",
                       "title": "Real estate and property management",
                       "body": "Agents who join and leave often, tools that don’t connect cleanly, and RECO rules to follow.",
-                      "checklist": "IT: Fast onboarding and offboarding\nMarketing: Social media and Google profile\nTools: Follow Up Boss, Lone Wolf, Buildium"
+                      "checklist": "Software: Fast onboarding and offboarding\nMarketing: Social media and Google profile\nTools: Follow Up Boss, Lone Wolf, Buildium"
                     },
                     {
                       "_key": "i986",
                       "title": "Non-profits and charities",
                       "body": "Tight budgets, volunteers who come and go, and non-profit software pricing you may not be using yet.",
-                      "checklist": "IT: Non-profit licences and volunteer accounts\nMarketing: Donor newsletters and social media\nTools: Microsoft 365, Google Workspace, Zeffy, CanadaHelps"
+                      "checklist": "Software: Non-profit licences and volunteer accounts\nMarketing: Donor newsletters and social media\nTools: Microsoft 365, Google Workspace, Zeffy, CanadaHelps"
                     },
                     {
                       "_key": "i987",
                       "title": "Wellness and fitness studios",
                       "body": "Bookings, memberships and a class schedule that changes every week.",
-                      "checklist": "IT: Booking, payments and staff accounts\nMarketing: Instagram, reviews and email\nTools: Mindbody, Jane, Square"
+                      "checklist": "Software: Booking, payments and staff accounts\nMarketing: Instagram, reviews and email\nTools: Mindbody, Jane, Square"
                     },
                     {
                       "_key": "i988",
                       "title": "Automotive repair and detail shops",
                       "body": "Bookings, parts and estimates, and customers who choose a shop by its reviews.",
-                      "checklist": "IT: Shop software, estimates and payments\nMarketing: Google profile and review requests\nTools: Tekmetric, Shopmonkey, Mitchell 1, Protractor"
+                      "checklist": "Software: Shop software, estimates and payments\nMarketing: Google profile and review requests\nTools: Tekmetric, Shopmonkey, Mitchell 1, Protractor"
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
