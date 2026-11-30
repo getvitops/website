@@ -323,7 +323,7 @@
   --stats-figure-size: var(--text-3xl);
 }
 /* Below a wide viewport the tiles stack one per row, so a card never squeezes its text beside the figure. */
-@media (max-width: 75rem) {
+@media (max-width: 80rem) {
   .stats--tiles {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
