@@ -94,7 +94,9 @@ content path.
     `/vitops/icons.svg`), shown above or beside the title.
 54. **Multiple-select chips.** The mock contact form picks topics with toggle chips. **Fix:** a web component in the
     toolkit (a group of checkbox-backed toggles that submits like a checkbox group and works without JavaScript).
-    This site uses the default multiple select until then.
+    Interim here: a site.css rule lays a `fieldset.form-group` of `.custom-check` labels out as a wrapping row of
+    outlined tags (checked = pine border, box hidden, the native input keeps focus). That covers the look; the
+    component is still wanted for the single-select "I’m interested in" chips and for a shared pattern.
 55. **Sub-navigation bar.** Built here from a `vitops_widgetArea` holding one paragraph (the page name in bold, then
     links, the last link at the far end) plus `.vt-subnav` in `src/site.css`; four areas exist
     (`subnav-software`, `subnav-marketing`, `subnav-dashboard`, `subnav-software-detail`,
