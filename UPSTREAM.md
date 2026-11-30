@@ -105,6 +105,13 @@ content path.
     tags on one row) and `vt-rows` (cards as rows). **Fix if taken:** a `variant` on `vitops_callout` for the bar, and
     `rows` and `tags` variants on `vitops_cards`, so the site CSS can go.
 
+57. **`.rhythm > * + *` counts hidden siblings.** `vitops_form` always renders its success and error notices
+    (`.form-notice--target`, `display: none` until the URL fragment names one) before the `<form>`, so the form is the
+    third child of `.form-block.rhythm` and takes the rhythm margin, which leaves a blank band at the top of every form
+    card. The flow selector matches by position, so no change to `.rhythm` can know a sibling is hidden. **Local
+    fix:** `.form-block:not(:has(.form-notice--target:target)) > form { margin-block-start: 0 }`. **Fix:** put that rule
+    in the form block's own CSS, or render the notices after the form.
+
 ## Local block registry
 
 All site-local blocks are `local (watch)`: retire each when its upstream shape ships.

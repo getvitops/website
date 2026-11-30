@@ -731,3 +731,10 @@ fieldset > legend.font-heading {
   border-radius: 0;
   background: transparent;
 }
+
+/* The form's success and error notices are always in the markup and hidden until the URL fragment names one.
+   A hidden sibling still counts for `.rhythm > * + *`, so the form below them took a top margin and the block
+   started with a blank band. With no notice showing, the form sits at the top. UPSTREAM.md 57. */
+.form-block:not(:has(.form-notice--target:target)) > form {
+  margin-block-start: 0;
+}
