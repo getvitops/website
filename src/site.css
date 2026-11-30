@@ -617,3 +617,94 @@ fieldset > legend.font-heading {
   font-size: var(--text-l);
   font-weight: 600;
 }
+
+/* ── Mock parity: tool rows, link bars and open FAQ ────────────────────────────────────
+   All three compose existing blocks with a class; none is a site-specific block.
+   `vt-tools`: a one-column `vitops_cards` whose cards have a title and a checklist. Title left, the
+   tools as small outlined tags on one row. */
+.vt-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.vt-tools > .card {
+  display: grid;
+  grid-template-rows: none;
+  grid-row: auto;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding-block: 0.875rem;
+}
+.vt-tools > .card > * {
+  margin: 0;
+}
+.vt-tools .list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.vt-tools .list__item {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  border-block-width: 1px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted, inherit);
+}
+.vt-tools .list__item::before,
+.vt-tools .list__item::after {
+  display: none;
+}
+@media (max-width: 48rem) {
+  .vt-tools > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* `vt-bar`: a `vitops_callout` with no heading, used as a one-line link bar: text left, link right. */
+.callout.vt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 1.25rem;
+  text-align: start;
+}
+.vt-bar .callout__body,
+.vt-bar .callout__text {
+  margin: 0;
+}
+.vt-bar .callout__actions {
+  margin: 0;
+}
+.vt-bar .cta {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--color-pine-400);
+  font-weight: 600;
+}
+
+/* `vt-faq`: every question open, two to a row, as cards. */
+.accordion.vt-faq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.accordion.vt-faq > details {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-inline-size: 18rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-m, 0.5rem);
+  background: var(--color-bg-neutral-x-muted);
+}
+.accordion.vt-faq summary {
+  pointer-events: none;
+  font-weight: 600;
+}
+.accordion.vt-faq .details-icon {
+  display: none;
+}

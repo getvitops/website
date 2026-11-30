@@ -4082,35 +4082,41 @@
                     {
                       "_key": "i234",
                       "summary": "Do I have to sign a long contract?",
-                      "body": "No. All services are month to month with 30 days’ notice. Websites have a one-time setup cost."
+                      "body": "No. All services are month to month with 30 days’ notice. Websites have a one-time setup cost.",
+                      "open": true
                     },
                     {
                       "_key": "i235",
                       "summary": "Can you work with my current website?",
-                      "body": "Usually, yes. If fixing it would cost more than building a new one, we’ll tell you."
+                      "body": "Usually, yes. If fixing it would cost more than building a new one, we’ll tell you.",
+                      "open": true
                     },
                     {
                       "_key": "i236",
                       "summary": "Do I need a new website to run ads?",
-                      "body": "No. If your site is in good shape, we’ll say so and put your budget into ads instead."
+                      "body": "No. If your site is in good shape, we’ll say so and put your budget into ads instead.",
+                      "open": true
                     },
                     {
                       "_key": "i237",
                       "summary": "What is AI search, and does it matter?",
-                      "body": "More people now ask tools like ChatGPT or Google’s AI who to call. We set up your site so these tools can find and recommend you. It’s included with SEO."
+                      "body": "More people now ask tools like ChatGPT or Google’s AI who to call. We set up your site so these tools can find and recommend you. It’s included with SEO.",
+                      "open": true
                     },
                     {
                       "_key": "i238",
                       "summary": "How are you different from a marketing agency?",
-                      "body": "Most agencies report on clicks. Because we can also manage the tools your team uses, we can follow a lead all the way to a booked job and show you which marketing brings in money."
+                      "body": "Most agencies report on clicks. Because we can also manage the tools your team uses, we can follow a lead all the way to a booked job and show you which marketing brings in money.",
+                      "open": true
                     },
                     {
                       "_key": "i239",
                       "summary": "Will you manage my Google listing?",
-                      "body": "Yes, along with Bing and Apple. For many local businesses, it’s the thing that makes the biggest difference in the first month."
+                      "body": "Yes, along with Bing and Apple. For many local businesses, it’s the thing that makes the biggest difference in the first month.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "anchor": "faq"
@@ -4293,25 +4299,29 @@
                     {
                       "_key": "q919",
                       "summary": "Where do you work?",
-                      "body": "We’re based in Ottawa and work across Ontario. Most of our work is done remotely. We also work with businesses across Canada."
+                      "body": "We’re based in Ottawa and work across Ontario. Most of our work is done remotely. We also work with businesses across Canada.",
+                      "open": true
                     },
                     {
                       "_key": "q920",
                       "summary": "How fast do you reply?",
-                      "body": "A partner replies personally, usually the same or next business day."
+                      "body": "A partner replies personally, usually the same or next business day.",
+                      "open": true
                     },
                     {
                       "_key": "q921",
                       "summary": "Do you work with businesses outside Ottawa?",
-                      "body": "Yes. Our work is done remotely, wherever you are. If you’d like to meet in person first, we’re happy to meet in Ottawa."
+                      "body": "Yes. Our work is done remotely, wherever you are. If you’d like to meet in person first, we’re happy to meet in Ottawa.",
+                      "open": true
                     },
                     {
                       "_key": "q922",
                       "summary": "Can I just call?",
-                      "body": "Yes. Our phone number goes straight to a partner."
+                      "body": "Yes. Our phone number goes straight to a partner.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -4784,35 +4794,41 @@
                     {
                       "_key": "q972",
                       "summary": "Do I have to sign a contract?",
-                      "body": "No. Everything is month to month with 30 days’ notice. A yearly commitment is optional and waives the Managed software setup fee."
+                      "body": "No. Everything is month to month with 30 days’ notice. A yearly commitment is optional and waives the Managed software setup fee.",
+                      "open": true
                     },
                     {
                       "_key": "q973",
                       "summary": "Is the software included in the price?",
-                      "body": "No. You buy your software licences from the vendor at their price. Our fee is for the work. If we can get you a better price through our partners, we pass it on."
+                      "body": "No. You buy your software licences from the vendor at their price. Our fee is for the work. If we can get you a better price through our partners, we pass it on.",
+                      "open": true
                     },
                     {
                       "_key": "q974",
                       "summary": "Who counts as a user?",
-                      "body": "Anyone with a paid software licence, including staff and contractors. People who don’t use any software aren’t counted."
+                      "body": "Anyone with a paid software licence, including staff and contractors. People who don’t use any software aren’t counted.",
+                      "open": true
                     },
                     {
                       "_key": "q975",
                       "summary": "Is 2-step login extra?",
-                      "body": "No. It’s part of every Managed software plan, on every account."
+                      "body": "No. It’s part of every Managed software plan, on every account.",
+                      "open": true
                     },
                     {
                       "_key": "q976",
                       "summary": "Are there any hidden fees?",
-                      "body": "No. Ad spend and one-time projects are always listed separately. You know exactly what you’re paying for."
+                      "body": "No. Ad spend and one-time projects are always listed separately. You know exactly what you’re paying for.",
+                      "open": true
                     },
                     {
                       "_key": "q977",
                       "summary": "Can you host my website in Canada?",
-                      "body": "Not yet. We’re working on a fully Canadian hosting option. If you need it for a regulator or a client contract, let us know."
+                      "body": "Not yet. We’re working on a fully Canadian hosting option. If you need it for a regulator or a client contract, let us know.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ]
             }
@@ -5019,35 +5035,41 @@
                     {
                       "_key": "q1001",
                       "summary": "Do you only work with these industries?",
-                      "body": "No. These are the ones we know best. We work with any small business that fits, and we’ll tell you if we need time to learn your setup."
+                      "body": "No. These are the ones we know best. We work with any small business that fits, and we’ll tell you if we need time to learn your setup.",
+                      "open": true
                     },
                     {
                       "_key": "q1002",
                       "summary": "What size of business do you work with?",
-                      "body": "Usually 5 to 150 people. Smaller teams often start with our Launch package."
+                      "body": "Usually 5 to 150 people. Smaller teams often start with our Launch package.",
+                      "open": true
                     },
                     {
                       "_key": "q1003",
                       "summary": "Do you know our industry’s rules?",
-                      "body": "We know the basics, like PHIPA for clinics and FSRA for brokers, and set up software with them in mind. We’re not lawyers, and this isn’t legal advice."
+                      "body": "We know the basics, like PHIPA for clinics and FSRA for brokers, and set up software with them in mind. We’re not lawyers, and this isn’t legal advice.",
+                      "open": true
                     },
                     {
                       "_key": "q1004",
                       "summary": "Do you work outside Ottawa?",
-                      "body": "Yes. We’re based in Ottawa and work with businesses across Ontario. Most of our work is done remotely."
+                      "body": "Yes. We’re based in Ottawa and work with businesses across Ontario. Most of our work is done remotely.",
+                      "open": true
                     },
                     {
                       "_key": "q1005",
                       "summary": "Can you show us work in our industry?",
-                      "body": "Yes. Ask us, and we’ll share examples from businesses like yours. Case studies are coming to this page soon."
+                      "body": "Yes. Ask us, and we’ll share examples from businesses like yours. Case studies are coming to this page soon.",
+                      "open": true
                     },
                     {
                       "_key": "q1006",
                       "summary": "Is there funding for this?",
-                      "body": "Often. Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding)."
+                      "body": "Often. Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding).",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -5395,10 +5417,11 @@
                     {
                       "_key": "q1049",
                       "summary": "What’s the difference between onboarding and offboarding?",
-                      "body": "Onboarding is setting up a new hire’s accounts and access. Offboarding is closing them when someone leaves."
+                      "body": "Onboarding is setting up a new hire’s accounts and access. Offboarding is closing them when someone leaves.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -5666,25 +5689,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "p1080",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1081",
-                      "text": "Filling out a cyber insurance form? We help you answer the security questions, with proof.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "al1082",
-                  "label": "Get help",
-                  "href": "/contact",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "al1082-bar",
+                  "heading": "",
+                  "body": "Filling out a cyber insurance form? We help you answer the security questions, with proof.",
+                  "primaryLabel": "Get help",
+                  "primaryHref": "/contact",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "If something happens",
@@ -5753,40 +5765,47 @@
                     {
                       "_key": "q1088",
                       "summary": "Doesn’t Microsoft already back up my data?",
-                      "body": "Microsoft keeps its service running, but deleted email can only be recovered for 14 days by default, up to 30. After that, it’s gone. A separate backup covers you for longer."
+                      "body": "Microsoft keeps its service running, but deleted email can only be recovered for 14 days by default, up to 30. After that, it’s gone. A separate backup covers you for longer.",
+                      "open": true
                     },
                     {
                       "_key": "q1089",
                       "summary": "How fast can you restore files?",
-                      "body": "It depends on how much needs restoring. A single file or email is usually quick, and a whole mailbox takes longer. We start as soon as you tell us during business hours."
+                      "body": "It depends on how much needs restoring. A single file or email is usually quick, and a whole mailbox takes longer. We start as soon as you tell us during business hours.",
+                      "open": true
                     },
                     {
                       "_key": "q1090",
                       "summary": "Do you manage our laptops and phones?",
-                      "body": "No. We don’t manage laptops or phones. We protect the accounts on them. If you need device protection, we’ll point you to someone who does it properly."
+                      "body": "No. We don’t manage laptops or phones. We protect the accounts on them. If you need device protection, we’ll point you to someone who does it properly.",
+                      "open": true
                     },
                     {
                       "_key": "q1091",
                       "summary": "Will this make us hack-proof?",
-                      "body": "No one can promise that. The basics we set up stop the most common attacks, and backups mean you can recover if something gets through."
+                      "body": "No one can promise that. The basics we set up stop the most common attacks, and backups mean you can recover if something gets through.",
+                      "open": true
                     },
                     {
                       "_key": "q1092",
                       "summary": "Can you help with our cyber insurance form?",
-                      "body": "Yes, for the account and backup questions, like 2-step login and backups. Insurers also ask about device protection, which we don’t provide. We’ll point you to someone who does."
+                      "body": "Yes, for the account and backup questions, like 2-step login and backups. Insurers also ask about device protection, which we don’t provide. We’ll point you to someone who does.",
+                      "open": true
                     },
                     {
                       "_key": "q1093",
                       "summary": "What do we do if we’re hacked?",
-                      "body": "Call us. We follow your incident plan: lock affected accounts, restore from backup and record what happened."
+                      "body": "Call us. We follow your incident plan: lock affected accounts, restore from backup and record what happened.",
+                      "open": true
                     },
                     {
                       "_key": "q1094",
                       "summary": "Do we have to report a breach?",
-                      "body": "Under PIPEDA, breaches with a real risk of significant harm must be reported, and every breach must be recorded for 24 months. We’re not lawyers, and this isn’t legal advice."
+                      "body": "Under PIPEDA, breaches with a real risk of significant harm must be reported, and every breach must be recorded for 24 months. We’re not lawyers, and this isn’t legal advice.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -6082,35 +6101,41 @@
                     {
                       "_key": "q1128",
                       "summary": "Is the Canada Digital Adoption Program (CDAP) still available?",
-                      "body": "No. The Canada Digital Adoption Program has ended, even though many websites still describe it as open."
+                      "body": "No. The Canada Digital Adoption Program has ended, even though many websites still describe it as open.",
+                      "open": true
                     },
                     {
                       "_key": "q1129",
                       "summary": "Can you guarantee we’ll get funded?",
-                      "body": "No, and nobody can. Approval and amounts are decided by the program. We can tell you early and honestly whether you’re likely to qualify."
+                      "body": "No, and nobody can. Approval and amounts are decided by the program. We can tell you early and honestly whether you’re likely to qualify.",
+                      "open": true
                     },
                     {
                       "_key": "q1130",
                       "summary": "Do you charge to help with the application?",
-                      "body": "No. We assess the fit and help document the plan as part of the work. We’re paid for the work the funding supports, not the paperwork."
+                      "body": "No. We assess the fit and help document the plan as part of the work. We’re paid for the work the funding supports, not the paperwork.",
+                      "open": true
                     },
                     {
                       "_key": "q1131",
                       "summary": "What happened to the Technology Demonstration Program?",
-                      "body": "It closed on August 10, 2026, and nothing has replaced it as of our last check. If a similar program opens, we’ll add it here."
+                      "body": "It closed on August 10, 2026, and nothing has replaced it as of our last check. If a similar program opens, we’ll add it here.",
+                      "open": true
                     },
                     {
                       "_key": "q1132",
                       "summary": "Can we apply to DMAP and RMPG?",
-                      "body": "No, only one. We’ll help you decide which one is the better fit for what you want to do."
+                      "body": "No, only one. We’ll help you decide which one is the better fit for what you want to do.",
+                      "open": true
                     },
                     {
                       "_key": "q1133",
                       "summary": "How current is this page?",
-                      "body": "We check every program monthly. This page was last checked in October 2026. Always confirm the details with the program before you apply."
+                      "body": "We check every program monthly. This page was last checked in October 2026. Always confirm the details with the program before you apply.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -6340,25 +6365,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "p1160",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1161",
-                      "text": "Thinking about replacing a tool? See how we help you choose.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "al1162",
-                  "label": "Software selection and setup",
-                  "href": "/software-selection-setup",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "al1162-bar",
+                  "heading": "",
+                  "body": "Thinking about replacing a tool? See how we help you choose.",
+                  "primaryLabel": "Software selection and setup",
+                  "primaryHref": "/software-selection-setup",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Improving your setup",
@@ -6426,35 +6440,41 @@
                     {
                       "_key": "q1168",
                       "summary": "Will cutting licences break anything?",
-                      "body": "No. We check who uses each licence and move any files or settings before anything is cancelled."
+                      "body": "No. We check who uses each licence and move any files or settings before anything is cancelled.",
+                      "open": true
                     },
                     {
                       "_key": "q1169",
                       "summary": "Do you mark up the licences you sell?",
-                      "body": "No. We don’t resell software. You keep your own licences at the vendor’s price. Every saving we find goes straight to you."
+                      "body": "No. We don’t resell software. You keep your own licences at the vendor’s price. Every saving we find goes straight to you.",
+                      "open": true
                     },
                     {
                       "_key": "q1170",
                       "summary": "What if we’re locked into a yearly plan?",
-                      "body": "We note when it renews and plan the change for then. You don’t pay twice."
+                      "body": "We note when it renews and plan the change for then. You don’t pay twice.",
+                      "open": true
                     },
                     {
                       "_key": "q1171",
                       "summary": "How much will we save?",
-                      "body": "It depends on your setup. We won’t promise a number. Your free review shows the real savings before you decide."
+                      "body": "It depends on your setup. We won’t promise a number. Your free review shows the real savings before you decide.",
+                      "open": true
                     },
                     {
                       "_key": "q1172",
                       "summary": "Can you get us non-profit pricing?",
-                      "body": "Microsoft, Google and Zoho all offer non-profit pricing. We’ll tell you which you qualify for and help you move your accounts over."
+                      "body": "Microsoft, Google and Zoho all offer non-profit pricing. We’ll tell you which you qualify for and help you move your accounts over.",
+                      "open": true
                     },
                     {
                       "_key": "q1173",
                       "summary": "Do you cancel anything without asking?",
-                      "body": "No. Every change is made with your OK."
+                      "body": "No. Every change is made with your OK.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -6791,35 +6811,41 @@
                     {
                       "_key": "q1217",
                       "summary": "Do you take a percentage of my ad spend?",
-                      "body": "No. You pay a flat $500 a month for management. Your ad spend goes straight to Google or Facebook, with no markup."
+                      "body": "No. You pay a flat $500 a month for management. Your ad spend goes straight to Google or Facebook, with no markup.",
+                      "open": true
                     },
                     {
                       "_key": "q1218",
                       "summary": "How much should I spend on ads?",
-                      "body": "It depends on your services and area. We’ll suggest a starting budget in your plan, and only recommend more once your ads are bringing in jobs."
+                      "body": "It depends on your services and area. We’ll suggest a starting budget in your plan, and only recommend more once your ads are bringing in jobs.",
+                      "open": true
                     },
                     {
                       "_key": "q1219",
                       "summary": "Who owns the ad accounts?",
-                      "body": "You do. Your Google and Facebook ad accounts stay in your name, and you can see everything."
+                      "body": "You do. Your Google and Facebook ad accounts stay in your name, and you can see everything.",
+                      "open": true
                     },
                     {
                       "_key": "q1220",
                       "summary": "Can you take over my current ads?",
-                      "body": "Yes. We’ll review what you have, keep what’s working and fix the rest."
+                      "body": "Yes. We’ll review what you have, keep what’s working and fix the rest.",
+                      "open": true
                     },
                     {
                       "_key": "q1221",
                       "summary": "Do I need a new website to run ads?",
-                      "body": "Not always. If your site is in good shape, we’ll say so. If it’s slowing you down, we’ll tell you before you spend money sending people to it."
+                      "body": "Not always. If your site is in good shape, we’ll say so. If it’s slowing you down, we’ll tell you before you spend money sending people to it.",
+                      "open": true
                     },
                     {
                       "_key": "q1222",
                       "summary": "How long until I see results?",
-                      "body": "Most campaigns need a few weeks of data before we can tell what’s working. We’ll show you progress at every monthly check-in."
+                      "body": "Most campaigns need a few weeks of data before we can tell what’s working. We’ll show you progress at every monthly check-in.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -7104,35 +7130,41 @@
                     {
                       "_key": "q1255",
                       "summary": "What is AI search?",
-                      "body": "More people now ask tools like ChatGPT or Google’s AI who to call. These tools rely most on your own website, then on reviews and mentions elsewhere, like directories and local “best of” lists. We set up your site so they can understand your business and recommend it."
+                      "body": "More people now ask tools like ChatGPT or Google’s AI who to call. These tools rely most on your own website, then on reviews and mentions elsewhere, like directories and local “best of” lists. We set up your site so they can understand your business and recommend it.",
+                      "open": true
                     },
                     {
                       "_key": "q1256",
                       "summary": "How long does SEO take?",
-                      "body": "Search results build over time. Most businesses start seeing progress within a few months, and it keeps growing as we add pages."
+                      "body": "Search results build over time. Most businesses start seeing progress within a few months, and it keeps growing as we add pages.",
+                      "open": true
                     },
                     {
                       "_key": "q1257",
                       "summary": "Do I have to write anything?",
-                      "body": "No. We write and design every page. You just pick topics and approve the pages in your portal."
+                      "body": "No. We write and design every page. You just pick topics and approve the pages in your portal.",
+                      "open": true
                     },
                     {
                       "_key": "q1258",
                       "summary": "How do I give feedback on a page?",
-                      "body": "Right in your client portal. Leave a comment on the proof, ask for changes, or approve it to go live."
+                      "body": "Right in your client portal. Leave a comment on the proof, ask for changes, or approve it to go live.",
+                      "open": true
                     },
                     {
                       "_key": "q1259",
                       "summary": "Can you guarantee first place on Google?",
-                      "body": "No one can honestly promise that. We focus on the steady work that helps you show up more often, and we show you the results every month."
+                      "body": "No one can honestly promise that. We focus on the steady work that helps you show up more often, and we show you the results every month.",
+                      "open": true
                     },
                     {
                       "_key": "q1260",
                       "summary": "Do you work with my current website?",
-                      "body": "Yes. SEO and AI search works with any website, whether we built it or not. We just need access to add pages and make changes."
+                      "body": "Yes. SEO and AI search works with any website, whether we built it or not. We just need access to add pages and make changes.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -7687,35 +7719,41 @@
                     {
                       "_key": "das48-q69",
                       "summary": "Which tools can connect?",
-                      "body": "Most common small business tools, including QuickBooks, Zoho, HubSpot, Jobber, Google Analytics, Google Business Profile, and Google and Meta ads. Using something else? Ask us."
+                      "body": "Most common small business tools, including QuickBooks, Zoho, HubSpot, Jobber, Google Analytics, Google Business Profile, and Google and Meta ads. Using something else? Ask us.",
+                      "open": true
                     },
                     {
                       "_key": "das48-q70",
                       "summary": "How often does it update?",
-                      "body": "The numbers update on their own. How often depends on the tool, and each tile shows when it last updated."
+                      "body": "The numbers update on their own. How often depends on the tool, and each tile shows when it last updated.",
+                      "open": true
                     },
                     {
                       "_key": "das48-q71",
                       "summary": "Do I need both services?",
-                      "body": "No. With one service, you see that side of your business. With both, you see everything in one place."
+                      "body": "No. With one service, you see that side of your business. With both, you see everything in one place.",
+                      "open": true
                     },
                     {
                       "_key": "das48-q72",
                       "summary": "Can I choose what’s on my dashboard?",
-                      "body": "Yes. We set it up around the numbers that matter to you, and change it as your business grows."
+                      "body": "Yes. We set it up around the numbers that matter to you, and change it as your business grows.",
+                      "open": true
                     },
                     {
                       "_key": "das48-q73",
                       "summary": "Who can see it?",
-                      "body": "Only the people you choose on your team, plus ours. You can add or remove people at any time."
+                      "body": "Only the people you choose on your team, plus ours. You can add or remove people at any time.",
+                      "open": true
                     },
                     {
                       "_key": "das48-q74",
                       "summary": "Does every client get the portal?",
-                      "body": "Yes. Every client gets the client portal at no extra cost, with approvals, requests, reports, vendors and files. The Business Health Dashboard inside it is included when your monthly plan totals over $400."
+                      "body": "Yes. Every client gets the client portal at no extra cost, with approvals, requests, reports, vendors and files. The Business Health Dashboard inside it is included when your monthly plan totals over $400.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -8121,35 +8159,41 @@
                     {
                       "_key": "web97-q49",
                       "summary": "Can I keep my current website?",
-                      "body": "Yes. We can speed up and look after your current site without changing its design. If fixing it would cost more than rebuilding, we’ll tell you."
+                      "body": "Yes. We can speed up and look after your current site without changing its design. If fixing it would cost more than rebuilding, we’ll tell you.",
+                      "open": true
                     },
                     {
                       "_key": "web97-q50",
                       "summary": "What does the 90+ guarantee cover?",
-                      "body": "All four PageSpeed Insights scores on mobile, when your site launches. If any score is under 90, we fix it at no cost."
+                      "body": "All four PageSpeed Insights scores on mobile, when your site launches. If any score is under 90, we fix it at no cost.",
+                      "open": true
                     },
                     {
                       "_key": "web97-q51",
                       "summary": "Do you build websites in English and French?",
-                      "body": "Yes. English and French versions are included."
+                      "body": "Yes. English and French versions are included.",
+                      "open": true
                     },
                     {
                       "_key": "web97-q52",
                       "summary": "Who owns my website?",
-                      "body": "You do. Your website, domain and content stay in your name. If you leave, you take everything with you."
+                      "body": "You do. Your website, domain and content stay in your name. If you leave, you take everything with you.",
+                      "open": true
                     },
                     {
                       "_key": "web97-q53",
                       "summary": "Does my website need to follow AODA?",
-                      "body": "If your business has 50 or more employees in Ontario, yes. Smaller businesses aren’t required to, but an accessible website is still better for everyone."
+                      "body": "If your business has 50 or more employees in Ontario, yes. Smaller businesses aren’t required to, but an accessible website is still better for everyone.",
+                      "open": true
                     },
                     {
                       "_key": "web97-q54",
                       "summary": "How do I test my website’s speed?",
-                      "body": "Use Google’s free PageSpeed Insights tool. Enter your website address and you’ll get four scores out of 100."
+                      "body": "Use Google’s free PageSpeed Insights tool. Enter your website address and you’ll get four scores out of 100.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -8369,25 +8413,14 @@
                   "className": "fade-in slide-up animate-view vt-stats-pine"
                 },
                 {
-                  "_type": "block",
-                  "_key": "sof16-p27",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "sof16-s28",
-                      "text": "New software works best when it talks to the rest.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "sof16-al29",
-                  "label": "Connected software",
-                  "href": "/connected-software",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "sof16-al29-bar",
+                  "heading": "",
+                  "body": "New software works best when it talks to the rest.",
+                  "primaryLabel": "Connected software",
+                  "primaryHref": "/connected-software",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Setup",
@@ -8497,35 +8530,41 @@
                     {
                       "_key": "sof16-q41",
                       "summary": "Do I have to switch software?",
-                      "body": "Often, no. If what you use works, we help you use more of it. We only suggest a change when it saves time or money."
+                      "body": "Often, no. If what you use works, we help you use more of it. We only suggest a change when it saves time or money.",
+                      "open": true
                     },
                     {
                       "_key": "sof16-q42",
                       "summary": "Can we see the options you looked at?",
-                      "body": "Yes. We show you the shortlist, what each option costs and why we picked the one we did."
+                      "body": "Yes. We show you the shortlist, what each option costs and why we picked the one we did.",
+                      "open": true
                     },
                     {
                       "_key": "sof16-q43",
                       "summary": "Will we lose data when we move?",
-                      "body": "We move your customers, files and history before the old software is turned off, and check that it all came across."
+                      "body": "We move your customers, files and history before the old software is turned off, and check that it all came across.",
+                      "open": true
                     },
                     {
                       "_key": "sof16-q44",
                       "summary": "How long does setup take?",
-                      "body": "It depends on the software and how much data you have. Your quote includes a timeline before any work starts."
+                      "body": "It depends on the software and how much data you have. Your quote includes a timeline before any work starts.",
+                      "open": true
                     },
                     {
                       "_key": "sof16-q45",
                       "summary": "Can I get this without Managed software?",
-                      "body": "Yes. We can help as one-off work, at a fixed quote or $80 an hour for advice."
+                      "body": "Yes. We can help as one-off work, at a fixed quote or $80 an hour for advice.",
+                      "open": true
                     },
                     {
                       "_key": "sof16-q46",
                       "summary": "Is there funding for this?",
-                      "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding)."
+                      "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify. See [Ontario technology funding](/funding).",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -8741,25 +8780,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "con19-p25",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "con19-s26",
-                      "text": "Want to see where else AI can save your team time?",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "con19-al27",
-                  "label": "AI where it helps",
-                  "href": "/ai",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "con19-al27-bar",
+                  "heading": "",
+                  "body": "Want to see where else AI can save your team time?",
+                  "primaryLabel": "AI where it helps",
+                  "primaryHref": "/ai",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "AI in the process",
@@ -8827,35 +8855,41 @@
                     {
                       "_key": "con19-q33",
                       "summary": "What if my apps don’t connect to each other?",
-                      "body": "We build the connection ourselves. You get a fixed quote before any work starts."
+                      "body": "We build the connection ourselves. You get a fixed quote before any work starts.",
+                      "open": true
                     },
                     {
                       "_key": "con19-q34",
                       "summary": "What happens if a connection stops working?",
-                      "body": "We get an alert and fix it. If a software company changes something on their end, we deal with them."
+                      "body": "We get an alert and fix it. If a software company changes something on their end, we deal with them.",
+                      "open": true
                     },
                     {
                       "_key": "con19-q35",
                       "summary": "Is my data safe when apps share it?",
-                      "body": "Each connection only gets access to the information it needs, and it runs in your own accounts."
+                      "body": "Each connection only gets access to the information it needs, and it runs in your own accounts.",
+                      "open": true
                     },
                     {
                       "_key": "con19-q36",
                       "summary": "Do I pay extra for connection tools?",
-                      "body": "Built-in connections are part of Managed software. Custom connections cost extra, including any paid tools they need, and we quote them before any work starts."
+                      "body": "Built-in connections are part of Managed software. Custom connections cost extra, including any paid tools they need, and we quote them before any work starts.",
+                      "open": true
                     },
                     {
                       "_key": "con19-q37",
                       "summary": "Can AI see private information?",
-                      "body": "We set permissions before any AI step goes live. It only sees what that step needs. A person approves anything that matters."
+                      "body": "We set permissions before any AI step goes live. It only sees what that step needs. A person approves anything that matters.",
+                      "open": true
                     },
                     {
                       "_key": "con19-q38",
                       "summary": "What’s an API?",
-                      "body": "It’s the built-in way two apps share information. When an app has one, connecting it is easier. When it doesn’t, we find another way."
+                      "body": "It’s the built-in way two apps share information. When an app has one, connecting it is easier. When it doesn’t, we find another way.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -9072,25 +9106,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "sup35-p27",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "sup35-s28",
-                      "text": "Want to know if you’re paying too much for any of them?",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "sup35-al29",
-                  "label": "Licences and cost control",
-                  "href": "/licences-cost-control",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "sup35-al29-bar",
+                  "heading": "",
+                  "body": "Want to know if you’re paying too much for any of them?",
+                  "primaryLabel": "Licences and cost control",
+                  "primaryHref": "/licences-cost-control",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Vendor management",
@@ -9193,35 +9216,41 @@
                     {
                       "_key": "sup35-q39",
                       "summary": "What counts as a software problem?",
-                      "body": "Anything with the software we manage: logins, email, files, apps that stop syncing, or a tool that isn’t working the way it should."
+                      "body": "Anything with the software we manage: logins, email, files, apps that stop syncing, or a tool that isn’t working the way it should.",
+                      "open": true
                     },
                     {
                       "_key": "sup35-q40",
                       "summary": "Do you cover internet, phones and printers?",
-                      "body": "No. We cover the software we manage. Internet, phone systems, printers and hardware are outside what we do, but we’ll point you to someone who can help."
+                      "body": "No. We cover the software we manage. Internet, phone systems, printers and hardware are outside what we do, but we’ll point you to someone who can help.",
+                      "open": true
                     },
                     {
                       "_key": "sup35-q41",
                       "summary": "What happens after hours?",
-                      "body": "Our hours are Monday to Friday, 9 to 6 Eastern. Calls, emails and tickets that come in after hours are picked up the next business day."
+                      "body": "Our hours are Monday to Friday, 9 to 6 Eastern. Calls, emails and tickets that come in after hours are picked up the next business day.",
+                      "open": true
                     },
                     {
                       "_key": "sup35-q42",
                       "summary": "Will vendors talk to you for us?",
-                      "body": "Yes, once you add Vitops as an approved contact on your account. We help you do that for each vendor."
+                      "body": "Yes, once you add Vitops as an approved contact on your account. We help you do that for each vendor.",
+                      "open": true
                     },
                     {
                       "_key": "sup35-q43",
                       "summary": "Do we still own our accounts?",
-                      "body": "Yes. Every account stays in your company’s name. We only use the access you give us."
+                      "body": "Yes. Every account stays in your company’s name. We only use the access you give us.",
+                      "open": true
                     },
                     {
                       "_key": "sup35-q44",
                       "summary": "What if the fix needs paid work from the vendor?",
-                      "body": "We tell you first and explain the cost. Nothing is ordered without your OK."
+                      "body": "We tell you first and explain the cost. Nothing is ordered without your OK.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -9492,35 +9521,41 @@
                     {
                       "_key": "ai-26-q28",
                       "summary": "Is our data used to train AI?",
-                      "body": "We set up business versions of AI tools, where your data isn’t used to train public models. We check each tool’s terms before we recommend it."
+                      "body": "We set up business versions of AI tools, where your data isn’t used to train public models. We check each tool’s terms before we recommend it.",
+                      "open": true
                     },
                     {
                       "_key": "ai-26-q29",
                       "summary": "Will AI replace our staff?",
-                      "body": "That’s not the goal. We hand AI the repetitive parts of a job so your team has more time for the work that needs a person."
+                      "body": "That’s not the goal. We hand AI the repetitive parts of a job so your team has more time for the work that needs a person.",
+                      "open": true
                     },
                     {
                       "_key": "ai-26-q30",
                       "summary": "Which AI tools do you use?",
-                      "body": "It depends on what you already use. Often that’s Microsoft 365 Copilot or Gemini in Google Workspace, and we add other tools only when they fit."
+                      "body": "It depends on what you already use. Often that’s Microsoft 365 Copilot or Gemini in Google Workspace, and we add other tools only when they fit.",
+                      "open": true
                     },
                     {
                       "_key": "ai-26-q31",
                       "summary": "Is it safe for client or patient information?",
-                      "body": "Only with the right setup. We keep that information out of public AI tools, and check any industry rules first. We’re not lawyers, and this isn’t legal advice."
+                      "body": "Only with the right setup. We keep that information out of public AI tools, and check any industry rules first. We’re not lawyers, and this isn’t legal advice.",
+                      "open": true
                     },
                     {
                       "_key": "ai-26-q32",
                       "summary": "What if AI gets something wrong?",
-                      "body": "It can. That’s why a person reviews anything that goes to a customer or into your books."
+                      "body": "It can. That’s why a person reviews anything that goes to a customer or into your books.",
+                      "open": true
                     },
                     {
                       "_key": "ai-26-q33",
                       "summary": "What does it cost?",
-                      "body": "Finding and setting up AI tasks is part of Managed software. AI tool licences are at the vendor’s price, and custom work is quoted up front."
+                      "body": "Finding and setting up AI tasks is part of Managed software. AI tool licences are at the vendor’s price, and custom work is quoted up front.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -9856,35 +9891,41 @@
                     {
                       "_key": "soc62-q40",
                       "summary": "Do I have to provide the photos and videos?",
-                      "body": "Yes. Real photos of your team and your work get the most attention. Upload them to your portal whenever you have them."
+                      "body": "Yes. Real photos of your team and your work get the most attention. Upload them to your portal whenever you have them.",
+                      "open": true
                     },
                     {
                       "_key": "soc62-q41",
                       "summary": "What if I don’t have much content?",
-                      "body": "We’ll tell you what to shoot with your phone. If you’d rather have it done for you, our creative partner can help for an extra cost."
+                      "body": "We’ll tell you what to shoot with your phone. If you’d rather have it done for you, our creative partner can help for an extra cost.",
+                      "open": true
                     },
                     {
                       "_key": "soc62-q42",
                       "summary": "Which channels should I be on?",
-                      "body": "The ones your customers use. We’ll look at your industry and your current pages, then suggest up to 3."
+                      "body": "The ones your customers use. We’ll look at your industry and your current pages, then suggest up to 3.",
+                      "open": true
                     },
                     {
                       "_key": "soc62-q43",
                       "summary": "How often will you post?",
-                      "body": "On set days every week, planned a month ahead. Posting steadily matters more than posting a lot."
+                      "body": "On set days every week, planned a month ahead. Posting steadily matters more than posting a lot.",
+                      "open": true
                     },
                     {
                       "_key": "soc62-q44",
                       "summary": "Will this get me more followers?",
-                      "body": "We can’t promise a number. Regular posts keep you in front of the people who follow you, and give new people a reason to."
+                      "body": "We can’t promise a number. Regular posts keep you in front of the people who follow you, and give new people a reason to.",
+                      "open": true
                     },
                     {
                       "_key": "soc62-q45",
                       "summary": "Do you post on my Google profile too?",
-                      "body": "Google profile posts are part of our Business profiles service. Paid boosts are part of Ads."
+                      "body": "Google profile posts are part of our Business profiles service. Paid boosts are part of Ads.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -10120,25 +10161,14 @@
               "level": "2",
               "body": [
                 {
-                  "_type": "block",
-                  "_key": "bus49-p30",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "bus49-s31",
-                      "text": "Want more reviews coming in? That’s our Reviews and email campaigns service.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "bus49-al32",
-                  "label": "Learn more about reviews and email campaigns",
-                  "href": "/reviews-email",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "bus49-al32-bar",
+                  "heading": "",
+                  "body": "Want more reviews coming in? That’s our Reviews and email campaigns service.",
+                  "primaryLabel": "Learn more about reviews and email campaigns",
+                  "primaryHref": "/reviews-email",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Review replies",
@@ -10206,35 +10236,41 @@
                     {
                       "_key": "bus49-q38",
                       "summary": "Do I need all three profiles?",
-                      "body": "Google matters most for most businesses, but customers also use Bing and Apple Maps. Having all three means you show up wherever they look. For $100 a month more, directory management covers the main directories for your industry too."
+                      "body": "Google matters most for most businesses, but customers also use Bing and Apple Maps. Having all three means you show up wherever they look. For $100 a month more, directory management covers the main directories for your industry too.",
+                      "open": true
                     },
                     {
                       "_key": "bus49-q39",
                       "summary": "What if I don’t have a storefront?",
-                      "body": "You can still have a profile. We set it up with a service area instead of a public address."
+                      "body": "You can still have a profile. We set it up with a service area instead of a public address.",
+                      "open": true
                     },
                     {
                       "_key": "bus49-q40",
                       "summary": "Will monthly posts help me rank?",
-                      "body": "Google doesn’t say posts affect rankings directly. But active profiles get more calls and visits, and complete details help Google match you to the right searches."
+                      "body": "Google doesn’t say posts affect rankings directly. But active profiles get more calls and visits, and complete details help Google match you to the right searches.",
+                      "open": true
                     },
                     {
                       "_key": "bus49-q41",
                       "summary": "Do you reply to bad reviews too?",
-                      "body": "Yes. Every review gets a calm, helpful reply. For difficult ones, we check the wording with you first."
+                      "body": "Yes. Every review gets a calm, helpful reply. For difficult ones, we check the wording with you first.",
+                      "open": true
                     },
                     {
                       "_key": "bus49-q42",
                       "summary": "How is this different from Reviews and email campaigns?",
-                      "body": "Here, we reply to the reviews you get. Reviews and email campaigns helps you get more reviews in the first place."
+                      "body": "Here, we reply to the reviews you get. Reviews and email campaigns helps you get more reviews in the first place.",
+                      "open": true
                     },
                     {
                       "_key": "bus49-q43",
                       "summary": "Who owns the profiles?",
-                      "body": "You do. Your profiles stay in your name, and you keep full access."
+                      "body": "You do. Your profiles stay in your name, and you keep full access.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -10357,25 +10393,14 @@
                   "className": "fade-in slide-up animate-view vt-stats-amber"
                 },
                 {
-                  "_type": "block",
-                  "_key": "rev92-p13",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "rev92-s14",
-                      "text": "Want every review answered? That’s part of our Business profiles service.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "rev92-al15",
-                  "label": "Learn more about business profiles",
-                  "href": "/business-profiles",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "rev92-al15-bar",
+                  "heading": "",
+                  "body": "Want every review answered? That’s part of our Business profiles service.",
+                  "primaryLabel": "Learn more about business profiles",
+                  "primaryHref": "/business-profiles",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why reviews matter",
@@ -10496,35 +10521,41 @@
                     {
                       "_key": "rev92-q27",
                       "summary": "Where does the review request go?",
-                      "body": "On your receipt or your payment thank-you note, depending on what your payment system sends."
+                      "body": "On your receipt or your payment thank-you note, depending on what your payment system sends.",
+                      "open": true
                     },
                     {
                       "_key": "rev92-q28",
                       "summary": "Can we only ask happy customers?",
-                      "body": "No. Google’s rules say you ask every customer and don’t offer rewards for reviews. We set it up that way."
+                      "body": "No. Google’s rules say you ask every customer and don’t offer rewards for reviews. We set it up that way.",
+                      "open": true
                     },
                     {
                       "_key": "rev92-q29",
                       "summary": "Can I email my past clients?",
-                      "body": "In many cases, yes. Canada’s anti-spam law (CASL) usually allows emails to people who bought from you in the last 2 years, and our sign-up form asks new subscribers for consent. We’re not lawyers, and this isn’t legal advice."
+                      "body": "In many cases, yes. Canada’s anti-spam law (CASL) usually allows emails to people who bought from you in the last 2 years, and our sign-up form asks new subscribers for consent. We’re not lawyers, and this isn’t legal advice.",
+                      "open": true
                     },
                     {
                       "_key": "rev92-q30",
                       "summary": "Do I need a CRM?",
-                      "body": "It helps. We can use the one you have. If you don’t have one, our Managed software team can help you pick one and set it up."
+                      "body": "It helps. We can use the one you have. If you don’t have one, our Managed software team can help you pick one and set it up.",
+                      "open": true
                     },
                     {
                       "_key": "rev92-q31",
                       "summary": "How often do newsletters go out?",
-                      "body": "Every quarter. We write each one, and you approve it before it’s sent."
+                      "body": "Every quarter. We write each one, and you approve it before it’s sent.",
+                      "open": true
                     },
                     {
                       "_key": "rev92-q32",
                       "summary": "Do you reply to reviews?",
-                      "body": "Replies are part of our Business profiles service. This service helps you get more reviews in the first place."
+                      "body": "Replies are part of our Business profiles service. This service helps you get more reviews in the first place.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -10675,7 +10706,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "crm20-cards7",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -10723,7 +10754,7 @@
                       "checklist": "HubSpot Breeze\nZoho Zia\nCopilot or Gemini, connected"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -10836,25 +10867,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "crm20-p30",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "crm20-s31",
-                      "text": "Your CRM also powers your newsletters and review requests.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "crm20-al32",
-                  "label": "Reviews and email campaigns",
-                  "href": "/reviews-email",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "crm20-al32-bar",
+                  "heading": "",
+                  "body": "Your CRM also powers your newsletters and review requests.",
+                  "primaryLabel": "Reviews and email campaigns",
+                  "primaryHref": "/reviews-email",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -10993,35 +11013,41 @@
                     {
                       "_key": "crm20-q48",
                       "summary": "We have a CRM nobody uses. Can you fix it?",
-                      "body": "Often, yes. It’s usually a setup problem rather than the wrong software. We’ll tell you which it is before we suggest a switch."
+                      "body": "Often, yes. It’s usually a setup problem rather than the wrong software. We’ll tell you which it is before we suggest a switch.",
+                      "open": true
                     },
                     {
                       "_key": "crm20-q49",
                       "summary": "Which CRM should we use?",
-                      "body": "It depends on whether you follow a sales pipeline or book jobs, and what your industry needs. We’ll suggest one that fits how you work."
+                      "body": "It depends on whether you follow a sales pipeline or book jobs, and what your industry needs. We’ll suggest one that fits how you work.",
+                      "open": true
                     },
                     {
                       "_key": "crm20-q50",
                       "summary": "Does it connect to our marketing?",
-                      "body": "Yes. Website leads go straight into your CRM, and your CRM feeds your newsletters and review requests."
+                      "body": "Yes. Website leads go straight into your CRM, and your CRM feeds your newsletters and review requests.",
+                      "open": true
                     },
                     {
                       "_key": "crm20-q51",
                       "summary": "What happens when a salesperson leaves?",
-                      "body": "Their leads and deals are reassigned the day they leave, and their access is removed. No customer is forgotten."
+                      "body": "Their leads and deals are reassigned the day they leave, and their access is removed. No customer is forgotten.",
+                      "open": true
                     },
                     {
                       "_key": "crm20-q52",
                       "summary": "Can you move us off spreadsheets?",
-                      "body": "Yes. We import your contacts and history, clean up duplicates, and set up a pipeline your team will actually use."
+                      "body": "Yes. We import your contacts and history, clean up duplicates, and set up a pipeline your team will actually use.",
+                      "open": true
                     },
                     {
                       "_key": "crm20-q53",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -11116,7 +11142,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "inv21-cards8",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -11176,7 +11202,7 @@
                       "checklist": "Thank-you note\nGoogle review request\nNewsletter sign-up"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -11289,25 +11315,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "inv21-p33",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "inv21-s34",
-                      "text": "This is where your software and your marketing meet: the moment a client pays is the best time to ask for a review.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "inv21-al35",
-                  "label": "Reviews and email campaigns",
-                  "href": "/reviews-email",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "inv21-al35-bar",
+                  "heading": "",
+                  "body": "This is where your software and your marketing meet: the moment a client pays is the best time to ask for a review.",
+                  "primaryLabel": "Reviews and email campaigns",
+                  "primaryHref": "/reviews-email",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -11446,35 +11461,41 @@
                     {
                       "_key": "inv21-q51",
                       "summary": "Does this replace our bookkeeper?",
-                      "body": "No. This is the software that feeds your books. You or your accountant still do the bookkeeping, with less to retype."
+                      "body": "No. This is the software that feeds your books. You or your accountant still do the bookkeeping, with less to retype.",
+                      "open": true
                     },
                     {
                       "_key": "inv21-q52",
                       "summary": "Can clients sign and pay from the quote?",
-                      "body": "Yes, with tools like Ignition, Jobber or PandaDoc. Clients sign online and pay a deposit or set up automatic payments. The payment company’s fees apply."
+                      "body": "Yes, with tools like Ignition, Jobber or PandaDoc. Clients sign online and pay a deposit or set up automatic payments. The payment company’s fees apply.",
+                      "open": true
                     },
                     {
                       "_key": "inv21-q53",
                       "summary": "Which tools should we use?",
-                      "body": "It depends on how you sell and bill. Ignition suits accountants and professional services with monthly fees. Jobber suits trades. Often the simplest answer is what’s built into your books or job app."
+                      "body": "It depends on how you sell and bill. Ignition suits accountants and professional services with monthly fees. Jobber suits trades. Often the simplest answer is what’s built into your books or job app.",
+                      "open": true
                     },
                     {
                       "_key": "inv21-q54",
                       "summary": "Do you chase late payments?",
-                      "body": "No. We set up automatic reminders so fewer invoices go late. Any follow-up after that stays with you."
+                      "body": "No. We set up automatic reminders so fewer invoices go late. Any follow-up after that stays with you.",
+                      "open": true
                     },
                     {
                       "_key": "inv21-q55",
                       "summary": "Can the invoice ask for a review?",
-                      "body": "Yes. With our Reviews and email campaigns service, the thank-you note after payment includes a Google review request."
+                      "body": "Yes. With our Reviews and email campaigns service, the thank-you note after payment includes a Google review request.",
+                      "open": true
                     },
                     {
                       "_key": "inv21-q56",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -11569,7 +11590,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "hr22-cards8",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -11611,7 +11632,7 @@
                       "checklist": "Microsoft 365\nGoogle Workspace\nSlack and Teams\nYour CRM\nYour job app"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -11727,25 +11748,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "hr22-p30",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "hr22-s31",
-                      "text": "It also gives us a way to check that nobody’s access has outlived their job.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "hr22-al32",
-                  "label": "See the full onboarding and offboarding process",
-                  "href": "/joining-and-leaving",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "hr22-al32-bar",
+                  "heading": "",
+                  "body": "It also gives us a way to check that nobody’s access has outlived their job.",
+                  "primaryLabel": "See the full onboarding and offboarding process",
+                  "primaryHref": "/joining-and-leaving",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -11884,35 +11894,41 @@
                     {
                       "_key": "hr22-q48",
                       "summary": "Do you run our payroll or benefits?",
-                      "body": "No. We set up and look after the software. You or your accountant submit and approve every payroll run."
+                      "body": "No. We set up and look after the software. You or your accountant submit and approve every payroll run.",
+                      "open": true
                     },
                     {
                       "_key": "hr22-q49",
                       "summary": "Do you give HR advice?",
-                      "body": "No. We handle the system, not your HR policies. For employment questions, talk to an HR advisor or a lawyer."
+                      "body": "No. We handle the system, not your HR policies. For employment questions, talk to an HR advisor or a lawyer.",
+                      "open": true
                     },
                     {
                       "_key": "hr22-q50",
                       "summary": "What if our HR system can’t connect to an app?",
-                      "body": "Some apps don’t allow it. We’ll tell you which ones and handle those by hand, rather than promise automation that won’t work."
+                      "body": "Some apps don’t allow it. We’ll tell you which ones and handle those by hand, rather than promise automation that won’t work.",
+                      "open": true
                     },
                     {
                       "_key": "hr22-q51",
                       "summary": "Do we need an HR system with only a few staff?",
-                      "body": "Often, yes. Even a small team benefits from one place for records and time off, and it makes joining and leaving far easier."
+                      "body": "Often, yes. Even a small team benefits from one place for records and time off, and it makes joining and leaving far easier.",
+                      "open": true
                     },
                     {
                       "_key": "hr22-q52",
                       "summary": "Who can see employee records?",
-                      "body": "Only the people who need to. Managers see their own team, and pay details are limited to a few people."
+                      "body": "Only the people who need to. Managers see their own team, and pay details are limited to a few people.",
+                      "open": true
                     },
                     {
                       "_key": "hr22-q53",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -12007,7 +12023,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "com23-cards8",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -12049,7 +12065,7 @@
                       "checklist": "Copilot in Teams\nGemini in Meet\nZoom AI Companion\nOtter.ai\nFireflies.ai"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -12157,25 +12173,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "com23-p29",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "com23-s30",
-                      "text": "And because chat uses the same login as everything else, people who leave lose access to every channel at once.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "com23-al31",
-                  "label": "Connected software",
-                  "href": "/connected-software",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "com23-al31-bar",
+                  "heading": "",
+                  "body": "And because chat uses the same login as everything else, people who leave lose access to every channel at once.",
+                  "primaryLabel": "Connected software",
+                  "primaryHref": "/connected-software",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -12314,35 +12319,41 @@
                     {
                       "_key": "com23-q47",
                       "summary": "Which chat tool should we use?",
-                      "body": "Usually the one that comes with your suite: Teams for Microsoft 365, Chat for Google Workspace, Cliq for Zoho. Slack is worth it when you work closely with outside partners."
+                      "body": "Usually the one that comes with your suite: Teams for Microsoft 365, Chat for Google Workspace, Cliq for Zoho. Slack is worth it when you work closely with outside partners.",
+                      "open": true
                     },
                     {
                       "_key": "com23-q48",
                       "summary": "Can you move us from Slack to Teams?",
-                      "body": "Yes, or the other way. We move your channels, and your message and file history where the vendor supports it."
+                      "body": "Yes, or the other way. We move your channels, and your message and file history where the vendor supports it.",
+                      "open": true
                     },
                     {
                       "_key": "com23-q49",
                       "summary": "Do you set up business phone systems?",
-                      "body": "No. Business phone and VoIP systems are a separate specialty. We’ll tell you plainly and point you to someone who does it well."
+                      "body": "No. Business phone and VoIP systems are a separate specialty. We’ll tell you plainly and point you to someone who does it well.",
+                      "open": true
                     },
                     {
                       "_key": "com23-q50",
                       "summary": "Can we chat with clients and suppliers?",
-                      "body": "Yes. We set up guest access so outside people only see the channels you choose, and we review guests every month."
+                      "body": "Yes. We set up guest access so outside people only see the channels you choose, and we review guests every month.",
+                      "open": true
                     },
                     {
                       "_key": "com23-q51",
                       "summary": "Are AI meeting notes safe to use?",
-                      "body": "With the right setup. We use business plans, set how long recordings are kept, and make sure people know when notes are being taken."
+                      "body": "With the right setup. We use business plans, set how long recordings are kept, and make sure people know when notes are being taken.",
+                      "open": true
                     },
                     {
                       "_key": "com23-q52",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -12431,7 +12442,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "prd24-cards7",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -12485,7 +12496,7 @@
                       "checklist": "Microsoft 365 Copilot\nGemini in Google Workspace\nZoho Zia\nChatGPT Business\nClaude"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -12547,25 +12558,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "prd24-p23",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "prd24-s24",
-                      "text": "Want to see where AI could save your team time?",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "prd24-al25",
-                  "label": "AI where it helps",
-                  "href": "/ai",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "prd24-al25-bar",
+                  "heading": "",
+                  "body": "Want to see where AI could save your team time?",
+                  "primaryLabel": "AI where it helps",
+                  "primaryHref": "/ai",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "AI business tools",
@@ -12623,25 +12623,14 @@
                   "className": "fade-in slide-up animate-view"
                 },
                 {
-                  "_type": "block",
-                  "_key": "prd24-p34",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "prd24-s35",
-                      "text": "See how we connect the rest of your tools.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "prd24-al36",
-                  "label": "Connected software",
-                  "href": "/connected-software",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "prd24-al36-bar",
+                  "heading": "",
+                  "body": "See how we connect the rest of your tools.",
+                  "primaryLabel": "Connected software",
+                  "primaryHref": "/connected-software",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -12689,25 +12678,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "prd24-p42",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "prd24-s43",
-                      "text": "Paying for seats nobody uses? See how we keep costs down.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "prd24-al44",
-                  "label": "Licences and cost control",
-                  "href": "/licences-cost-control",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "prd24-al44-bar",
+                  "heading": "",
+                  "body": "Paying for seats nobody uses? See how we keep costs down.",
+                  "primaryLabel": "Licences and cost control",
+                  "primaryHref": "/licences-cost-control",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "How we look after it",
@@ -12801,35 +12779,41 @@
                     {
                       "_key": "prd24-q55",
                       "summary": "Which suite should we use?",
-                      "body": "It depends on how your team works and what you already use. Often the right answer is to keep what you have and use more of it."
+                      "body": "It depends on how your team works and what you already use. Often the right answer is to keep what you have and use more of it.",
+                      "open": true
                     },
                     {
                       "_key": "prd24-q56",
                       "summary": "Can you move us from one to another?",
-                      "body": "Yes, including email, files and calendars. We tell you what a switch costs before recommending it."
+                      "body": "Yes, including email, files and calendars. We tell you what a switch costs before recommending it.",
+                      "open": true
                     },
                     {
                       "_key": "prd24-q57",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     },
                     {
                       "_key": "prd24-q58",
                       "summary": "Is Copilot or Gemini worth paying for?",
-                      "body": "Sometimes. It depends on the tasks your team does every day. Where it wouldn’t help, we’ll tell you the licence isn’t worth buying."
+                      "body": "Sometimes. It depends on the tasks your team does every day. Where it wouldn’t help, we’ll tell you the licence isn’t worth buying.",
+                      "open": true
                     },
                     {
                       "_key": "prd24-q59",
                       "summary": "Do our files stay private when we use AI?",
-                      "body": "With the right setup, yes. We use business plans and fix file sharing first. AI only sees what each person is allowed to see."
+                      "body": "With the right setup, yes. We use business plans and fix file sharing first. AI only sees what each person is allowed to see.",
+                      "open": true
                     },
                     {
                       "_key": "prd24-q60",
                       "summary": "Do you manage our laptops and phones?",
-                      "body": "No. We don’t set up or wipe devices. We remove access to every account. A returned or lost device can’t get in."
+                      "body": "No. We don’t set up or wipe devices. We remove access to every account. A returned or lost device can’t get in.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -12924,7 +12908,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "bkp25-cards8",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -12972,7 +12956,7 @@
                       "checklist": "Intuit Assist\nZoho Zia\nDext receipt reading"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -13099,25 +13083,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "bkp25-p32",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "bkp25-s33",
-                      "text": "And when someone joins or leaves in your HR system, payroll follows it.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "bkp25-al34",
-                  "label": "Quotes, invoicing and payments",
-                  "href": "/software-invoicing",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "bkp25-al34-bar",
+                  "heading": "",
+                  "body": "And when someone joins or leaves in your HR system, payroll follows it.",
+                  "primaryLabel": "Quotes, invoicing and payments",
+                  "primaryHref": "/software-invoicing",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -13307,35 +13280,41 @@
                     {
                       "_key": "bkp25-q56",
                       "summary": "Do you do our bookkeeping?",
-                      "body": "No. We set up, connect and look after the software. The bookkeeping stays with you or your accountant."
+                      "body": "No. We set up, connect and look after the software. The bookkeeping stays with you or your accountant.",
+                      "open": true
                     },
                     {
                       "_key": "bkp25-q57",
                       "summary": "Do you run our payroll?",
-                      "body": "No. We look after the payroll system and keep it connected to your HR system. You submit and approve every run."
+                      "body": "No. We look after the payroll system and keep it connected to your HR system. You submit and approve every run.",
+                      "open": true
                     },
                     {
                       "_key": "bkp25-q58",
                       "summary": "Do you ever hold our money?",
-                      "body": "No. Every payment goes from your account through your own payroll or payment provider. We don’t hold signing authority anywhere."
+                      "body": "No. Every payment goes from your account through your own payroll or payment provider. We don’t hold signing authority anywhere.",
+                      "open": true
                     },
                     {
                       "_key": "bkp25-q59",
                       "summary": "Who is the employer of record?",
-                      "body": "You are. We look after the software, and don’t take on employment responsibilities."
+                      "body": "You are. We look after the software, and don’t take on employment responsibilities.",
+                      "open": true
                     },
                     {
                       "_key": "bkp25-q60",
                       "summary": "Does our accountant keep access?",
-                      "body": "Yes. We set up the right access for your accountant or bookkeeper, and remove it if you change firms."
+                      "body": "Yes. We set up the right access for your accountant or bookkeeper, and remove it if you change firms.",
+                      "open": true
                     },
                     {
                       "_key": "bkp25-q61",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
@@ -13430,7 +13409,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "job26-cards8",
-                  "columns": "3",
+                  "columns": "1",
                   "variant": "panel",
                   "level": "3",
                   "tone": "",
@@ -13478,7 +13457,7 @@
                       "checklist": "Quotes and invoices\nBookkeeping\nPayroll hours\nYour CRM"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-tools"
                 },
                 {
                   "_type": "block",
@@ -13591,25 +13570,14 @@
                   ]
                 },
                 {
-                  "_type": "block",
-                  "_key": "job26-p31",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "job26-s32",
-                      "text": "See how quotes, invoices and payments connect to your jobs.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "job26-al33",
-                  "label": "Quotes, invoicing and payments",
-                  "href": "/software-invoicing",
-                  "variant": "link"
+                  "_type": "vitops_callout",
+                  "_key": "job26-al33-bar",
+                  "heading": "",
+                  "body": "See how quotes, invoices and payments connect to your jobs.",
+                  "primaryLabel": "Quotes, invoicing and payments",
+                  "primaryHref": "/software-invoicing",
+                  "solid": false,
+                  "className": "vt-bar"
                 }
               ],
               "kicker": "Why connections matter",
@@ -13748,35 +13716,41 @@
                     {
                       "_key": "job26-q49",
                       "summary": "We’re a trades business. Is this the same as dispatch software?",
-                      "body": "Yes. For field-service businesses, this is the scheduling and dispatch side: who goes where, when, and what they found."
+                      "body": "Yes. For field-service businesses, this is the scheduling and dispatch side: who goes where, when, and what they found.",
+                      "open": true
                     },
                     {
                       "_key": "job26-q50",
                       "summary": "Does this replace our invoicing software?",
-                      "body": "No, it feeds it. Finished jobs and logged hours flow into your quotes and invoices."
+                      "body": "No, it feeds it. Finished jobs and logged hours flow into your quotes and invoices.",
+                      "open": true
                     },
                     {
                       "_key": "job26-q51",
                       "summary": "Will it work where there’s no signal?",
-                      "body": "Some field apps let crews keep working with a weak signal. We check how yours behaves before your crew relies on it."
+                      "body": "Some field apps let crews keep working with a weak signal. We check how yours behaves before your crew relies on it.",
+                      "open": true
                     },
                     {
                       "_key": "job26-q52",
                       "summary": "What about seasonal crews?",
-                      "body": "We add them when the season starts and remove them when it ends. You only pay for the months they’re working."
+                      "body": "We add them when the season starts and remove them when it ends. You only pay for the months they’re working.",
+                      "open": true
                     },
                     {
                       "_key": "job26-q53",
                       "summary": "Do you set up the crew’s phones?",
-                      "body": "We set up the app and each person’s account. We don’t manage the phones themselves."
+                      "body": "We set up the app and each person’s account. We don’t manage the phones themselves.",
+                      "open": true
                     },
                     {
                       "_key": "job26-q54",
                       "summary": "Do you resell licences?",
-                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work."
+                      "body": "No. You keep your own licences at the vendor’s price. Our fee is for making them work.",
+                      "open": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-faq"
                 }
               ],
               "kicker": "Questions",
