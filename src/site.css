@@ -721,3 +721,13 @@ fieldset > legend.font-heading {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* `vt-notes`: cards as short notes, a pine rule on the left and no panel. */
+.vt-notes > .card {
+  padding-block: 0.25rem;
+  padding-inline: 1rem;
+  border: 0;
+  border-inline-start: 2px solid var(--color-pine-400);
+  border-radius: 0;
+  background: transparent;
+}
