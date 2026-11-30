@@ -3469,7 +3469,7 @@
                     {
                       "_type": "span",
                       "_key": "sp153",
-                      "text": "Your price scales per user. Your cost grows only as your team does.",
+                      "text": "You pay $4 per licence, so your cost grows only with the software you use.",
                       "marks": []
                     }
                   ]
@@ -4241,7 +4241,7 @@
                     },
                     {
                       "_key": "f912",
-                      "label": "Your website (optional)",
+                      "label": "Your website",
                       "name": "website_url",
                       "type": "text",
                       "required": false
@@ -4262,7 +4262,7 @@
                     },
                     {
                       "_key": "f915",
-                      "label": "Company (optional)",
+                      "label": "Company",
                       "name": "company",
                       "type": "text",
                       "required": false
@@ -4385,9 +4385,9 @@
               "_version": 1,
               "_key": "sec934",
               "kicker": "Managed software",
-              "heading": "One plan priced per user.",
+              "heading": "One plan, priced per licence.",
               "level": "2",
-              "sub": "A user is anyone with a paid software licence. Staff who don’t use any software aren’t on the bill.",
+              "sub": "You pay $4 a month for each software licence we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences. Free accounts aren’t counted.",
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
@@ -4399,9 +4399,9 @@
                     {
                       "_key": "i928",
                       "name": "Managed software plan",
-                      "price": "$15",
-                      "period": "per user, per month",
-                      "features": "Choosing, setting up and connecting your software\nAccounts set up and removed as staff join or leave\nYour HR system set up and looked after\n2-step login on every account\nUp to 4 hours a month of changes and small connection work\nHelp by phone, email or ticket during business hours\nA monthly report on licences, savings and security",
+                      "price": "$4",
+                      "period": "per licence, per month",
+                      "features": "Choosing, setting up and connecting your software\nAccounts set up and removed as staff join or leave\nYour HR system set up and looked after\n2-step login on every account\nRoutine account and licence changes\nHelp by phone, email or ticket during business hours, with a reply by the next business day\nA monthly report on licences, savings and security",
                       "ctaLabel": "Get a free review",
                       "ctaHref": "/contact#form",
                       "featured": true
@@ -4418,7 +4418,7 @@
                     {
                       "_type": "span",
                       "_key": "s930",
-                      "text": "$100 minimum a month. Each user includes 2 software licences, extra licences are $5 each a month. $500 setup, waived with a yearly commitment. We don’t resell software. You keep your own licences at the vendor’s price. Cutting unused licences saves you money right away.",
+                      "text": "No minimum. $200 setup, waived with a yearly commitment. Bigger work is $80 an hour. We don’t resell software. You keep your own licences at the vendor’s price. Cutting unused licences saves you money right away.",
                       "marks": []
                     }
                   ]
@@ -4483,7 +4483,7 @@
                     {
                       "_key": "i937",
                       "title": "Business profiles: $100 /mo",
-                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date.",
+                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date. Add directory management, like Yelp and HomeStars, for $100 a month.",
                       "href": "/business-profiles",
                       "linkLabel": "Learn more",
                       "color": "amber"
@@ -4545,7 +4545,7 @@
               "kicker": "Websites",
               "heading": "Website plans",
               "level": "2",
-              "sub": "Need a new website? Pick the plan that fits.",
+              "sub": "Most businesses only need Essentials. Choose Plus when your site already gets steady traffic and you want more leads from it.",
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
@@ -4556,31 +4556,24 @@
                   "plans": [
                     {
                       "_key": "i946",
-                      "name": "Basic",
+                      "name": "Essentials",
                       "price": "$39",
-                      "period": "/month, $34 paid yearly",
-                      "features": "A fast website, set up for Google and AI search\nHosting, security, backups, updates, staging site, and basic analytics\nContact forms sent where you want them\n2 small edits a month",
+                      "period": "/month",
+                      "yearly": "$34 a month paid yearly",
+                      "features": "A fast, modern website that works well on phones\n90+ in all four PageSpeed scores on mobile at launch\nSet up for Google and AI search\nEnglish and French versions\nHosting, security certificate, daily backups and updates\nA staging site to preview changes before they go live\nAnalytics, with form fills and calls counted\nContact forms sent where you want them\nPrivacy policy, cookie notice and accessibility basics\n2 small edits a month",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form"
                     },
                     {
                       "_key": "i947",
                       "name": "Plus",
-                      "price": "$89",
-                      "period": "/month, $79 paid yearly",
-                      "features": "Everything in Basic\nSee which ads and pages bring in leads\nA monthly leads report\nA strategy call every 3 months\n4 edits a month, done faster",
+                      "price": "$119",
+                      "period": "/month",
+                      "yearly": "$99 a month paid yearly",
+                      "features": "Everything in Essentials\nMonthly A/B testing to improve your results\nServer-side conversion tracking, so Google and Meta ads get accurate results\nA monthly leads report\nA monthly strategy call\nA new landing page every 3 months\n6 edits a month, done faster",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form",
                       "featured": true
-                    },
-                    {
-                      "_key": "i948",
-                      "name": "Growth",
-                      "price": "$229",
-                      "period": "/month, $199 paid yearly",
-                      "features": "Everything in Plus\nMonthly testing to improve your results\nA monthly strategy call\nA new landing page every 3 months\n6 edits a month",
-                      "ctaLabel": "Get started",
-                      "ctaHref": "/contact#form"
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -4594,7 +4587,7 @@
                     {
                       "_type": "span",
                       "_key": "s950",
-                      "text": "Plans start at $39 a month. All plans have a $500 setup fee, and paying yearly saves about two months. Growth works best for websites that already get steady traffic. Extra edits are $80 an hour.",
+                      "text": "Both plans have a $500 setup fee, and paying yearly saves about two months. Extra pages are $50 each, one-time. Extra edits are $80 an hour.",
                       "marks": []
                     }
                   ]
@@ -4608,7 +4601,7 @@
               "kicker": "Packages",
               "heading": "Packages for every stage.",
               "level": "2",
-              "sub": "Get software and marketing together and pay less than buying each one on its own.",
+              "sub": "Start with the foundation every business needs. Add more only when you’re ready.",
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
@@ -4619,34 +4612,215 @@
                   "plans": [
                     {
                       "_key": "i953",
-                      "name": "Launch (for solo owners)",
-                      "price": "$79",
-                      "period": "/month + $350 one-time setup",
-                      "features": "Your own domain, registered in your name\nBusiness email set up on your domain\nA 1 page website (plus Privacy and T&Cs)\nYour Google Business Profile, set up and verified\nMonthly upkeep: website updates and your Google profile kept current",
+                      "name": "Startup",
+                      "note": "For solo owners",
+                      "price": "$39",
+                      "period": "/month + $200 one-time setup",
+                      "features": "A one-page website, with privacy and terms pages\nHosting, security, backups and updates\nYour own domain and business email set up\nYour Google Business Profile, set up and verified\nManaged software for up to 5 licences, with 2-step login\nEmail licences are billed at the vendor’s price",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form"
                     },
                     {
                       "_key": "i954",
-                      "name": "Small Team (5 to 15)",
-                      "price": "$849",
-                      "period": "/month + Managed software at $15 per user + $500 setup",
-                      "features": "Plus website\nBusiness profiles\nReviews and email campaigns\nSEO and AI search\nCRM or job tracking set up\nYour main tools connected\nBusiness Health Dashboard",
+                      "name": "Growth",
+                      "note": "For small teams. Saves about $30 a month.",
+                      "price": "$149",
+                      "period": "/month + $500 one-time setup",
+                      "features": "Essentials website\nDomain and business email for the whole team\nBusiness profiles: Google, Bing and Apple, with monthly posts and review replies\nA review request after every payment\nManaged software for up to 10 licences, with 2-step login for everyone\nA one-time SEO and AI search review of your content, free (only in Growth)",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form",
                       "featured": true
-                    },
-                    {
-                      "_key": "i955",
-                      "name": "Growing Team (15 to 50)",
-                      "price": "$1,799",
-                      "period": "/month + Managed software at $15 per user + ad spend + $800 setup",
-                      "features": "Growth website\nBusiness profiles\nReviews and email campaigns\nSEO and AI search\nSocial media\nAds management\nHR system set up and connected\nNew staff set up automatically\nAI where it helps\nBusiness Health Dashboard, with a monthly review call",
-                      "ctaLabel": "Get started",
-                      "ctaHref": "/contact#form"
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "addh1",
+                  "style": "h3",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addh1s",
+                      "text": "Add to either package",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl1",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl1s",
+                      "text": "Extra managed licences: $4 each per month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl2",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl2s",
+                      "text": "Managed backup: $8 per user per month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl3",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl3s",
+                      "text": "Faster response: $10 per user per month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl4",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl4s",
+                      "text": "Reviews and email campaigns, with the full newsletter: $200 a month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl5",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl5s",
+                      "text": "SEO and AI search: $600 a month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl6",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl6s",
+                      "text": "Social media: $450 a month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl7",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl7s",
+                      "text": "Ads: $500 a month, plus ad spend",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl8",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl8s",
+                      "text": "Directory management: $100 a month",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl9",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl9s",
+                      "text": "Extra website pages: $50 per page, one-time",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addl10",
+                  "style": "normal",
+                  "listItem": "bullet",
+                  "level": 1,
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addl10s",
+                      "text": "Growth only: Plus website upgrade, $80 more a month ($119 instead of $39)",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "addn1",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "addn1s",
+                      "text": "Startup includes a one-page site and can’t add a website plan. For a full website, choose Growth or an Essentials plan on its own. Neither package includes the Business Health Dashboard on its own. It’s included when your monthly total is over $400.",
+                      "marks": []
+                    }
+                  ]
                 },
                 {
                   "_type": "block",
@@ -4657,7 +4831,7 @@
                     {
                       "_type": "span",
                       "_key": "s957",
-                      "text": "Package setup fees cover your website and software setup. Zoho Mail is the default email provider.",
+                      "text": "Setup fees cover your website and software setup. Email licences are billed at the vendor’s price.",
                       "marks": []
                     }
                   ]
@@ -4766,7 +4940,7 @@
                     },
                     {
                       "_key": "f969",
-                      "label": "Company (optional)",
+                      "label": "Company",
                       "name": "company",
                       "type": "text",
                       "required": false
@@ -4805,8 +4979,8 @@
                     },
                     {
                       "_key": "q974",
-                      "summary": "Who counts as a user?",
-                      "body": "Anyone with a paid software licence, including staff and contractors. People who don’t use any software aren’t counted.",
+                      "summary": "What counts as a licence?",
+                      "body": "Each paid seat in each software tool we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences. Free accounts aren’t counted.",
                       "open": true
                     },
                     {
@@ -5041,7 +5215,7 @@
                     {
                       "_key": "q1002",
                       "summary": "What size of business do you work with?",
-                      "body": "Usually 5 to 150 people. Smaller teams often start with our Launch package.",
+                      "body": "Usually 5 to 150 people. Smaller teams often start with our Startup package.",
                       "open": true
                     },
                     {
@@ -5374,7 +5548,7 @@
                     {
                       "_type": "span",
                       "_key": "s1043",
-                      "text": "Included with Managed software: $15 per user per month, $100 minimum. Onboarding, role changes and same-day offboarding are all included.",
+                      "text": "Included with Managed software: $4 per licence per month. Onboarding, role changes and same-day offboarding are all included.",
                       "marks": []
                     }
                   ]
@@ -5748,7 +5922,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "Included with Managed software. Account security is included at $15 per user per month, $100 minimum. Managed backup is $8 per user per month. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "Included with Managed software. Account security is included at $4 per licence per month. Managed backup is $8 per user per month. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -6449,7 +6623,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "Included with Managed software: $15 per user per month, $100 minimum. We don’t resell software. Every saving we find goes to you. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "Included with Managed software: $4 per licence per month. We don’t resell software. Every saving we find goes to you. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -7695,11 +7869,6 @@
                       "_key": "das48-c53",
                       "title": "Both services: see everything in one place",
                       "body": "Use both and your marketing, sales and software numbers all show up together."
-                    },
-                    {
-                      "_key": "das48-c54",
-                      "title": "Growing Team: plus a monthly review call",
-                      "body": "We walk through your numbers with you each month and agree on what to do next."
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
@@ -7783,7 +7952,7 @@
                     },
                     {
                       "_key": "das48-f66",
-                      "label": "Company (optional)",
+                      "label": "Company",
                       "name": "company",
                       "type": "text",
                       "required": false
@@ -8183,7 +8352,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "Plans start at $39 a month. Basic is $39 a month: a fast website, hosting, security and 2 small edits a month. Plus is $89 a month: everything in Basic, plus a monthly leads report and a strategy call every 3 months. Growth is $229 a month: everything in Plus, plus monthly testing, a monthly strategy call and new landing pages. All plans have a $500 setup fee. Redesigns are quoted upfront. See visits, calls and form leads from your website in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "Plans start at $39 a month. Essentials is $39 a month: a fast website, hosting, security, analytics and 2 small edits a month. Plus is $119 a month: everything in Essentials, plus A/B testing, server-side conversion tracking, a monthly leads report and strategy call, and 6 edits a month. Both plans have a $500 setup fee. Extra pages are $50 each. Redesigns are quoted upfront. See visits, calls and form leads from your website in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "See full pricing",
               "cta_href": "/pricing",
               "secondary_label": "Estimate your cost",
@@ -8607,7 +8776,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "Choosing and setting up your software is included with Managed software, $15 per user per month, $100 minimum. Moving to new software or a bigger setup project is quoted up front, and one-off advice is $80 an hour. See your software costs, licences in use and setup progress in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "Choosing and setting up your software is included with Managed software, $4 per licence per month. Moving to new software or a bigger setup project is quoted up front, and one-off advice is $80 an hour. See your software costs, licences in use and setup progress in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -8949,7 +9118,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "$15 per user per month, $100 minimum. Custom connections cost extra, and are quoted before any work starts. See your connections, records moved and hours saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "$4 per licence per month. Custom connections cost extra, and are quoted before any work starts. See your connections, records moved and hours saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -9327,7 +9496,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "$15 per user per month, $100 minimum. Faster response, a reply within one business hour with a named person, is $10 per user per month. See every request, time to fix and vendor tickets in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "$4 per licence per month. Faster response, a reply within one business hour with a named person, is $10 per user per month. See every request, time to fix and vendor tickets in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -9649,7 +9818,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "$15 per user per month, $100 minimum. It’s also part of the Growing Team package. AI tool licences are at the vendor’s price, and custom AI steps are quoted up front. See AI tasks running and the time saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "$4 per licence per month. AI tool licences are at the vendor’s price, and custom AI steps are quoted up front. See AI tasks running and the time saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -10398,7 +10567,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "$100 a month. Setup and upkeep on Google, Bing and Apple, monthly posts and review replies. Add directory management for $100 a month. Month to month, no long contract. See calls, direction requests and new reviews in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "$100 a month. Included in the Growth package. Setup and upkeep on Google, Bing and Apple, monthly posts and review replies. Add directory management for $100 a month. Month to month, no long contract. See calls, direction requests and new reviews in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",
@@ -10700,7 +10869,7 @@
               "level": "2",
               "body": [],
               "kicker": "Pricing",
-              "sub": "$200 a month. A review request after every payment, a quarterly newsletter and a website sign-up form. Included in Small Team and Growing Team. Month to month, no long contract. See new reviews, your rating and newsletter results in your Business Health Dashboard, included when your monthly plan totals over $400.",
+              "sub": "$200 a month. A review request after every payment, a quarterly newsletter and a website sign-up form. Review requests after every payment are included in the Growth package. Month to month, no long contract. See new reviews, your rating and newsletter results in your Business Health Dashboard, included when your monthly plan totals over $400.",
               "cta_label": "Estimate your cost",
               "cta_href": "/estimate",
               "secondary_label": "Business Health Dashboard",

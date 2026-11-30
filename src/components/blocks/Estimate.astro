@@ -10,25 +10,21 @@ const { value } = Astro.props;
 
 const PRICING = {
   packages: {
-    launch: { name: 'Launch', monthly: 79, setup: 350 },
-    small: { name: 'Small Team', monthly: 849, setup: 500 },
-    growing: { name: 'Growing Team', monthly: 1799, setup: 800 },
+    startup: { name: 'Startup', monthly: 39, setup: 200, licences: 5 },
+    growth: { name: 'Growth', monthly: 149, setup: 500, licences: 10 },
   },
   notes: {
     own: 'Choose any mix of software and marketing services.',
-    launch:
-      'For solo owners: domain, business email, a Basic website and your Google profile. Your email licence is billed at cost.',
-    small:
-      'For teams of 5 to 15: Plus website, business profiles, reviews and email, SEO and AI search, plus Managed software.',
-    growing:
-      'For teams of 15 to 50: Growth website, all six marketing services and Managed software. Ad spend is extra.',
+    startup:
+      'For solo owners: a one-page website, domain, business email, your Google profile and 5 managed licences.',
+    growth:
+      'For small teams: Essentials website, Business profiles, review requests and 10 managed licences.',
   },
-  perUser: 15,
-  minIt: 100,
-  extraLicence: 5,
+  perLicence: 4,
+  plusUpgrade: 80,
   backup: 8,
   faster: 10,
-  itSetup: 500,
+  itSetup: 200,
   webSetup: 500,
   dashboardAbove: 400,
   services: {
@@ -40,23 +36,21 @@ const PRICING = {
     ads: ['Ads', 500],
   },
   examples: {
-    office: { pkg: 'own', users: 10, backup: true },
-    launch: { pkg: 'launch', users: 1 },
-    small: { pkg: 'small', users: 15 },
+    solo: { pkg: 'startup', licences: 5 },
+    team: { pkg: 'growth', licences: 10 },
+    office: { pkg: 'own', licences: 20 },
   },
 };
 
 const packages = [
   ['own', 'Build your own'],
-  ['launch', 'Launch'],
-  ['small', 'Small Team'],
-  ['growing', 'Growing Team'],
+  ['startup', 'Startup'],
+  ['growth', 'Growth'],
 ];
 const web = [
-  ['0', 'None'],
-  ['39', 'Basic'],
-  ['89', 'Plus'],
-  ['229', 'Growth'],
+  ['0', 'None', ''],
+  ['39', 'Essentials ($39)', 'Essentials (included)'],
+  ['119', 'Plus ($119)', 'Plus (+$80)'],
 ];
 const marketing: [string, string, string, string?][] = [
   ['seo', 'SEO and AI search', '$600'],
@@ -74,9 +68,9 @@ const marketing: [string, string, string, string?][] = [
       {value.caption && <p class="text-neutral-muted">{value.caption}</p>}
       <p class="cluster" role="group" aria-label="Try an example">
         <span class="text-neutral-muted">Try an example:</span>
-        <button type="button" class="btn" data-ex="office">10-person office with backup</button>
-        <button type="button" class="btn" data-ex="launch">Solo trades owner</button>
-        <button type="button" class="btn" data-ex="small">15 people, Small Team</button>
+        <button type="button" class="btn" data-ex="solo">Solo owner, Startup</button>
+        <button type="button" class="btn" data-ex="team">Small team, Growth</button>
+        <button type="button" class="btn" data-ex="office">10-person office, software only</button>
       </p>
 
       <div class="vt-est__grid">
@@ -99,16 +93,12 @@ const marketing: [string, string, string, string?][] = [
           <fieldset class="vt-est__panel rhythm" data-group="it">
             <legend class="font-heading text-pine-400">Managed software</legend>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="mit">
-              <span><input type="checkbox" name="mit" checked /> Managed software, $15 per user</span>
-              <span class="text-neutral-muted">$100 minimum</span>
+              <span><input type="checkbox" name="mit" checked /> Managed software, $4 per licence</span>
+              <span class="text-neutral-muted">No minimum</span>
             </label>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
-              <span>Users</span>
-              <input type="number" name="users" value="10" min="1" max="500" inputmode="numeric" />
-            </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
-              <span>Extra licences <span class="text-neutral-muted">(2 per user included)</span></span>
-              <input type="number" name="extra" value="0" min="0" max="1000" inputmode="numeric" />
+              <span>Licences</span>
+              <input type="number" name="licences" value="10" min="0" max="1000" inputmode="numeric" />
             </label>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
               <span><input type="checkbox" name="backup" /> Managed backup</span>
@@ -118,6 +108,10 @@ const marketing: [string, string, string, string?][] = [
               <span><input type="checkbox" name="faster" /> Faster response</span>
               <span class="text-neutral-muted">$10 per user</span>
             </label>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="users" hidden>
+              <span>Users <span class="text-neutral-muted">(for backup and faster response)</span></span>
+              <input type="number" name="users" value="5" min="1" max="500" inputmode="numeric" />
+            </label>
           </fieldset>
 
           <fieldset class="vt-est__panel rhythm" data-group="mk">
@@ -126,10 +120,12 @@ const marketing: [string, string, string, string?][] = [
               <span id="vt-est-web">Website plan</span>
               <span class="cluster" role="group" aria-labelledby="vt-est-web">
                 {
-                  web.map(([v, label]) => (
-                    <label class="tag">
+                  web.map(([v, label, grown]) => (
+                    <label class="tag" data-web={v}>
                       <input type="radio" name="web" value={v} checked={v === '0'} />
-                      {label}
+                      <span data-own={label} data-growth={grown}>
+                        {label}
+                      </span>
                     </label>
                   ))
                 }
@@ -152,14 +148,14 @@ const marketing: [string, string, string, string?][] = [
           <p id="vt-est-title" class="font-eyebrow text-neutral-muted">Your estimate</p>
           <div aria-live="polite" class="rhythm">
             <p class="vt-est__total flex items-baseline gap-xs">
-              <b class="font-title" data-out="total">$150</b><span class="text-neutral-muted">/month</span>
+              <b class="font-title" data-out="total">$40</b><span class="text-neutral-muted">/month</span>
             </p>
             <div data-out="lines">
-              <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>Managed software, 10 users</span><b>$150</b></p>
+              <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>Managed software, 10 licences</span><b>$40</b></p>
             </div>
-            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$500</b></p>
+            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$200</b></p>
             <p data-out="dash" class="text-neutral-muted">
-              Add $251 a month to include the Business Health Dashboard.
+              Add $361 a month to include the Business Health Dashboard.
             </p>
             <ul class="rhythm text-neutral-muted" data-out="notes">
               <li>Managed software setup is waived with a yearly commitment.</li>
@@ -180,18 +176,17 @@ const marketing: [string, string, string, string?][] = [
 
 <script>
   type Pricing = {
-    packages: Record<string, { name: string; monthly: number; setup: number }>;
+    packages: Record<string, { name: string; monthly: number; setup: number; licences: number }>;
     notes: Record<string, string>;
-    perUser: number;
-    minIt: number;
-    extraLicence: number;
+    perLicence: number;
+    plusUpgrade: number;
     backup: number;
     faster: number;
     itSetup: number;
     webSetup: number;
     dashboardAbove: number;
     services: Record<string, [string, number]>;
-    examples: Record<string, { pkg: string; users: number; backup?: boolean }>;
+    examples: Record<string, { pkg: string; licences: number }>;
   };
 
   const money = (n: number) => '$' + n.toLocaleString('en-CA');
@@ -208,8 +203,8 @@ const marketing: [string, string, string, string?][] = [
 
     function draw() {
       const pkg = radio('pkg');
+      const licences = num('licences', 0);
       const users = num('users', 1);
-      const extra = num('extra', 0);
       const lines: [string, number][] = [];
       const notes: string[] = [];
       let monthly = 0;
@@ -217,13 +212,17 @@ const marketing: [string, string, string, string?][] = [
       let ads = false;
 
       const own = pkg === 'own';
-      const itOn = pkg === 'small' || pkg === 'growing' || (own && checked('mit'));
-      const mkOn = pkg !== 'launch';
-      show('[data-group="it"]', pkg !== 'launch');
-      show('[data-group="mk"]', mkOn);
+      const growth = pkg === 'growth';
+      const startup = pkg === 'startup';
+      const itOn = !startup && !growth ? checked('mit') : true;
+      const addOns = checked('backup') || checked('faster');
       show('[data-row="mit"]', own);
-      for (const r of ['web', 'seo', 'bp', 'rev']) show(`[data-row="${r}"]`, own);
-      show('[data-row="soc"], [data-row="ads"]', pkg !== 'growing');
+      show('[data-row="users"]', addOns);
+      show('[data-row="web"]', !startup);
+      show('[data-row="bp"]', !growth);
+      f.querySelectorAll<HTMLElement>('[data-own]').forEach((s) => {
+        s.textContent = growth ? s.dataset.growth || s.dataset.own || '' : s.dataset.own || '';
+      });
       out('pkgnote').textContent = P.notes[pkg];
 
       if (!own) {
@@ -231,12 +230,17 @@ const marketing: [string, string, string, string?][] = [
         monthly += k.monthly;
         setup += k.setup;
         lines.push([`${k.name} package`, k.monthly]);
+        const extra = Math.max(0, licences - k.licences);
+        if (extra) lines.push([`Extra licences, ${extra}`, extra * P.perLicence]);
+        monthly += extra * P.perLicence;
+      } else if (itOn) {
+        const it = licences * P.perLicence;
+        monthly += it;
+        lines.push([`Managed software, ${licences} licences`, it]);
+        setup += P.itSetup;
+        notes.push('Managed software setup is waived with a yearly commitment.');
       }
       if (itOn) {
-        let it = users * P.perUser + extra * P.extraLicence;
-        if (own) it = Math.max(P.minIt, it);
-        monthly += it;
-        lines.push([`Managed software, ${users} users${extra ? ` + ${extra} licences` : ''}`, it]);
         if (checked('backup')) {
           monthly += P.backup * users;
           lines.push(['Managed backup', P.backup * users]);
@@ -245,23 +249,17 @@ const marketing: [string, string, string, string?][] = [
           monthly += P.faster * users;
           lines.push(['Faster response', P.faster * users]);
         }
-        if (own) {
-          setup += P.itSetup;
-          notes.push('Managed software setup is waived with a yearly commitment.');
-        }
       }
       const web = Number(radio('web'));
       if (own && web) {
         monthly += web;
         setup += P.webSetup;
         lines.push(['Website plan', web]);
+      } else if (growth && web === 119) {
+        monthly += P.plusUpgrade;
+        lines.push(['Plus website upgrade', P.plusUpgrade]);
       }
-      const ownOnly = ['seo', 'bp', 'rev'];
-      const picks = ['seo', 'bp', 'rev', 'dir', 'soc', 'ads'].filter((id) => {
-        if (ownOnly.includes(id)) return own;
-        if (id === 'dir') return mkOn;
-        return mkOn && pkg !== 'growing';
-      });
+      const picks = ['seo', 'bp', 'rev', 'dir', 'soc', 'ads'].filter((id) => !(growth && id === 'bp'));
       for (const id of picks) {
         if (!checked(id)) continue;
         const [label, price] = P.services[id];
@@ -269,8 +267,7 @@ const marketing: [string, string, string, string?][] = [
         lines.push([label, price]);
         if (id === 'ads') ads = true;
       }
-      if (pkg === 'growing') ads = true;
-      if (pkg === 'launch') notes.push('Your email licence is billed at the vendor’s price.');
+      if (!own) notes.push('Email licences are billed at the vendor’s price.');
       if (ads) notes.push('Ad spend is billed separately, with no markup.');
       notes.push('Taxes extra. Your final quote may differ.');
 
@@ -313,9 +310,8 @@ const marketing: [string, string, string, string?][] = [
         for (const id of ['backup', 'faster', 'seo', 'bp', 'dir', 'rev', 'soc', 'ads'])
           el(id).checked = false;
         el('mit').checked = true;
-        el('users').value = String(ex.users);
-        el('extra').value = '0';
-        if (ex.backup) el('backup').checked = true;
+        el('licences').value = String(ex.licences);
+        el('users').value = '5';
         draw();
       }),
     );
