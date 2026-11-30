@@ -507,11 +507,6 @@
             },
             {
               "type": "custom",
-              "label": "Backup and security",
-              "url": "/backup-security"
-            },
-            {
-              "type": "custom",
               "label": "Support and vendor management",
               "url": "/support-vendor-management"
             },
@@ -775,7 +770,8 @@
               "layout": "stack",
               "heading": "Or hand it to us for a fixed monthly cost that grows with your team.",
               "body": [],
-              "width": "spotlight"
+              "width": "spotlight",
+              "className": "vt-lead"
             },
             {
               "_type": "vitops_section",
@@ -899,7 +895,8 @@
                   "className": "fade-in slide-up animate-view"
                 }
               ],
-              "width": "spotlight"
+              "width": "spotlight",
+              "className": "vt-lead"
             },
             {
               "_type": "vitops_section",
@@ -3271,13 +3268,6 @@
                       "linkLabel": "Explore cost control"
                     },
                     {
-                      "_key": "i125",
-                      "title": "Backup and security",
-                      "body": "2-step login on every account, plus backup you control for your email and files.",
-                      "href": "/backup-security",
-                      "linkLabel": "Explore backup and security"
-                    },
-                    {
                       "_key": "i126",
                       "title": "Support and vendor management",
                       "body": "One number to call. We fix most problems ourselves and deal with your vendors for the rest.",
@@ -4479,119 +4469,6 @@
                       "marks": []
                     }
                   ]
-                },
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c931",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i932",
-                      "title": "Managed backup: $8 /user/mo",
-                      "body": "Backup for Microsoft 365 or Google Workspace, stored in Canada. Get back deleted emails and files when you need them.",
-                      "href": "/backup-security",
-                      "linkLabel": "Learn more",
-                      "color": "green"
-                    },
-                    {
-                      "_key": "i933",
-                      "title": "Faster response: $10 /user/mo",
-                      "body": "A reply within one business hour instead of the next business day, with a named person to contact.",
-                      "href": "/support-vendor-management",
-                      "linkLabel": "Learn more",
-                      "color": "green"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                }
-              ]
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec944",
-              "kicker": "Digital Marketing",
-              "heading": "Choose only what you need.",
-              "level": "2",
-              "sub": "Every service works on its own. Keep your current website, or let us build you a new one.",
-              "layout": "stack",
-              "stack": "rhythm",
-              "width": "spotlight",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c935",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i936",
-                      "title": "SEO and AI search: $600 /mo",
-                      "body": "Ongoing work to rank on Google and show up in AI answers. Includes 1 blog post a month and a monthly search report.",
-                      "href": "/seo-ai-search",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i937",
-                      "title": "Business profiles: $100 /mo",
-                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date. Add directory management, like Yelp and HomeStars, for $100 a month.",
-                      "href": "/business-profiles",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i938",
-                      "title": "Ads: $500 /mo + ad spend",
-                      "body": "Google and Meta (Facebook and Instagram) ads, checked and adjusted every month. Ad spend is billed separately, with no markup.",
-                      "href": "/ads",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i939",
-                      "title": "Social media: $450 /mo",
-                      "body": "Regular posts on up to 3 channels, planned ahead and on brand.",
-                      "href": "/social-media",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i940",
-                      "title": "Reviews and email campaigns: $200 /mo",
-                      "body": "A regular newsletter, a sign-up form to grow your list, and a review request after every payment.",
-                      "href": "/reviews-email",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i941",
-                      "title": "Business Health Dashboard: Included",
-                      "body": "Included when your monthly plan totals over $400.",
-                      "href": "/dashboard",
-                      "linkLabel": "Learn more"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "p942",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s943",
-                      "text": "If your website is hosted elsewhere, we’ll just need access to make changes. Any fixes needed first are quoted upfront.",
-                      "marks": []
-                    }
-                  ]
                 }
               ]
             },
@@ -4669,8 +4546,8 @@
                   "plans": [
                     {
                       "_key": "i953",
-                      "name": "Startup",
-                      "note": "For solo owners",
+                      "name": "Micro",
+                      "note": "For early-stage and low-tech businesses that mainly need a credible web presence",
                       "price": "$39",
                       "period": "/month + $200 one-time setup",
                       "features": "A one-page website, with privacy and terms pages\nHosting, security, backups and updates\nYour own domain and business email set up\nYour Google Business Profile, set up and verified\nManaged software for up to 5 licences, with 2-step login\nEmail licences are billed at the vendor’s price",
@@ -4680,10 +4557,10 @@
                     {
                       "_key": "i954",
                       "name": "Growth",
-                      "note": "For small teams. Saves about $30 a month.",
+                      "note": "For businesses ready to grow online. Saves about $30 a month.",
                       "price": "$149",
                       "period": "/month + $500 one-time setup",
-                      "features": "Essentials website\nDomain and business email for the whole team\nBusiness profiles: Google, Bing and Apple, with monthly posts and review replies\nA review request after every payment\nManaged software for up to 10 licences, with 2-step login for everyone\nA one-time SEO and AI search review of your content, free (only in Growth)",
+                      "features": "Essentials website\nDomain and business email for the whole team\nBusiness profiles: Google, Bing and Apple, with monthly posts and review replies\nA review request after every payment\nManaged software for up to 10 licences, with 2-step login for everyone\nPriority response: a reply within one business hour, with a named person\nA one-time SEO and AI search review of your content, free (only in Growth)",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form",
                       "featured": true
@@ -4693,174 +4570,14 @@
                 },
                 {
                   "_type": "block",
-                  "_key": "addh1",
-                  "style": "h3",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addh1s",
-                      "text": "Add to either package",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl1",
+                  "_key": "pkfoot",
                   "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
                   "markDefs": [],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "addl1s",
-                      "text": "Extra managed licences: $4 each per month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl2",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl2s",
-                      "text": "Managed backup: $8 per user per month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl3",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl3s",
-                      "text": "Faster response: $10 per user per month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl4",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl4s",
-                      "text": "Reviews and email campaigns, with the full newsletter: $200 a month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl5",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl5s",
-                      "text": "SEO and AI search: $600 a month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl6",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl6s",
-                      "text": "Social media: $450 a month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl7",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl7s",
-                      "text": "Ads: $500 a month, plus ad spend",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl8",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl8s",
-                      "text": "Directory management: $100 a month",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl9",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl9s",
-                      "text": "Extra website pages: $50 per page, one-time",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "addl10",
-                  "style": "normal",
-                  "listItem": "bullet",
-                  "level": 1,
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "addl10s",
-                      "text": "Growth only: Plus website upgrade, $80 more a month ($119 instead of $39)",
+                      "_key": "pkfoots",
+                      "text": "Micro includes up to 5 managed licences and Growth up to 10. Additional licences are $4 per licence per month.",
                       "marks": []
                     }
                   ]
@@ -4874,7 +4591,7 @@
                     {
                       "_type": "span",
                       "_key": "addn1s",
-                      "text": "Startup includes a one-page site and can’t add a website plan. For a full website, choose Growth or an Essentials plan on its own. Neither package includes the Business Health Dashboard on its own. It’s included when your monthly total is over $400.",
+                      "text": "Micro includes a one-page site and can’t add a website plan. For a full website, choose Growth or an Essentials plan on its own. Neither package includes the Business Health Dashboard on its own. It’s included when your monthly total is over $400.",
                       "marks": []
                     }
                   ]
@@ -4889,6 +4606,116 @@
                       "_type": "span",
                       "_key": "s957",
                       "text": "Setup fees cover your website and software setup. Email licences are billed at the vendor’s price.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "sec944",
+              "kicker": "Add-ons",
+              "heading": "Add what you need, or buy it on its own.",
+              "level": "2",
+              "sub": "Every add-on works with a package or on its own. Keep your current website, or let us build you a new one.",
+              "layout": "stack",
+              "stack": "rhythm",
+              "width": "spotlight",
+              "body": [
+                {
+                  "_type": "vitops_cards",
+                  "_key": "c935",
+                  "columns": "3",
+                  "variant": "default",
+                  "level": "3",
+                  "tone": "",
+                  "cards": [
+                    {
+                      "_key": "i933b",
+                      "title": "Faster response: $10 /user/mo",
+                      "body": "A reply within one business hour instead of the next business day, with a named person to contact. Included in Growth.",
+                      "href": "/support-vendor-management",
+                      "linkLabel": "Learn more",
+                      "color": "green"
+                    },
+                    {
+                      "_key": "i941x",
+                      "title": "Extra licences: $4 /licence/mo",
+                      "body": "More managed software licences than your plan includes. Free accounts aren’t counted.",
+                      "href": "/managed-software",
+                      "linkLabel": "Learn more",
+                      "color": "green"
+                    },
+                    {
+                      "_key": "i936",
+                      "title": "SEO and AI search: $600 /mo",
+                      "body": "Ongoing work to rank on Google and show up in AI answers. Includes 1 blog post a month and a monthly search report.",
+                      "href": "/seo-ai-search",
+                      "linkLabel": "Learn more",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i937",
+                      "title": "Business profiles: $100 /mo",
+                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date. Add directory management, like Yelp and HomeStars, for $100 a month.",
+                      "href": "/business-profiles",
+                      "linkLabel": "Learn more",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i938",
+                      "title": "Ads: $500 /mo + ad spend",
+                      "body": "Google and Meta (Facebook and Instagram) ads, checked and adjusted every month. Ad spend is billed separately, with no markup.",
+                      "href": "/ads",
+                      "linkLabel": "Learn more",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i939",
+                      "title": "Social media: $450 /mo",
+                      "body": "Regular posts on up to 3 channels, planned ahead and on brand.",
+                      "href": "/social-media",
+                      "linkLabel": "Learn more",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i940",
+                      "title": "Reviews and email campaigns: $200 /mo",
+                      "body": "A regular newsletter, a sign-up form to grow your list, and a review request after every payment.",
+                      "href": "/reviews-email",
+                      "linkLabel": "Learn more",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i941p",
+                      "title": "Plus website upgrade: $80 /mo more",
+                      "body": "Growth only. Upgrade the website from Essentials ($39) to Plus ($119) for A/B testing, lead reports and a monthly strategy call.",
+                      "href": "/pricing#websites",
+                      "linkLabel": "See website plans",
+                      "color": "amber"
+                    },
+                    {
+                      "_key": "i941",
+                      "title": "Business Health Dashboard: Included",
+                      "body": "Included when your monthly plan totals over $400.",
+                      "href": "/dashboard",
+                      "linkLabel": "Learn more"
+                    }
+                  ],
+                  "className": "fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p942",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "s943",
+                      "text": "If your website is hosted elsewhere, we’ll just need access to make changes. Any fixes needed first are quoted upfront.",
                       "marks": []
                     }
                   ]
@@ -5272,7 +5099,7 @@
                     {
                       "_key": "q1002",
                       "summary": "What size of business do you work with?",
-                      "body": "Usually 5 to 150 people. Smaller teams often start with our Startup package.",
+                      "body": "Usually 5 to 150 people. Smaller teams often start with our Micro package.",
                       "open": true
                     },
                     {
@@ -5680,8 +5507,8 @@
         }
       },
       {
-        "id": "pages:backup-security",
-        "slug": "backup-security",
+        "id": "pages:_backup-security",
+        "slug": "_backup-security",
         "status": "published",
         "data": {
           "title": "Backup and security",

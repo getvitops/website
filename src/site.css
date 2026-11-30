@@ -768,3 +768,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   outline: 2px solid var(--color-pine-400);
   outline-offset: 2px;
 }
+
+/* A section that is only a lead-in line or a small heading (the mocks set these as body-size text,
+   not as a page-level title) takes a smaller title and tighter vertical space. */
+.vt-lead {
+  --region-space-min: 1.5rem;
+  --region-space-max: 1.5rem;
+}
+.vt-lead .section__title {
+  font-size: var(--text-l);
+  font-weight: 600;
+}
