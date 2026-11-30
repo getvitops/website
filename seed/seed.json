@@ -966,7 +966,8 @@
                     },
                     {
                       "_key": "i43",
-                      "alt": "Jobber"
+                      "alt": "Jobber",
+                      "image": "/partners/jobber.svg"
                     },
                     {
                       "_key": "i44",
@@ -1468,11 +1469,13 @@
                   "body": "A short call is all it takes to see if we’re a good fit.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "Email hi@vitops.ca",
                   "secondaryHref": "mailto:hi@vitops.ca",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -4988,11 +4991,13 @@
                   "body": "Whether or not it’s on this list. We’ll tell you honestly how much of your situation we already understand.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -5362,11 +5367,13 @@
                   "body": "We’ll check who can log in to what, flag former staff who still have access, and show you licences you’re still paying for. You keep the review, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -5718,11 +5725,13 @@
                   "body": "We’ll check your accounts, email and backups, and show you the gaps that matter most. You keep the check, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -6045,11 +6054,13 @@
                   "body": "Tell us your team size, roughly your revenue, and what you want to change. We’ll tell you which program fits, or that none of them do.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -6387,11 +6398,13 @@
                   "body": "Send us your software invoices. We’ll show you unused licences, tools that do the same job and plans that cost more than you need. You keep the review, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -8456,11 +8469,13 @@
                   "body": "Tell us what you use and what’s not working. We’ll show you what to keep, what to change and what it would cost. You keep the review, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -8784,11 +8799,13 @@
                   "body": "Tell us what you use. We’ll show you which tools should be connected and how much time it could save. You keep the review, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -9148,11 +9165,13 @@
                   "body": "We’ll list every software vendor you use, their support contacts and who holds each admin login. You keep the list, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -9445,11 +9464,13 @@
                   "body": "Tell us where your week goes. We’ll show you the tasks worth handing to AI, the ones that aren’t, and what to fix first. You keep the check, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -9807,11 +9828,13 @@
                   "body": "We’ll look at your pages and show you what’s working, what’s missing and your best times to post. You keep the review, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -10155,11 +10178,13 @@
                   "body": "We’ll check your Google, Bing and Apple profiles and show you what’s missing or out of date. You keep the check, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -10443,11 +10468,13 @@
                   "body": "We’ll look at your Google reviews and how you ask for them, and show you where more could come from. You keep the check, whether you work with us or not.",
                   "primaryLabel": "Get a free review",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -10553,11 +10580,13 @@
                   "body": "Tell us about your team and what’s not working. We’ll suggest a plan and send you an exact quote.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See all pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "kicker": "Not sure?",
@@ -10936,11 +10965,13 @@
                   "body": "From the first call to a booked job or a signed deal. We’ll tell you where leads are getting lost.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -11387,11 +11418,13 @@
                   "body": "From the first quote to money in the bank. We’ll tell you what’s being done by hand that shouldn’t be.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -11823,11 +11856,13 @@
                   "body": "What took a phone call, and what took a week. We’ll tell you what we’d connect first.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -12251,11 +12286,13 @@
                   "body": "Teams, Slack, group texts or a mix. We’ll tell you whether to keep what you have or bring it into one place.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -12736,11 +12773,13 @@
                   "body": "Microsoft, Google, Zoho or a mix. We’ll tell you what’s doubled up and what we’d change first.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -13240,11 +13279,13 @@
                   "body": "QuickBooks, Zoho Books, Payworks, ADP or a spreadsheet. We’ll tell you what we’d connect first.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
@@ -13679,11 +13720,13 @@
                   "body": "From the moment it’s booked to the moment it’s paid. We’ll tell you where it’s being retyped that it shouldn’t be.",
                   "primaryLabel": "Talk to us",
                   "primaryHref": "/contact#form",
-                  "solid": true,
+                  "solid": false,
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "pine-400"
                 }
               ],
               "layout": "stack",
