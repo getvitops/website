@@ -4280,7 +4280,7 @@
               "kicker": "Send us a note",
               "sub": "Tell us where things stand today. We’ll let you know honestly if we’re a good fit.",
               "anchor": "form-section",
-              "layout": "stack",
+              "layout": "split",
               "stack": "rhythm"
             },
             {
