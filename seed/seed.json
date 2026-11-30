@@ -4434,7 +4434,7 @@
               "kicker": "Managed software",
               "heading": "One plan, priced per licence.",
               "level": "2",
-              "sub": "You pay $4 a month for each software licence we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences. Free accounts aren’t counted.",
+              "sub": "Let us take care of your software for you. You pay $4 a month for each software licence we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences.",
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
@@ -4445,7 +4445,7 @@
                   "plans": [
                     {
                       "_key": "i928",
-                      "name": "Managed software plan",
+                      "name": "Licence Based Plan",
                       "price": "$4",
                       "period": "per licence, per month",
                       "features": "Choosing, setting up and connecting your software\nAccounts set up and removed as staff join or leave\nYour HR system set up and looked after\n2-step login on every account\nRoutine account and licence changes\nHelp by phone, email or ticket during business hours, with a reply by the next business day\nA monthly report on licences, savings and security",
@@ -4643,7 +4643,7 @@
                     {
                       "_key": "i941x",
                       "title": "Extra licences: $4 /licence/mo",
-                      "body": "More managed software licences than your plan includes. Free accounts aren’t counted.",
+                      "body": "More managed software licences than your plan includes.",
                       "href": "/managed-software",
                       "linkLabel": "Learn more",
                       "color": "green"
@@ -4864,7 +4864,7 @@
                     {
                       "_key": "q974",
                       "summary": "What counts as a licence?",
-                      "body": "Each paid seat in each software tool we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences. Free accounts aren’t counted.",
+                      "body": "Each paid seat in each software tool we manage. One person using Microsoft 365, QuickBooks and Jobber is 3 licences.",
                       "open": true
                     },
                     {
