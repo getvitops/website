@@ -738,3 +738,31 @@ fieldset > legend.font-heading {
 .form-block:not(:has(.form-notice--target:target)) > form {
   margin-block-start: 0;
 }
+
+/* Multi-select groups (checkbox lists in a fieldset) read as a row of outlined tags, as in the
+   mocks. The native checkbox stays in the DOM and keeps focus, so keyboard use is unchanged. */
+fieldset.form-group:has(> .custom-check) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs, 0.5rem);
+}
+fieldset.form-group:has(> .custom-check) > legend {
+  flex: 1 0 100%;
+}
+fieldset.form-group > .custom-check {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  cursor: pointer;
+}
+fieldset.form-group > .custom-check > .custom-check__box {
+  display: none;
+}
+fieldset.form-group > .custom-check:has(input:checked) {
+  border-color: var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+fieldset.form-group > .custom-check:has(input:focus-visible) {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: 2px;
+}
