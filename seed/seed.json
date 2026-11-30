@@ -3550,6 +3550,63 @@
                   "anchor": "contact"
                 }
               ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "msfaq",
+              "width": "spotlight",
+              "kicker": "Questions",
+              "heading": "Common questions",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_accordion",
+                  "_key": "msfaqa",
+                  "exclusive": false,
+                  "className": "vt-faq",
+                  "items": [
+                    {
+                      "_key": "msq1",
+                      "summary": "How is this different from a regular IT company?",
+                      "body": "Most IT companies look after hardware and networks. We choose and run the software your business uses, including your HR and accounting systems, and deal with every vendor for you.",
+                      "open": true
+                    },
+                    {
+                      "_key": "msq2",
+                      "summary": "We already have an IT provider. Can we still work with you?",
+                      "body": "Yes. We handle your software, accounts and vendors. They keep doing what they do well. If you’d be paying twice for the same thing, we’ll tell you.",
+                      "open": true
+                    },
+                    {
+                      "_key": "msq3",
+                      "summary": "Isn’t Microsoft 365 already backed up?",
+                      "body": "Not in the way most people think. Microsoft keeps its systems running, but it can’t always bring back deleted emails or files. Our backup add-on lets you recover them.",
+                      "open": true
+                    },
+                    {
+                      "_key": "msq4",
+                      "summary": "What happens as we grow?",
+                      "body": "Adding staff is part of every plan. You pay $4 for each new licence, and your setup is already built for more people, so hiring doesn’t mean starting over.",
+                      "open": true
+                    },
+                    {
+                      "_key": "msq5",
+                      "summary": "Will you tell us to buy less software?",
+                      "body": "Often. We usually find tools you’re paying for twice and licences nobody uses. Cutting those can cover a good part of what we cost.",
+                      "open": true
+                    },
+                    {
+                      "_key": "msq6",
+                      "summary": "Do you fix laptops and devices?",
+                      "body": "No. We don’t repair hardware or manage devices. We run the software your team uses, and we can point you to someone for the rest.",
+                      "open": true
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
