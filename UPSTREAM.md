@@ -112,6 +112,23 @@ content path.
     fix:** `.form-block:not(:has(.form-notice--target:target)) > form { margin-block-start: 0 }`. **Fix:** put that rule
     in the form block's own CSS, or render the notices after the form.
 
+58. **No global `[hidden]` rule.** The generated stylesheet has no `[hidden] { display: none }` reset. The browser's own
+    rule is the weakest in the cascade, so any component that sets `display` (`.callout`, `.banner`, `.consent`,
+    `.tree`) shows an element that has the `hidden` attribute. The toolkit patches this one component at a time
+    (`.banner[hidden]`, `.consent[hidden]`, `.tree__item > .tree[hidden]`), and each new component can repeat the
+    mistake. Tailwind's own preflight ships the general rule, `[hidden]:where(:not([hidden='until-found'])) { display:
+    none !important; }`, and the other formats' reset should match it. The browsers agree on the base rule; the gap is
+    author CSS overriding it, which a reset with `!important` closes for good. **Fix:** add that rule to the shared
+    reset in every output format and delete the per-component `[hidden]` patches. A component that needs to reveal
+    itself without JavaScript (a `:target` notice) must not use the attribute; it keeps a class rule such as
+    `.form-notice--target:not(:target)`.
+    **Then (optional, wider):** with `[hidden]` reliable, the flow rule could skip hidden siblings: `.rhythm >
+    :not(:where([hidden], template, dialog:not([open]), [popover]:not(:popover-open))) ~ :not(:where(...same...))`.
+    `:where()` keeps the specificity at (0,1,0), so the `.rhythm > h2 + p` overrides still win. Leave out `[inert]`
+    (an inert element is still painted and takes space) and note that the adjacency rules (`h2 + p`, `p + ul`) would need
+    the same change. It does not fix item 57 by itself: the form notices are hidden by a class, not by `hidden`, so they
+    would have to move to the attribute (and stop being revealed by `:target`) or be named in the list.
+
 ## Local block registry
 
 All site-local blocks are `local (watch)`: retire each when its upstream shape ships.
