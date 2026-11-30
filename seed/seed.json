@@ -6545,6 +6545,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "hero1175",
               "width": "spotlight",
@@ -6914,6 +6931,23 @@
           "title": "SEO and AI search",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -7823,6 +7857,23 @@
           "title": "Websites",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -9694,6 +9745,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "soc62-hero1",
               "width": "spotlight",
@@ -10064,6 +10132,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "bus49-hero1",
               "width": "spotlight",
@@ -10407,6 +10492,23 @@
           "title": "Reviews and email campaigns",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -15149,6 +15251,77 @@
                   "_key": "subnav-software-detail-s3",
                   "text": "Talk to us",
                   "marks": ["subnav-software-detail-m3"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "subnav-marketing-detail",
+      "label": "Sub-navigation: marketing service pages",
+      "description": "A slim link bar at the top of each digital marketing service page (Widgets in the admin).",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "subnav-marketing-detail-p",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-detail-m0",
+                  "href": "/digital-marketing#services"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-detail-m1",
+                  "href": "/pricing"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-detail-m2",
+                  "href": "/dashboard"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-marketing-detail-m3",
+                  "href": "/contact#form"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-detail-t",
+                  "text": "Digital Marketing",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-detail-s0",
+                  "text": "All digital marketing",
+                  "marks": ["subnav-marketing-detail-m0"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-detail-s1",
+                  "text": "Pricing",
+                  "marks": ["subnav-marketing-detail-m1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-detail-s2",
+                  "text": "Business Health Dashboard",
+                  "marks": ["subnav-marketing-detail-m2"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-marketing-detail-s3",
+                  "text": "Talk to us",
+                  "marks": ["subnav-marketing-detail-m3"]
                 }
               ]
             }
