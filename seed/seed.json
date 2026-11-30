@@ -771,7 +771,7 @@
               "heading": "Or hand it to us for a fixed monthly cost that grows with your team.",
               "body": [],
               "width": "spotlight",
-              "className": "vt-lead"
+              "class_name": "vt-lead"
             },
             {
               "_type": "vitops_section",
@@ -896,7 +896,7 @@
                 }
               ],
               "width": "spotlight",
-              "className": "vt-lead"
+              "class_name": "vt-lead"
             },
             {
               "_type": "vitops_section",
