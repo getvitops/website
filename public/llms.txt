@@ -10,7 +10,6 @@ Vitops is the trade name of Monad Media Inc.
 - [Connected software](https://vitops.ca/connected-software)
 - [Joining and leaving](https://vitops.ca/joining-and-leaving): accounts for new staff and leavers
 - [Licences and cost control](https://vitops.ca/licences-cost-control)
-- [Backup and security](https://vitops.ca/backup-security)
 - [Support and vendor management](https://vitops.ca/support-vendor-management)
 - [AI for small business](https://vitops.ca/ai)
 - [Business Health Dashboard](https://vitops.ca/dashboard)

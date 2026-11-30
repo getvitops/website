@@ -9,7 +9,7 @@ export const SERVICE_NAMES: Record<string, string> = {
   'connected-software': 'Connected business software',
   'joining-and-leaving': 'Employee account onboarding and offboarding',
   'licences-cost-control': 'Software licence management and cost control',
-  'backup-security': 'Microsoft 365 and Google Workspace backup and account security',
+  '_backup-security': 'Microsoft 365 and Google Workspace backup and account security',
   'support-vendor-management': 'Cloud software support and vendor management',
   ai: 'AI for small business',
   'software-crm': 'CRM software setup',

@@ -9,7 +9,8 @@ type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
 // Rendered on demand and cached at the edge: EmDash tags the response from the entry it read and
 // purges those tags on publish, so a publish is live on the next request. An unknown slug is a 404.
 const slug = decodeSlug(Astro.params.slug);
-if (!slug || slug.startsWith('_emdash')) return Astro.rewrite('/404');
+// A leading underscore keeps a page out of public view (it is also noindex, so not in the sitemap).
+if (!slug || slug.startsWith('_')) return Astro.rewrite('/404');
 
 const { entry: page, error, cacheHint } = await getEmDashEntry('pages', slug);
 if (error) throw error;

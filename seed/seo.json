@@ -27,10 +27,6 @@
     "title": "Software Licence Management and Cost Control",
     "description": "We track every software licence and cancel the ones nobody uses. Your bill then matches your team. For small businesses in Ontario."
   },
-  "backup-security": {
-    "title": "Microsoft 365 Backup and Account Security",
-    "description": "Daily backup of Microsoft 365 and Google email and files. Two-step login and locked-down accounts. For Ottawa and Ontario small businesses."
-  },
   "support-vendor-management": {
     "title": "Microsoft 365 and Google Workspace Support",
     "description": "One number for help with Microsoft 365, Google Workspace, Zoho and your other cloud software. We fix what we can. We handle the vendor for the rest."
@@ -126,6 +122,11 @@
     "noIndex": true
   },
   "cookies": {
+    "noIndex": true
+  },
+  "_backup-security": {
+    "title": "Microsoft 365 Backup and Account Security",
+    "description": "Daily backup of Microsoft 365 and Google email and files. Two-step login and locked-down accounts. For Ottawa and Ontario small businesses.",
     "noIndex": true
   }
 }
