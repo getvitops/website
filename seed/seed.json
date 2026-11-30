@@ -15141,7 +15141,7 @@
                 },
                 {
                   "_key": "f1214",
-                  "label": "Company (optional)",
+                  "label": "Company",
                   "name": "company",
                   "type": "text",
                   "required": false
