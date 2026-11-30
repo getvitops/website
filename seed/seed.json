@@ -5944,7 +5944,8 @@
               "kicker": "What’s available now",
               "sub": "Two are Ontario grants that pay part of the cost. One is a federal loan with advice included.",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "programs"
             },
             {
               "_type": "vitops_section",
@@ -5957,7 +5958,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "c1105",
-                  "columns": "2",
+                  "columns": "1",
                   "variant": "default",
                   "level": "3",
                   "tone": "",
@@ -5965,25 +5966,33 @@
                     {
                       "_key": "i1106",
                       "title": "You want help deciding what software to change, and in what order",
-                      "body": "Best fit: DMAP"
+                      "body": "",
+                      "href": "/funding#programs",
+                      "linkLabel": "DMAP"
                     },
                     {
                       "_key": "i1107",
                       "title": "You run a store and need new point of sale, inventory or payment tools",
-                      "body": "Best fit: RMPG"
+                      "body": "",
+                      "href": "/funding#programs",
+                      "linkLabel": "RMPG"
                     },
                     {
                       "_key": "i1108",
                       "title": "You have a bigger AI or digital project and are ready to finance it",
-                      "body": "Best fit: BDC LIFT"
+                      "body": "",
+                      "href": "/funding#programs",
+                      "linkLabel": "BDC LIFT"
                     },
                     {
                       "_key": "i1109",
                       "title": "You’re not sure, or none of these sound right",
-                      "body": "Best fit: ask us"
+                      "body": "",
+                      "href": "/contact#form",
+                      "linkLabel": "Ask us"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-rows vt-rows--wide fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Which one fits?",

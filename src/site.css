@@ -711,3 +711,13 @@ fieldset > legend.font-heading {
 .accordion.vt-faq .details-icon {
   display: none;
 }
+
+/* `vt-rows--wide`: rows whose title is a sentence, so the title takes the space and the link sits at the end. */
+.vt-rows.vt-rows--wide > .card {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+@media (max-width: 48rem) {
+  .vt-rows.vt-rows--wide > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
