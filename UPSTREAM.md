@@ -149,6 +149,17 @@ content path.
     as the first step. It also pairs with the existing `emdash-custom-blocks` skill, which decides whether a block
     is needed: that skill could list this as its first question.
 
+60. **No posts list, post layout or complete article markup.** The toolkit has no block for a list of posts and no post
+    template, so `/resources` and `/resources/[slug]` are hand-written Astro routes over a site-defined `posts`
+    collection (title, summary, type, topic, related page, image, body). Gaps found: (a) no `vitops_posts` block
+    (filter by type and topic, card per post on the subgrid pattern) so an editor can place a list on a page;
+    (b) Portable Text bodies render bare `h2`, `ul` and `ol`, so headings are page-title size and lists lose their
+    markers (local fix: a `--heading-fs` override on the wrapper and a few `.vt-post` list rules); (c) the
+    `BlogPosting` that EmDash emits for an `article` page has no `datePublished`, `dateModified` or `author`, so
+    the route adds its own with the same `@id` to merge; (d) `Layout` needed `collection`, `pageType`, `crumbs` props and
+    a `head` slot, which the scaffolded layout lacks. **Fix:** ship a post layout and list block, fill the dates and
+    author (from the byline) in the emitted `BlogPosting`, and give the Portable Text output a documented class.
+
 ## Local block registry
 
 All site-local blocks are `local (watch)`: retire each when its upstream shape ships.

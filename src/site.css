@@ -784,7 +784,13 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-resources > [hidden] {
   display: none;
 }
-/* Body text of a post holds to a reading width inside the wider section. */
-.vt-post {
-  max-inline-size: var(--width-measure, 65ch);
+/* Lists in a post body: the reset removes markers, and Portable Text emits bare ul and ol. */
+.vt-post :is(ul, ol) {
+  padding-inline-start: 1.25rem;
+}
+.vt-post ul {
+  list-style: disc;
+}
+.vt-post ol {
+  list-style: decimal;
 }

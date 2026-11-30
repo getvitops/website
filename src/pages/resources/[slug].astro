@@ -47,6 +47,9 @@ const crumbs = [
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
+  // Same @id as the BlogPosting EmDashHead emits, so the two merge into one node (it has no dates or author).
+  '@id': `${url}#article`,
+  url,
   headline: title,
   description: excerpt || undefined,
   datePublished: isoDate(published) || undefined,
@@ -91,7 +94,7 @@ const jsonLd = {
           </p>
         </header>
 
-        <div class="vt-post rhythm">
+        <div class="vt-post rhythm" style="--heading-fs: var(--text-xl); max-inline-size: var(--width-measure, 65ch)">
           {content && <PortableText value={content} />}
         </div>
 
