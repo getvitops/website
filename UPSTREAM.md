@@ -13,6 +13,15 @@ Alpha.15 round (2026-11-27): the disputed items are met. `colors.tint` is accept
 local rules are deleted; 390px viewport has no sideways scroll on `/`). Entries marked **Confirmed** below were
 acknowledged by the toolkit as real gaps.
 
+## Before adding a block or a local rule
+
+If only one page or one section differs from the rest of the design, and the difference is an approved deviation,
+try the smallest tool first: override the design tokens on that section (the section `style` field, for example
+`--title-fs: var(--text-l)` or `--region-space-min: 1.5rem`), or add a utility class. Do not create a block or a
+`site.css` rule for it. A block or rule is worth it when the same difference repeats across pages. Example: the home
+page lead-in line and small heading (`h18`, `h32`) are two sections with a token override each. A first version used
+a `vt-lead` class and a `site.css` rule; the token override replaced it with no new CSS.
+
 ## Open
 
 ### Layout and blocks
