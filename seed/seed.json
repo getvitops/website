@@ -771,7 +771,7 @@
               "heading": "Or hand it to us for a fixed monthly cost that grows with your team.",
               "body": [],
               "width": "spotlight",
-              "class_name": "vt-lead"
+              "style": "--title-fs: var(--text-l); --region-space-min: 1.5rem; --region-space-max: 1.5rem"
             },
             {
               "_type": "vitops_section",
@@ -896,7 +896,7 @@
                 }
               ],
               "width": "spotlight",
-              "class_name": "vt-lead"
+              "style": "--title-fs: var(--text-l); --region-space-min: 1.5rem; --region-space-max: 1.5rem"
             },
             {
               "_type": "vitops_section",
