@@ -607,6 +607,15 @@ a.link:hover {
   scale: 1;
   border-color: var(--color-pine-400);
 }
+/* The framework grid has no gap, and `.rhythm :where(ul, ol) > li + li` pushes every card after the first down
+   by its list margin, so the second card sat lower than the first. */
+.pricing-grid {
+  column-gap: var(--space-l);
+  row-gap: 0;
+}
+.pricing-grid > .pricing-card {
+  margin-block-start: 0;
+}
 
 /* ── Mock parity: quiet neutral cards and estimator group titles ───────────────────────
    A card on a neutral tone paints a bright edge; the mocks use the faint line. Estimator group

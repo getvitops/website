@@ -114,6 +114,12 @@ content path.
     fix:** `.form-block:not(:has(.form-notice--target:target)) > form { margin-block-start: 0 }`. **Fix:** put that rule
     in the form block's own CSS, or render the notices after the form.
 
+    **Same cause, second symptom (pricing cards):** `.rhythm :where(ul, ol) > li + li` gives every `li` after the first a
+    top margin, so in a `.pricing-grid` the second card sits about 7px lower than the first and ends 7px shorter. Local
+    fix: `.pricing-grid > .pricing-card { margin-block-start: 0 }`. The framework `.pricing-grid` also has no gap, so cards
+    touch; we add a `column-gap`. **Fix:** exempt `.pricing-grid`, `.subgrid` and other grid lists from that rule, and
+    give `.pricing-grid` a `--pricing-gap`.
+
 58. **No global `[hidden]` rule.** The generated stylesheet has no `[hidden] { display: none }` reset. The browser's own
     rule is the weakest in the cascade, so any component that sets `display` (`.callout`, `.banner`, `.consent`,
     `.tree`) shows an element that has the `hidden` attribute. The toolkit patches this one component at a time
