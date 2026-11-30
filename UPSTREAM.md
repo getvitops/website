@@ -13,15 +13,6 @@ Alpha.15 round (2026-11-27): the disputed items are met. `colors.tint` is accept
 local rules are deleted; 390px viewport has no sideways scroll on `/`). Entries marked **Confirmed** below were
 acknowledged by the toolkit as real gaps.
 
-## Before adding a block or a local rule
-
-If only one page or one section differs from the rest of the design, and the difference is an approved deviation,
-try the smallest tool first: override the design tokens on that section (the section `style` field, for example
-`--title-fs: var(--text-l)` or `--region-space-min: 1.5rem`), or add a utility class. Do not create a block or a
-`site.css` rule for it. A block or rule is worth it when the same difference repeats across pages. Example: the home
-page lead-in line and small heading (`h18`, `h32`) are two sections with a token override each. A first version used
-a `vt-lead` class and a `site.css` rule; the token override replaced it with no new CSS.
-
 ## Open
 
 ### Layout and blocks
@@ -139,6 +130,18 @@ content path.
     (an inert element is still painted and takes space) and note that the adjacency rules (`h2 + p`, `p + ul`) would need
     the same change. It does not fix item 57 by itself: the form notices are hidden by a class, not by `hidden`, so they
     would have to move to the attribute (and stop being revealed by `:target`) or be named in the list.
+
+59. **Scaffolded `AGENTS.md` should say: token override before block or rule.** **Action item for the toolkit:** add this
+    to the `AGENTS.md` that every scaffolded EmDash app gets. When one page or one section differs from the rest of
+    the design, and the difference is an approved deviation, try the smallest tool first: override the design tokens on
+    that section (the section `style` field, for example `--title-fs: var(--text-l)` or
+    `--region-space-min: 1.5rem`), or add a utility class. Do not create a block or a `site.css` rule for it. A block
+    or a rule is worth it only when the same difference repeats across pages. We hit this on the home page: the lead-in
+    line and a small heading (two sections) first got a `vt-lead` class and a `site.css` rule. A token override in
+    the section `style` field replaced both with no new CSS. Agents default to a block or a class because the
+    scaffolded guidance only says `prefer framework classes over bespoke CSS`; it never names the token override
+    as the first step. It also pairs with the existing `emdash-custom-blocks` skill, which decides whether a block
+    is needed: that skill could list this as its first question.
 
 ## Local block registry
 
