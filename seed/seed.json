@@ -5089,6 +5089,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "hero1008",
               "width": "spotlight",
@@ -5439,6 +5456,23 @@
           "title": "Backup and security",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -6153,6 +6187,23 @@
           "title": "Licences and cost control",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -8213,6 +8264,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "sof16-hero1",
               "width": "spotlight",
@@ -8584,6 +8652,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "con19-hero1",
               "width": "spotlight",
@@ -8907,6 +8992,23 @@
           "title": "Support and vendor management",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -9268,6 +9370,23 @@
           "title": "AI where it helps",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -10637,6 +10756,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "crm20-sec1",
               "width": "spotlight",
@@ -11065,6 +11201,23 @@
           "title": "Quotes, invoices and payments",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -11515,6 +11668,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "hr22-sec1",
               "width": "spotlight",
@@ -11948,6 +12118,23 @@
           "layout": [
             {
               "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
               "_version": 1,
               "_key": "com23-sec1",
               "width": "spotlight",
@@ -12371,6 +12558,23 @@
           "title": "Productivity software",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -12831,6 +13035,23 @@
           "title": "Bookkeeping and payroll software",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -13332,6 +13553,23 @@
           "title": "Job and project tracking software",
           "content": [],
           "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-software-detail",
+                  "className": "vt-subnav"
+                }
+              ]
+            },
             {
               "_type": "vitops_section",
               "_version": 1,
@@ -14840,6 +15078,77 @@
                   "_key": "subnav-dashboard-s3",
                   "text": "See your own numbers ›",
                   "marks": ["subnav-dashboard-m3"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "subnav-software-detail",
+      "label": "Sub-navigation: software service pages",
+      "description": "A slim link bar at the top of each managed software service page (Widgets in the admin).",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "subnav-software-detail-p",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-detail-m0",
+                  "href": "/managed-software#services"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-detail-m1",
+                  "href": "/pricing"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-detail-m2",
+                  "href": "/dashboard"
+                },
+                {
+                  "_type": "link",
+                  "_key": "subnav-software-detail-m3",
+                  "href": "/contact#form"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-detail-t",
+                  "text": "Managed software",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-detail-s0",
+                  "text": "All managed software",
+                  "marks": ["subnav-software-detail-m0"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-detail-s1",
+                  "text": "Pricing",
+                  "marks": ["subnav-software-detail-m1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-detail-s2",
+                  "text": "Business Health Dashboard",
+                  "marks": ["subnav-software-detail-m2"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "subnav-software-detail-s3",
+                  "text": "Talk to us",
+                  "marks": ["subnav-software-detail-m3"]
                 }
               ]
             }
