@@ -743,8 +743,10 @@ fieldset > legend.font-heading {
    mocks. The native checkbox stays in the DOM and keeps focus, so keyboard use is unchanged. */
 fieldset.form-group:has(> .custom-check) {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
-  gap: var(--space-xs, 0.5rem);
+  align-items: baseline;
+  gap: var(--space-xs);
 }
 fieldset.form-group:has(> .custom-check) > legend {
   flex: 1 0 100%;
