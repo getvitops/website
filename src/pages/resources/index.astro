@@ -1,0 +1,139 @@
+---
+// The /resources index: every published post, newest first. With no JavaScript all of them show;
+// the two selects only hide cards on the page (no extra URLs to cache or crawl).
+import { getEmDashCollection } from 'emdash';
+import Layout from '../../layouts/Layout.astro';
+import { KIND_LABELS, TOPIC_LABELS, formatDate, isoDate, readMinutes } from '../../lib/resources';
+
+const { entries: posts, error, cacheHint } = await getEmDashCollection('posts', {
+  orderBy: { published_at: 'desc' },
+});
+if (error) throw error;
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+
+const cards = posts.map((post) => {
+  const data = post.data as Record<string, unknown>;
+  return {
+    href: `/resources/${post.id}`,
+    title: String(data.title ?? ''),
+    excerpt: String(data.excerpt ?? ''),
+    kind: String(data.kind ?? ''),
+    topic: String(data.topic ?? ''),
+    date: (data.publishedAt ?? data.published_at) as Date | string | undefined,
+    minutes: readMinutes(data.content),
+  };
+});
+const kinds = [...new Set(cards.map((c) => c.kind))].filter((k) => KIND_LABELS[k]);
+const topics = [...new Set(cards.map((c) => c.topic))].filter((t) => TOPIC_LABELS[t]);
+const description =
+  'Plain-language guides on business software, websites and digital marketing for small businesses in Ontario and across Canada, from the Vitops team.';
+---
+
+<Layout title="Resources" description={description}>
+  <section class="section region">
+    <div class="centered">
+      <div class="section__inner spotlight rhythm">
+        <header class="section__head">
+          <p class="section__kicker font-eyebrow">Resources</p>
+          <h1 class="section__title font-title">
+            Practical help for <em class="accent">running your business.</em>
+          </h1>
+          <p class="section__sub font-lead">
+            Guides, short posts and real examples of our work, in plain words.
+          </p>
+        </header>
+
+        {
+          cards.length > 0 && (
+            <form class="cluster vt-filters" data-filters aria-label="Filter resources">
+              {kinds.length > 1 && (
+                <label class="form-group">
+                  <span class="form-group__label">Type</span>
+                  <span class="custom-select">
+                    <select name="kind">
+                      <option value="">All types</option>
+                      {kinds.map((k) => (
+                        <option value={k}>{KIND_LABELS[k]}</option>
+                      ))}
+                    </select>
+                  </span>
+                </label>
+              )}
+              {topics.length > 1 && (
+                <label class="form-group">
+                  <span class="form-group__label">Topic</span>
+                  <span class="custom-select">
+                    <select name="topic">
+                      <option value="">All topics</option>
+                      {topics.map((t) => (
+                        <option value={t}>{TOPIC_LABELS[t]}</option>
+                      ))}
+                    </select>
+                  </span>
+                </label>
+              )}
+            </form>
+          )
+        }
+
+        {
+          cards.length > 0 ? (
+            <ul
+              role="list"
+              class="subgrid subgrid-responsive vt-resources"
+              style="--subgrid-cols: 3; --subgrid-card-rows: 4"
+              data-list
+            >
+              {cards.map((c) => (
+                <li class="card subgrid-card tone" data-kind={c.kind} data-topic={c.topic}>
+                  <p class="cluster">
+                    {KIND_LABELS[c.kind] && <span class="badge">{KIND_LABELS[c.kind]}</span>}
+                    {TOPIC_LABELS[c.topic] && <span class="badge">{TOPIC_LABELS[c.topic]}</span>}
+                  </p>
+                  <h2 class="card__title font-heading">
+                    <a class="link stretched-link" href={c.href}>
+                      {c.title}
+                    </a>
+                  </h2>
+                  <p>{c.excerpt}</p>
+                  <p class="font-caption text-neutral-muted">
+                    {c.date && <time datetime={isoDate(c.date)}>{formatDate(c.date)}</time>}
+                    {c.date && ' · '}
+                    {c.minutes} min read
+                  </p>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p>Nothing here yet. New guides will appear on this page.</p>
+          )
+        }
+        <p class="font-caption text-neutral-muted" data-empty hidden>
+          No resources match those choices.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Hide cards that do not match the two selects. Cards stay in the page, so nothing needs a request.
+  const form = document.querySelector<HTMLFormElement>('[data-filters]');
+  const list = document.querySelector<HTMLElement>('[data-list]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  if (form && list && empty) {
+    const apply = () => {
+      const kind = (form.elements.namedItem('kind') as HTMLSelectElement | null)?.value ?? '';
+      const topic = (form.elements.namedItem('topic') as HTMLSelectElement | null)?.value ?? '';
+      let shown = 0;
+      list.querySelectorAll<HTMLElement>(':scope > li').forEach((li) => {
+        const on = (!kind || li.dataset.kind === kind) && (!topic || li.dataset.topic === topic);
+        li.hidden = !on;
+        if (on) shown++;
+      });
+      empty.hidden = shown > 0;
+    };
+    form.addEventListener('change', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+  }
+</script>

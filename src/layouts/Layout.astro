@@ -33,9 +33,15 @@ interface Props {
   image?: string;
   /** A `pages` entry: its SEO panel (title, description, image, canonical, noindex) feeds the head. */
   entry?: Parameters<typeof getSeoMeta>[0];
+  /** The collection `entry` belongs to (default `pages`). */
+  collection?: string;
+  /** `article` for a post: sets og:type. */
+  pageType?: 'website' | 'article';
+  /** Breadcrumb trail for the JSON-LD, when the path alone does not give it (a post under /resources). */
+  crumbs?: { name: string; url: string }[];
 }
 
-const { title, description, image, entry } = Astro.props;
+const { title, description, image, entry, collection = 'pages', pageType = 'website', crumbs: givenCrumbs } = Astro.props;
 const settings = await getSiteSettings();
 // getSiteSettings().title is the editable, client-facing display name (set in
 // the EmDash admin) — it wins whenever it's set. resolveOrganizationName(config)
@@ -72,16 +78,17 @@ const org = config.organization as {
   address?: { streetAddress?: string; addressLocality?: string; addressRegion?: string; postalCode?: string; addressCountry?: string };
 };
 const pageDescription = seo?.description || description || siteDescription;
-const crumbs = path === '/' ? [] : [
+const autoCrumbs = path === '/' ? [] : [
   { name: 'Home', url: `${origin}/` },
   { name: title || siteTitle, url: `${origin}${path}` },
 ];
+const crumbs = givenCrumbs ?? autoCrumbs;
 const serviceName = SERVICE_NAMES[path.replace(/^\//, '')];
 
 const pageCtx = createPublicPageContext({
   Astro,
   kind: 'custom',
-  pageType: 'website',
+  pageType,
   title: fullTitle,
   pageTitle: seo?.ogTitle ?? title ?? siteTitle,
   description: seo?.description || description || siteDescription,
@@ -89,7 +96,7 @@ const pageCtx = createPublicPageContext({
   // Pages with no share image of their own use the site default (public/og-default.png, 1200x630).
   image: seo?.ogImage ?? image ?? `${origin}/og-default.png`,
   siteName: siteTitle,
-  ...(entry ? { content: { collection: 'pages', id: (entry.data as Record<string, unknown>).id as string, slug: (entry.data as Record<string, unknown>).slug as string } } : {}),
+  ...(entry ? { content: { collection, id: (entry.data as Record<string, unknown>).id as string, slug: (entry.data as Record<string, unknown>).slug as string } } : {}),
 });
 ---
 
@@ -124,6 +131,7 @@ const pageCtx = createPublicPageContext({
         areaServed={AREA_SERVED}
       />
     )}
+    <slot name="head" />
     <!-- Favicon/PWA links + the vitops web-component runtime. The runtime
          progressively enhances the @getvitops/emdash editor blocks
          (wc-carousel, wc-image-compare, ...) wherever Portable Text renders. -->

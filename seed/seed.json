@@ -425,6 +425,66 @@
           }
         }
       ]
+    },
+    {
+      "slug": "posts",
+      "label": "Resources",
+      "labelSingular": "Resource",
+      "urlPattern": "/resources/{slug}",
+      "supports": ["drafts", "revisions", "seo", "search"],
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "excerpt",
+          "label": "Summary (one or two sentences)",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "kind",
+          "label": "Type",
+          "type": "select",
+          "required": true,
+          "indexed": true,
+          "defaultValue": "blog-post",
+          "validation": {
+            "options": ["guide", "blog-post", "case-study"]
+          }
+        },
+        {
+          "slug": "topic",
+          "label": "Topic",
+          "type": "select",
+          "required": true,
+          "indexed": true,
+          "defaultValue": "managed-software",
+          "validation": {
+            "options": ["managed-software", "digital-marketing", "funding"]
+          }
+        },
+        {
+          "slug": "related_href",
+          "label": "Service page this supports (path, such as /pricing)",
+          "type": "string"
+        },
+        {
+          "slug": "featured_image",
+          "label": "Featured image",
+          "type": "image"
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        }
+      ]
     }
   ],
   "menus": [
@@ -14908,6 +14968,186 @@
             }
           ],
           "layout": []
+        }
+      }
+    ],
+    "posts": [
+      {
+        "id": "posts:sample-check-your-software-bill",
+        "slug": "sample-check-your-software-bill",
+        "status": "published",
+        "data": {
+          "title": "Sample post: how to check your software bill",
+          "excerpt": "A short, plain way to find the software you pay for and do not use. Sample text for the resources layout.",
+          "kind": "blog-post",
+          "topic": "managed-software",
+          "related_href": "/licences-cost-control",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "d1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d1s",
+                  "text": "This is a sample post. It shows how a resource reads: a short intro, headings, a list and a link to the service page it supports. Replace it with a real article before the index goes live.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d2",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d2s",
+                  "text": "Start with the invoice, not the software",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d3s",
+                  "text": "List every software invoice from the last three months. Put the name, the monthly cost and the person who uses it in one sheet. Most small businesses find a few lines nobody can explain.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d4",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d4s",
+                  "text": "What to look for",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d5",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d5s",
+                  "text": "Two tools that do the same job",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d6",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d6s",
+                  "text": "Licences for people who have left",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d7",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d7s",
+                  "text": "A plan bigger than the team needs",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d8s",
+                  "text": "Each one is a saving you can take this month. Cancel what nobody uses, then check again in three months.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d9",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d9s",
+                  "text": "When to get help",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "d10",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "lnk1",
+                  "href": "/licences-cost-control"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "d10s",
+                  "text": "If the list is long or the logins are scattered, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "d10l",
+                  "text": "we can do this for you as part of licence and cost control",
+                  "marks": ["lnk1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "d10e",
+                  "text": ". This page is sample text only.",
+                  "marks": []
+                }
+              ]
+            }
+          ]
         }
       }
     ]

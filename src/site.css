@@ -777,3 +777,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   outline: 2px solid var(--color-pine-400);
   outline-offset: 2px;
 }
+
+/* ── Resources ─────────────────────────────────────────────────────────────────────────
+   The index hides non-matching cards with `hidden`; a card sets its own display, which beats the
+   browser's `[hidden]` rule (UPSTREAM item 58), so state it here. */
+.vt-resources > [hidden] {
+  display: none;
+}
+/* Body text of a post holds to a reading width inside the wider section. */
+.vt-post {
+  max-inline-size: var(--width-measure, 65ch);
+}
