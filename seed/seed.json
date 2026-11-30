@@ -4432,7 +4432,7 @@
               "_version": 1,
               "_key": "sec934",
               "kicker": "Managed software",
-              "heading": "One plan, priced per licence.",
+              "heading": "Licence Based Plan",
               "level": "2",
               "sub": "Let us take care of your software for you. One person using Microsoft 365, QuickBooks and Jobber is 3 licences.",
               "layout": "stack",
@@ -4445,7 +4445,7 @@
                   "plans": [
                     {
                       "_key": "i928",
-                      "name": "Licence Based Plan",
+                      "name": "Managed software plan",
                       "price": "$4",
                       "period": "per licence, per month",
                       "features": "Choosing, setting up and connecting your software\nAccounts set up and removed as staff join or leave\nYour HR system set up and looked after\n2-step login on every account\nRoutine account and licence changes\nHelp by phone, email or ticket during business hours, with a reply by the next business day\nA monthly report on licences, savings and security",
