@@ -105,3 +105,5 @@ price." That is no longer accurate given referral payments and Pax8 delivery. Se
 - Which pricing model are you choosing? The title and meta do not depend on it, but the
   headings, estimator and any structured data do.
 - Should the cost articles go on the blog index once it exists?
+
+> Pricing changed on 2026-11-29 (see Vitops_Pricing_Changes.md): $4 per licence, Essentials and Plus, Startup and Growth. The prices and package names below are the old ones.

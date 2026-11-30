@@ -148,3 +148,5 @@ form.
 - Does the quote form currently receive the estimator's selections? If not, do you want it to?
 - When the plans change (solo plan, no extra-licence fee), do you want the estimator updated at
   the same time as the pricing page?
+
+> Pricing changed on 2026-11-29 (see Vitops_Pricing_Changes.md): $4 per licence, Essentials and Plus, Startup and Growth. The prices and package names below are the old ones.
