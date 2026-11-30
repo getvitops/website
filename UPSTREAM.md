@@ -55,6 +55,56 @@ scroll range rather than the entry window, so switching is a visual change, not 
     `fade-in slide-up animate-view`, and `vitops_cards`, `vitops_stats` and `vitops_steps` put no class on their items.
     **Fix:** an `animation` select (`none | fade | stagger`) on those blocks that adds the classes to the items.
 
+### Rendering and caching (2026-11-29)
+
+This site's dev deploy no longer prerenders. Public pages render on demand and Workers Cache serves them
+(`cacheCloudflare()`, `Astro.cache.set(cacheHint)` on each page, `toolbar: 'client'`); EmDash purges the tags when an
+editor publishes. Checked on the dev worker: a repeat request is a cache HIT, and an API edit plus publish turns the
+next request into a MISS and then a HIT again, so a publish is live on the next request with no build. Prod still
+prerenders (`deploy-prod.yml` untouched). Editors will work directly in EmDash, so the build stops being part of the
+content path.
+
+49. **The toolkit assumes prerendering.** `vpr build` (`vitops emdash build`) runs `check-prerender`; `pull-content`,
+    `prepare-local-db` and the `deploy` scripts exist only to bake content into HTML; the reusable
+    `site-deploy-emdash.yml` runs them; the `emdash-content-and-deploys` skill and the template pages all say
+    "everything is prerendered". **Local workaround:** `deploy-dev.yml` runs `astro build` and skips those steps; the
+    pages no longer export `prerender`. The "block type with no component" build check is lost, which is accepted:
+    it cannot exist when pages render at request time. **Fix:** make on-demand rendering with route caching the
+    template default (pages call `Astro.cache.set(cacheHint)`, `cache: { provider: cacheCloudflare() }`,
+    `toolbar: 'client'`); keep `check-prerender` and `pull-content` only for sites that opt back in to prerendering;
+    rewrite the skill and `AGENTS.md` text. (Open work upstream on making this the default.)
+50. **Nothing warms the cache after a publish.** A publish purges the cache by tag, so the first visitor after it pays
+    for a render from D1. **Fix:** the Vitops EmDash plugin (or a `content:afterPublish` hook) requests the affected
+    URL after a save or publish to fill the cache, for example the entry's URL plus its listing pages and the home page.
+    It needs the entry's public path (the collection's `urlPattern`), a short delay or a purge-complete signal so the
+    request does not re-fill a stale entry, and a way to skip pages that are not public. Unverified: whether
+    `content:afterPublish` fires for scheduled publishes and for REST writes, and whether a purge by tag is finished
+    when the hook runs.
+51. **The page template has to remember the cache hint.** A new public route that forgets `Astro.cache.set(cacheHint)`
+    is cached for the 2-hour default and is not purged on publish. **Fix:** a helper in `@getvitops/astro` or
+    `@getvitops/emdash` that does the query, the 404 and the hint in one call, or a lint rule for routes under
+    `src/pages` that read EmDash content.
+52. **Editor sees a cached page.** Set `toolbar: 'client'` here so the edit toolbar survives a cached anonymous page.
+    Confirm that is also right for the Vitops design-system editor (`designSystemEditor`), which edits live.
+
+### Cards, chips and sub-navigation (2026-11-29)
+
+53. **`vitops_cards` has no icon.** Only `image` (a full image), `href` and `linkLabel`. The mocks put a small icon on
+    most cards (about 10 to 20 per page). **Fix:** an `icon` field per card (the icon sprite name already used by
+    `/vitops/icons.svg`), shown above or beside the title.
+54. **Multiple-select chips.** The mock contact form picks topics with toggle chips. **Fix:** a web component in the
+    toolkit (a group of checkbox-backed toggles that submits like a checkbox group and works without JavaScript).
+    This site uses the default multiple select until then.
+55. **Sub-navigation bar.** Built here from a `vitops_widgetArea` holding one paragraph (the page name in bold, then
+    links, the last link at the far end) plus `.vt-subnav` in `src/site.css`; four areas exist
+    (`subnav-software`, `subnav-marketing`, `subnav-dashboard`, `subnav-software-detail`,
+    `subnav-marketing-detail`). **Fix if taken:** a `vitops_subnav` block or widget with `label`, `links` and an
+    accent colour; today the markup relies on a paragraph structure and `a:last-child`.
+56. **Link bar and tool rows are classes on existing blocks.** `vt-bar` (a headingless `vitops_callout`, text left and
+    link right), `vt-tools` (a one-column `vitops_cards` whose cards hold a title and a checklist, shown as outlined
+    tags on one row) and `vt-rows` (cards as rows). **Fix if taken:** a `variant` on `vitops_callout` for the bar, and
+    `rows` and `tags` variants on `vitops_cards`, so the site CSS can go.
+
 ## Local block registry
 
 All site-local blocks are `local (watch)`: retire each when its upstream shape ships.
