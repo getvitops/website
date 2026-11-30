@@ -60,24 +60,10 @@ jobs:
             echo "::notice::vitops.json has no site.environments.dev.url; block images will render without a srcset."
           fi
 
-      # The dev database is the truth for dev content (pages, SEO, menus), so prerender from it.
-      - name: Pull content for prerender
-        run: pnpm run pull-content
-        env:
-          PULL_CONTENT_DB: ${{ secrets.DEV_D1_ID }}
-
-      - name: Prepare local database for prerender
-        run: |
-          for attempt in 1 2 3; do
-            if pnpm run prepare-local-db; then exit 0; fi
-            echo "::warning::prepare-local-db failed (attempt $attempt of 3)"
-            pnpm exec astro dev stop || true
-            sleep 5
-          done
-          exit 1
-
+      # Public pages render on demand from the dev database and are cached at the edge, so the build
+      # needs no content: no pull-content, no local database, no prerender check.
       - name: Build
-        run: pnpm run build && node scripts/build-dev-wrangler.mjs
+        run: pnpm exec astro build && node scripts/build-dev-wrangler.mjs
         env:
           DEV_D1_ID: ${{ secrets.DEV_D1_ID }}
 

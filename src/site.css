@@ -315,18 +315,19 @@
 
 /* Stat tiles in the mocks: the figure sits left in the family colour, the label and source line beside it. */
 .stats--tiles .stats__item {
-  grid-template-columns: auto minmax(0, 1fr);
-  grid-template-rows: auto auto;
-  column-gap: 1.75rem;
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
+  row-gap: 0.5rem;
 }
 .stats--tiles .stats__figure {
-  grid-row: 1 / span 2;
   --stats-figure-size: var(--text-3xl);
 }
-.stats--tiles .stats__label,
-.stats--tiles .stats__delta {
-  grid-column: 2;
+/* Below a wide viewport the tiles stack one per row, so a card never squeezes its text beside the figure. */
+@media (max-width: 75rem) {
+  .stats--tiles {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .vt-stats-pine .stats__figure {
   color: var(--color-pine-400);

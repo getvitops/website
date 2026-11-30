@@ -1,3 +1,4 @@
+import { cacheCloudflare } from '@astrojs/cloudflare/cache';
 import react from '@astrojs/react';
 import { cloudflareEmail } from '@emdash-cms/cloudflare/plugins';
 import vitops from '@getvitops/astro';
@@ -29,6 +30,10 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
   adapter,
+  // Public pages render on demand and are cached at the edge (Workers Cache). EmDash tags each
+  // response from the content it read and purges those tags when an editor publishes, so a
+  // publish is visible on the next request with no build. See AGENTS.md "Rendering and freshness".
+  cache: { provider: cacheCloudflare() },
   image: {
     layout: 'constrained',
     responsiveStyles: true,
@@ -77,6 +82,8 @@ export default defineConfig({
       // section) was skipped or failed. `dev: 'auto'` keeps the convenient
       // first-run behaviour for `pnpm dev`.
       migrations: { runtime: 'check', dev: 'auto' },
+      // A cached page can reach a signed-in editor; the client toolbar keeps the edit toolbar working on it.
+      toolbar: 'client',
     }),
     vitops({
       // inject: false — Layout.astro imports the generated stylesheet, so

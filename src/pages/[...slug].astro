@@ -1,34 +1,20 @@
 ---
-import { getEmDashCollection, getEmDashEntry } from 'emdash';
+import { decodeSlug, getEmDashEntry } from 'emdash';
 import { PortableText } from 'emdash/ui';
 import PageBlocks from '../components/PageBlocks.astro';
 import Layout from '../layouts/Layout.astro';
 
 type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
 
-// Prerendered: every published `pages` entry becomes a static file at its slug. A URL not in
-// the list has no route, so Astro serves the prerendered 404 with a real 404 status (no
-// Astro.rewrite('/404'): rewriting an on-demand route to a prerendered one is a 500).
-export const prerender = true;
+// Rendered on demand and cached at the edge: EmDash tags the response from the entry it read and
+// purges those tags on publish, so a publish is live on the next request. An unknown slug is a 404.
+const slug = decodeSlug(Astro.params.slug);
+if (!slug || slug.startsWith('_emdash')) return Astro.rewrite('/404');
 
-export async function getStaticPaths() {
-  const { entries, error } = await getEmDashCollection('pages');
-  // Fail the build rather than ship a site with no pages.
-  if (error) throw error;
-  // List entries carry no SEO panel values; re-read each one so the layout gets its title and
-  // description.
-  return Promise.all(
-    entries
-      .filter((entry) => entry.data.slug !== 'home') // served by index.astro
-      .map(async (entry) => {
-        const slug = entry.data.slug as string;
-        const { entry: full } = await getEmDashEntry('pages', slug);
-        return { params: { slug }, props: { page: full ?? entry } };
-      }),
-  );
-}
-
-const { page } = Astro.props;
+const { entry: page, error, cacheHint } = await getEmDashEntry('pages', slug);
+if (error) throw error;
+if (!page) return Astro.rewrite('/404');
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 
 // `page.data` is typed `unknown` until `.emdash/types.ts` is generated from a
 // running site (`pnpm dev`, then `emdash types`), so a fresh scaffold would fail

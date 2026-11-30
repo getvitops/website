@@ -1,5 +1,5 @@
 This is an EmDash CMS website (Astro on Cloudflare Workers, D1 + R2) styled by the Vitops
-design system. Public pages are prerendered; the Worker serves the admin and API.
+design system. Public pages render on demand and are cached at the edge; the Worker serves them, the admin and the API.
 
 ## Ground rules
 
@@ -13,7 +13,7 @@ design system. Public pages are prerendered; the Worker serves the admin and API
   site; use the admin or the site's MCP server (`/_emdash/api/mcp`) for that.
 - Prefer framework classes (`centered`, `region`, `rhythm`, `subgrid`, `cluster`, `font-*`)
   over bespoke CSS. `vpr lint:design` enforces it. Details: `vitops-design-system` skill.
-- Every public page is prerendered, so a publish goes live only after a rebuild. The contact
+- Public pages render on demand (no `prerender`) and set `Astro.cache.set(cacheHint)`, so Workers Cache serves them and EmDash purges the affected tags on publish: a publish is live on the next request with no build. A new public route must set the cache hint too. The contact
   form (`src/pages/api/track.ts`) is the one on-demand route. Don't remove the Worker cron
   trigger in `wrangler.jsonc`. Hosting comes from `vitopsHosting()`; never hard-code an adapter.
 - `SETUP.html` is the onboarding checklist: tick a box only for a step you completed, never a

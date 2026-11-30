@@ -1,8 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-// Prerendered to /404.html; Astro serves it with a 404 status for any URL no route matches.
-export const prerender = true;
+// Rendered on demand. The 404 status is set here, because an `Astro.rewrite('/404')` keeps the status of the page that asked.
+Astro.response.status = 404;
 ---
 
 <Layout title="Page not found">

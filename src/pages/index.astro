@@ -14,12 +14,11 @@ type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
 // Vitops blocks from @getvitops/emdash render inside any Portable Text body —
 // EmDash merges the plugin's block components into <PortableText>.
 //
-// Prerendered like every public page: written to static HTML at build time from
-// the `home` entry. A publish in the admin goes live on the next rebuild
-// (AGENTS.md "Rendering and freshness").
-export const prerender = true;
+// Rendered on demand and cached at the edge. EmDash tags the response from the content it read and
+// purges those tags on publish, so a publish is live on the next request (AGENTS.md "Rendering and freshness").
 
-const { entry: page } = await getEmDashEntry('pages', 'home');
+const { entry: page, cacheHint } = await getEmDashEntry('pages', 'home');
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 
 // `page.data` is typed `unknown` until `.emdash/types.ts` is generated from a
 // running site (`pnpm dev`, then `emdash types`), so a fresh scaffold would fail
