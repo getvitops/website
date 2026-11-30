@@ -639,12 +639,14 @@ fieldset > legend.font-heading {
 .vt-tools > .card > * {
   margin: 0;
 }
-.vt-tools .list {
+.vt-tools .list.list--divided {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-.vt-tools .list__item {
+.vt-tools .list.list--divided > .list__item {
+  inline-size: auto;
   padding: 0.25rem 0.75rem;
   border: 1px solid var(--color-border-neutral-muted);
   border-radius: 999px;
@@ -652,8 +654,8 @@ fieldset > legend.font-heading {
   font-size: var(--text-s);
   color: var(--color-text-neutral-muted, inherit);
 }
-.vt-tools .list__item::before,
-.vt-tools .list__item::after {
+.vt-tools .list.list--divided > .list__item::before,
+.vt-tools .list.list--divided > .list__item::after {
   display: none;
 }
 @media (max-width: 48rem) {
