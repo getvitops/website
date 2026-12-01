@@ -1842,3 +1842,89 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
     margin-block: 1rem;
   }
 }
+
+/* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
+/* Industry cards: two dot bullets (pine = software, amber = marketing), a mono tools line, a Learn more link. */
+.vt-ind > .card .list--check .list__item {
+  border: 0;
+  padding-block: 0.125rem;
+  font-size: var(--text-s);
+}
+.vt-ind > .card .list--check .list__item::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-block-start: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border: 0;
+  background: var(--color-pine-400);
+}
+.vt-ind > .card .list--check .list__item:nth-child(2)::before {
+  background: var(--color-amber-300);
+}
+.vt-ind > .card .list--check .list__item:nth-child(3) {
+  margin-block-start: 0.5rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-ind > .card .list--check .list__item:nth-child(3)::before {
+  display: none;
+}
+.vt-ind > .card .link {
+  margin-block-start: auto;
+  color: var(--color-pine-400);
+  font-weight: 500;
+  text-decoration: none;
+}
+/* "What our clients have in common": left-border items, not boxes. */
+.vt-fit > .card {
+  border: 0;
+  border-inline-start: 2px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+  padding-block: 0.25rem;
+}
+/* "Not on the list?" as a callout with a pine left border. */
+#fit .section__body > p {
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-start: 3px solid var(--color-pine-400);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral-muted);
+}
+#fit .section__body > p strong {
+  display: block;
+  color: var(--color-text-neutral);
+}
+/* Final call-to-action band (spec G8): no card or border, a soft glow behind it. */
+.callout.vt-ctab {
+  border: 0;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in oklab, var(--color-pine-400) 10%, transparent),
+    transparent 70%
+  );
+  box-shadow: none;
+  padding-block: var(--space-xl);
+}
+[data-pillar='marketing'] .callout.vt-ctab {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in oklab, var(--color-amber-300) 10%, transparent),
+    transparent 70%
+  );
+}
+/* The panel's CTA is a text link here ("Learn more ›"), not a button. */
+.vt-ind > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-pine-400);
+  font-weight: 500;
+  font-size: var(--text-s);
+}

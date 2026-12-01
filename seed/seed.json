@@ -5201,56 +5201,72 @@
                       "_key": "i981",
                       "title": "Dental and health clinics",
                       "body": "Front desks that can’t wait on a software fix while patients are in the room, and patient privacy rules under PHIPA.",
-                      "checklist": "Software: Patient software and access by role\nMarketing: Online booking and Google reviews\nTools: Jane, OSCAR, Dentrix, ClearDent"
+                      "checklist": "Patient software and access by role\nOnline booking and Google reviews\nTools: Jane, OSCAR, Dentrix, ClearDent",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i982",
                       "title": "Trades and home services",
                       "body": "Crews on job sites, calls that need a quick quote, and busy seasons that don’t wait.",
-                      "checklist": "Software: Jobs, quotes and seasonal crews\nMarketing: Google profile, Local Services Ads, reviews\nTools: Jobber, Housecall Pro, CompanyCam"
+                      "checklist": "Jobs, quotes and seasonal crews\nGoogle profile, Local Services Ads, reviews\nTools: Jobber, Housecall Pro, CompanyCam",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i983",
                       "title": "Professional services",
                       "body": "Accounting, legal and consulting firms, where client files must only be seen by the right people.",
-                      "checklist": "Software: File access, proposals and billing\nMarketing: Website, search and LinkedIn\nTools: Clio, Ignition, Karbon, QuickBooks"
+                      "checklist": "File access, proposals and billing\nWebsite, search and LinkedIn\nTools: Clio, Ignition, Karbon, QuickBooks",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i984",
                       "title": "Insurance and mortgage brokerages",
                       "body": "Licensed advisors, private client information and FSRA rules on how you work and advertise.",
-                      "checklist": "Software: CRM, e-signatures and advisor accounts\nMarketing: Reviews and client newsletters\nTools: Zoho CRM, HubSpot, DocuSign"
+                      "checklist": "CRM, e-signatures and advisor accounts\nReviews and client newsletters\nTools: Zoho CRM, HubSpot, DocuSign",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i985",
                       "title": "Real estate and property management",
                       "body": "Agents who join and leave often, tools that don’t connect cleanly, and RECO rules to follow.",
-                      "checklist": "Software: Fast onboarding and offboarding\nMarketing: Social media and Google profile\nTools: Follow Up Boss, Lone Wolf, Buildium"
+                      "checklist": "Fast onboarding and offboarding\nSocial media and Google profile\nTools: Follow Up Boss, Lone Wolf, Buildium",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i986",
                       "title": "Non-profits and charities",
                       "body": "Tight budgets, volunteers who come and go, and non-profit software pricing you may not be using yet.",
-                      "checklist": "Software: Non-profit licences and volunteer accounts\nMarketing: Donor newsletters and social media\nTools: Microsoft 365, Google Workspace, Zeffy, CanadaHelps"
+                      "checklist": "Non-profit licences and volunteer accounts\nDonor newsletters and social media\nTools: Microsoft 365, Google Workspace, Zeffy, CanadaHelps",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i987",
                       "title": "Wellness and fitness studios",
                       "body": "Bookings, memberships and a class schedule that changes every week.",
-                      "checklist": "Software: Booking, payments and staff accounts\nMarketing: Instagram, reviews and email\nTools: Mindbody, Jane, Square"
+                      "checklist": "Booking, payments and staff accounts\nInstagram, reviews and email\nTools: Mindbody, Jane, Square",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     },
                     {
                       "_key": "i988",
                       "title": "Automotive repair and detail shops",
                       "body": "Bookings, parts and estimates, and customers who choose a shop by its reviews.",
-                      "checklist": "Software: Shop software, estimates and payments\nMarketing: Google profile and review requests\nTools: Tekmetric, Shopmonkey, Mitchell 1, Protractor"
+                      "checklist": "Shop software, estimates and payments\nGoogle profile and review requests\nTools: Tekmetric, Shopmonkey, Mitchell 1, Protractor",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/contact"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ind fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Eight industries",
-              "sub": "Each industry has its own software, its own rules and its own idea of urgent. Here’s a short look at what we do for each.",
+              "sub": "Each industry has its own software, its own rules and its own idea of urgent. Here’s a short look at what we do for each. Green dots are software, amber dots are marketing.",
               "layout": "stack",
               "stack": "rhythm"
             },
@@ -5291,7 +5307,7 @@
                       "body": "Client files, patient records or licensing rules, where getting access wrong has real consequences."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-fit fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -5301,8 +5317,14 @@
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "s996",
-                      "text": "Not on the list? The service is the same for any small business. It just takes us a little longer to learn your industry’s software and rules, and we’ll tell you that up front.",
+                      "_key": "nl1",
+                      "text": "Not on the list?",
+                      "marks": ["strong"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "nl2",
+                      "text": " The service is the same for any small business. It just takes us a little longer to learn your industry’s software and rules, and we’ll tell you that up front.",
                       "marks": []
                     }
                   ]
@@ -5311,7 +5333,8 @@
               "kicker": "The fit",
               "sub": "The industry is only part of it. These are the things that really decide whether we’re a good fit.",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "fit"
             },
             {
               "_type": "vitops_section",
@@ -5332,7 +5355,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
