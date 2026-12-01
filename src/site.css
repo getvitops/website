@@ -2281,3 +2281,184 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-weight: 600;
   text-decoration: none;
 }
+
+/* ── Estimate and Funding ──────────────────────────────────────────────────────────────────────────── */
+:is(#etop) .section__body > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+#etop .section__body > p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+#etop .section__body > p a::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+#fhero .section__body > p {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+/* Program cards: region label and status badge across the top, the amount large and green. */
+.vt-prog > .card {
+  position: relative;
+  padding-block-start: 3.25rem;
+}
+.vt-prog > .card .cluster {
+  position: absolute;
+  inset: var(--space-m) var(--space-m) auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+.vt-prog > .card .tag {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-prog > .card .tag:last-child {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-pine-400) 30%, transparent);
+  color: var(--color-pine-400);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.vt-prog > .card:last-child .tag:last-child {
+  background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  color: var(--color-amber-300);
+}
+.vt-prog > .card .card__title {
+  font-size: var(--text-xl);
+}
+.vt-prog > .card p {
+  white-space: pre-line;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-prog > .card p::first-line {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--color-pine-400);
+}
+.vt-prog > .card .list__item {
+  font-size: var(--text-xs);
+}
+.vt-prog > .card .list--check .list__item::before {
+  inline-size: 0.35rem;
+  block-size: 0.35rem;
+  margin-block-start: 0.5rem;
+  background: var(--color-text-neutral-muted);
+  border: 0;
+  font-size: 0;
+}
+.vt-prog > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-pine-400);
+  font-size: var(--text-s);
+}
+/* The closed programs note: a compact card with a red label. */
+.callout.vt-closed {
+  text-align: start;
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral);
+}
+.callout.vt-closed .callout__title {
+  font-size: var(--text-s);
+  color: #ff8a80;
+}
+.callout.vt-closed .callout__text {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+/* "Start with what you're trying to do": a bordered row per situation, an arrow, and the program in green. */
+.vt-fitrows > .card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  justify-content: space-between;
+  padding: var(--space-s) var(--space-m);
+  border-radius: 0.75rem;
+}
+.vt-fitrows > .card .card__title {
+  margin: 0;
+  font-size: var(--text-m);
+  font-weight: 500;
+}
+.vt-fitrows > .card .link {
+  margin-inline-start: auto;
+  color: var(--color-pine-400);
+  font-weight: 600;
+  text-decoration: none;
+}
+.vt-fitrows > .card .link::before {
+  content: '→';
+  margin-inline-end: 1rem;
+  color: var(--color-text-neutral-muted);
+  font-weight: 400;
+}
+.vt-fit--amber > .card {
+  border-inline-start-color: var(--color-amber-300);
+}
+/* "Your first funding call": the steps as a vertical checklist panel with a header and a full progress bar. */
+.steps.vt-call {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.steps.vt-call::before {
+  content: 'Your first funding call  ·  About 30 minutes';
+  order: -2;
+  font-weight: 600;
+}
+.steps.vt-call::after {
+  content: '';
+  order: -1;
+  block-size: 0.25rem;
+  border-radius: 999px;
+  background: var(--color-pine-400);
+}
+.steps.vt-call > .steps__item::after {
+  display: none;
+}
+.steps.vt-call .steps__title {
+  font-size: var(--text-s);
+  font-weight: 500;
+}
+.steps.vt-call .steps__text {
+  display: none;
+}
+.steps.vt-call > .steps__item {
+  display: flex;
+  flex-direction: row;
+  align-items: safe center;
+  gap: 0.75rem;
+}

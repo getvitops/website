@@ -6406,13 +6406,29 @@
               "heading": "Ontario technology funding, *explained plainly.*",
               "level": "1",
               "sub": "Ontario and federal programs can pay for part of planning and adopting new software. Here’s what’s available, who it’s for, and what we’ll tell you before you apply.",
-              "body": [],
+              "body": [
+                {
+                  "_type": "block",
+                  "_key": "fh-p",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "fh1",
+                      "text": "Last checked October 2026. Programs change often, so we re-check every month.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
               "cta_label": "Talk to us",
               "cta_href": "/contact",
               "secondary_label": "See pricing",
               "secondary_href": "/pricing",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "fhero"
             },
             {
               "_type": "vitops_section",
@@ -6432,53 +6448,43 @@
                   "cards": [
                     {
                       "_key": "i1098",
-                      "title": "Digital Modernization and Adoption Plan (DMAP): up to $15,000",
-                      "body": "Ontario grant, matched. Pays half the cost of building a plan for your technology: what to change, in what order, and what it will cost. [Official program page](https://www.oc-innovation.ca/programs/digital-competence-centre/)",
+                      "title": "DMAP",
+                      "body": "Up to $15,000\n\nDigital Modernization and Adoption Plan. Pays half the cost of building a plan for your technology: what to change, in what order, and what it will cost.",
+                      "tags": "Ontario\nGrant, matched",
                       "checklist": "Ontario for-profit businesses\n1 to 499 employees\nFirst come, first served while funds last",
-                      "color": "amber"
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "https://www.oc-innovation.ca/programs/digital-competence-centre/"
                     },
                     {
                       "_key": "i1099",
-                      "title": "Retail Modernization Project Grant (RMPG): up to $5,000",
-                      "body": "Ontario grant, matched. Helps retailers buy and set up new tools, like point of sale, inventory, online payments and CRM. [Official program page](https://www.oc-innovation.ca/programs/digital-competence-centre/)",
+                      "title": "RMPG",
+                      "body": "Up to $5,000\n\nRetail Modernization Project Grant. Helps retailers buy and set up new tools, like point of sale, inventory, online payments and CRM.",
+                      "tags": "Ontario\nGrant, matched",
                       "checklist": "Retailers with a storefront open to the public\nCan’t be combined with DMAP\nFirst come, first served while funds last",
-                      "color": "amber"
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "https://www.oc-innovation.ca/programs/digital-competence-centre/"
                     },
                     {
                       "_key": "i1100",
-                      "title": "BDC LIFT: $25,000 and up",
-                      "body": "Federal loan, not a grant. Financing plus expert advice for AI, digital and automation projects, with incentives for Canadian-made tools. [Official program page](https://www.bdc.ca/en/solutions/lift)",
+                      "title": "BDC LIFT",
+                      "body": "$25,000 and up\n\nFinancing plus expert advice for AI, digital and automation projects, with incentives for Canadian-made tools.",
+                      "tags": "Federal\nLoan, not a grant",
                       "checklist": "Businesses anywhere in Canada\nAt least $1 million in yearly revenue for the AI and digital track\nRepaid like a loan",
-                      "color": "green"
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "https://www.bdc.ca/en/solutions/lift"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-prog fade-in slide-up animate-view"
                 },
                 {
                   "_type": "vitops_callout",
                   "_key": "co1101",
-                  "heading": "Is the Canada Digital Adoption Program (CDAP) still available? No. It has ended.",
+                  "heading": "No longer available",
                   "body": "The Technology Demonstration Program, which helped pay to put a DMAP plan in place, closed on August 10, 2026. The Canada Digital Adoption Program (CDAP) has also ended. You’ll still see both described as open on many websites.",
-                  "primaryLabel": "Talk to us",
-                  "primaryHref": "/contact",
                   "solid": false,
-                  "align": "center",
-                  "tone": "warning",
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "p1102",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1103",
-                      "text": "Last checked October 2026. Programs change often. We re-check every month.",
-                      "marks": []
-                    }
-                  ]
+                  "align": "start",
+                  "tone": "neutral",
+                  "className": "vt-closed fade-in slide-up animate-view"
                 }
               ],
               "kicker": "What’s available now",
@@ -6532,7 +6538,7 @@
                       "linkLabel": "Ask us"
                     }
                   ],
-                  "className": "vt-rows vt-rows--wide fade-in slide-up animate-view"
+                  "className": "vt-fitrows fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Which one fits?",
@@ -6576,7 +6582,7 @@
                       "body": "Approval and amounts are decided by the Ontario Centre of Innovation or BDC. Anyone who promises approval is selling something."
                     }
                   ],
-                  "className": "vt-notes fade-in slide-up animate-view"
+                  "className": "vt-fit vt-fit--amber fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Good to know",
@@ -6611,7 +6617,7 @@
                   "_key": "stp1119",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--animated",
+                  "className": "steps--animated vt-call",
                   "steps": [
                     {
                       "_key": "i1120",
@@ -6638,8 +6644,8 @@
               ],
               "kicker": "Where we fit",
               "sub": "On the first call, about 30 minutes, we’ll tell you whether you’re likely to qualify, which program fits, and sometimes that the timing or the revenue rules don’t work for you.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "layout": "split",
+              "anchor": "approach"
             },
             {
               "_type": "vitops_section",
@@ -6660,7 +6666,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -11211,13 +11217,42 @@
               "heading": "Estimate your *monthly cost.*",
               "level": "1",
               "sub": "Pick a package or build your own mix of software and marketing. The total updates as you go, including setup fees and whether the Business Health Dashboard is included.",
-              "body": [],
-              "cta_label": "Get an exact quote",
-              "cta_href": "/contact#form",
-              "secondary_label": "See all pricing",
-              "secondary_href": "/pricing",
+              "body": [
+                {
+                  "_type": "block",
+                  "_key": "ej-p",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "ej-a",
+                      "href": "/pricing"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "ej-b",
+                      "href": "/contact#form"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "ej1",
+                      "text": "See all pricing",
+                      "marks": ["ej-a"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "ej2",
+                      "text": "Get an exact quote",
+                      "marks": ["ej-b"]
+                    }
+                  ]
+                }
+              ],
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "etop"
             },
             {
               "_type": "vt_estimate",
@@ -11244,7 +11279,7 @@
                   "align": "center",
                   "secondaryLabel": "See all pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
