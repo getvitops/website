@@ -1116,3 +1116,52 @@ body {
 .form-block .tag {
   border: 1px solid var(--color-border-neutral-muted);
 }
+
+/* ── Supported vendors (Home): `vitops_cards` with `vt-vendors`. Each card is a logo tile with the vendor's
+   name underneath. 2 columns, then 3, 4 and 6 as the page widens (12 vendors make 2x6, 3x4, 4x3, 6x2). ── */
+.vt-vendors {
+  --vendor-cols: 2;
+  grid-template-columns: repeat(var(--vendor-cols), minmax(0, 1fr));
+  gap: var(--space-xs);
+}
+@media (min-width: 30rem) {
+  .vt-vendors {
+    --vendor-cols: 3;
+  }
+}
+@media (min-width: 48rem) {
+  .vt-vendors {
+    --vendor-cols: 4;
+  }
+}
+@media (min-width: 64rem) {
+  .vt-vendors {
+    --vendor-cols: 6;
+  }
+}
+#vendors .section__body > p {
+  text-align: center;
+}
+.vt-vendors > .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-m) var(--space-s);
+  text-align: center;
+  background: var(--color-bg-neutral-muted);
+  border: 1px solid var(--color-border-neutral-muted);
+}
+.vt-vendors > .card img {
+  block-size: 2.25rem;
+  inline-size: auto;
+  max-inline-size: 70%;
+  object-fit: contain;
+}
+.vt-vendors > .card .card__title {
+  margin: 0;
+  font-size: var(--text-s);
+  font-weight: 500;
+  color: var(--color-text-neutral-muted);
+}

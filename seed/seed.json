@@ -962,81 +962,120 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "sech45",
-              "layout": "stack",
+              "layout": "center",
               "width": "spotlight",
               "body": [
                 {
-                  "_type": "vitops_logos",
+                  "_type": "vitops_cards",
                   "_key": "lgh45",
-                  "kicker": "Key partners",
-                  "label": "Key partners",
-                  "logos": [
+                  "variant": "default",
+                  "level": "3",
+                  "columns": "4",
+                  "className": "vt-vendors",
+                  "cards": [
                     {
                       "_key": "i33",
-                      "alt": "Zoho",
-                      "image": "/partners/zoho.svg"
+                      "title": "Zoho",
+                      "image": "/partners/zoho.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i34",
-                      "alt": "Google",
-                      "image": "/partners/google.svg"
+                      "title": "Google",
+                      "image": "/partners/google.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i35",
-                      "alt": "Microsoft",
-                      "image": "/partners/microsoft.svg"
+                      "title": "Microsoft",
+                      "image": "/partners/microsoft.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i36",
-                      "alt": "QuickBooks",
-                      "image": "/partners/quickbooks.svg"
+                      "title": "QuickBooks",
+                      "image": "/partners/quickbooks.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i37",
-                      "alt": "HubSpot",
-                      "image": "/partners/hubspot.svg"
+                      "title": "HubSpot",
+                      "image": "/partners/hubspot.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i38",
-                      "alt": "Zendesk",
-                      "image": "/partners/zendesk.svg"
+                      "title": "Zendesk",
+                      "image": "/partners/zendesk.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i39",
-                      "alt": "Anthropic",
-                      "image": "/partners/anthropic.svg"
+                      "title": "Anthropic",
+                      "image": "/partners/anthropic.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i40",
-                      "alt": "Rippling",
-                      "image": "/partners/rippling.svg"
+                      "title": "Rippling",
+                      "image": "/partners/rippling.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i41",
-                      "alt": "Cloudflare",
-                      "image": "/partners/cloudflare.svg"
+                      "title": "Cloudflare",
+                      "image": "/partners/cloudflare.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i42",
-                      "alt": "Azure",
-                      "image": "/partners/azure.svg"
+                      "title": "Azure",
+                      "image": "/partners/azure.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i43",
-                      "alt": "Jobber",
-                      "image": "/partners/jobber.svg"
+                      "title": "Jobber",
+                      "image": "/partners/jobber.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i44",
-                      "alt": "Namecheap",
-                      "image": "/partners/namecheap.svg"
+                      "title": "Namecheap",
+                      "image": "/partners/namecheap.svg",
+                      "imageAlt": ""
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "vn01",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "vnl1",
+                      "href": "/#contact"
                     }
                   ],
-                  "note": "Using something else?",
-                  "linkLabel": "Reach out",
-                  "linkHref": "/#contact"
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "vns1",
+                      "text": "Using something else? ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "vns2",
+                      "text": "Reach out",
+                      "marks": ["vnl1"]
+                    }
+                  ]
                 }
-              ]
+              ],
+              "kicker": "Supported vendors",
+              "anchor": "vendors"
             },
             {
               "_type": "vitops_section",
