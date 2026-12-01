@@ -2585,3 +2585,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   align-items: safe center;
   gap: 0.75rem;
 }
+
+/* Spec G15: in the burger drawer the three services are always shown under "Services", with no caret and no
+   tap to open. Same container query as the upstream drawer rules, so desktop keeps its dropdown. */
+@container style(--_sitenav-wide: 0) {
+  .sitenav__item--branch {
+    grid-template-rows: auto 1fr;
+  }
+  .sitenav__item--branch > .sitenav__disclosure {
+    display: none;
+  }
+}
