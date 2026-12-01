@@ -25,6 +25,8 @@ const doors = value.doors ?? [];
 // Heading is Portable Text so editors can colour words: emphasis = primary accent,
 // strong = secondary accent. Rendered by hand — it's one inline run, no blocks.
 const spans = (value.heading ?? []).flatMap((b) => b.children ?? []);
+// A "\n" in a span is a line break on wide screens only; narrow screens wrap naturally.
+const withBreaks = (text = '') => text.split('\n');
 ---
 
 <header class="vt-hero region border-b border-neutral-muted">
@@ -33,15 +35,19 @@ const spans = (value.heading ?? []).flatMap((b) => b.children ?? []);
       {value.eyebrow && <span class="font-eyebrow text-pine-400">{value.eyebrow}</span>}
       <h1 class="vt-hero__title">
         {
-          spans.map((s) =>
-            s.marks?.includes('em') ? (
-              <span class="text-pine-400">{s.text}</span>
+          spans.map((s) => {
+            const parts = withBreaks(s.text).flatMap((part, i) => [
+              ...(i > 0 ? [<br class="vt-hero__br" />] : []),
+              part,
+            ]);
+            return s.marks?.includes('em') ? (
+              <span class="text-pine-400">{parts}</span>
             ) : s.marks?.includes('strong') ? (
-              <span class="text-amber-300">{s.text}</span>
+              <span class="text-amber-300">{parts}</span>
             ) : (
-              s.text
-            )
-          )
+              parts
+            );
+          })
         }
       </h1>
       {value.lede && <p class="vt-lede text-neutral-muted">{value.lede}</p>}

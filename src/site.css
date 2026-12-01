@@ -34,10 +34,24 @@
   z-index: 1;
 }
 
+/* Spec G1: hero H1 wraps to two lines on wide screens (forced break), and the lede stays close underneath. */
+.vt-hero__title {
+  max-inline-size: 61rem;
+  margin-block: 1.4rem 1.75rem;
+}
+.vt-hero__br {
+  display: none;
+}
+@media (min-width: 48rem) {
+  .vt-hero__br {
+    display: inline;
+  }
+}
+
 .vt-lede {
   font-size: var(--text-l);
   line-height: 1.55;
-  max-inline-size: 50ch;
+  max-inline-size: 50rem;
 }
 .vt-strong {
   font-weight: 600;
@@ -793,4 +807,128 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .vt-post ol {
   list-style: decimal;
+}
+
+/* ── Spec G5: ticks, copied from the mockups ───────────────────────────────────────────
+   Every `.list--check` tick is a filled 20px circle with a ✓ (the framework draws a bare tick).
+   Colour comes from custom properties so a card or page can switch pillar without new markup:
+   `--tick-bg` (default pine), `--tick-fg`, `--tick-border`, `--tick-size`.
+   Variants (set on the list or any ancestor): `.tick-amber`, `.tick-lg` (22px, 12px glyph),
+   `.tick-split` (half amber, half pine), `.tick-outline` (not done yet), `.tick-faded` ("them" columns).
+   UPSTREAM candidate: a `tick` option on the checklist. */
+.list.list--check .list__item::before {
+  content: '✓';
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: var(--tick-size, 1.25rem);
+  block-size: var(--tick-size, 1.25rem);
+  margin-inline-end: 0.35rem;
+  margin-block-start: 0.1rem;
+  align-self: flex-start;
+  transform: none;
+  border: 1px solid var(--tick-border, var(--tick-bg, var(--color-pine-400)));
+  border-radius: 50%;
+  background: var(--tick-bg, var(--color-pine-400));
+  color: var(--tick-fg, #0f151e);
+  font-size: var(--tick-glyph, 0.7rem);
+  font-weight: 700;
+  line-height: 1;
+}
+.list.list--check .list__item {
+  align-items: flex-start;
+}
+.tick-amber {
+  --tick-bg: var(--color-amber-300);
+}
+.tick-lg {
+  --tick-size: 1.375rem;
+  --tick-glyph: 0.75rem;
+}
+.tick-split {
+  --tick-border: transparent;
+}
+.tick-split .list--check .list__item::before {
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
+}
+.tick-outline {
+  --tick-bg: transparent;
+  --tick-fg: var(--color-pine-400);
+  --tick-border: var(--color-pine-400);
+}
+.tick-faded {
+  --tick-bg: transparent;
+  --tick-fg: var(--color-text-neutral-muted);
+  --tick-border: #ffffff40;
+}
+
+/* ── Spec Home 3: the two pillars are one panel split by a divider ─────────────────────────
+   `vitops_cards` (variant panel, two cards) with the class `vt-pillars` in its className. The card tone
+   only picks the pillar colour (ticks, label dot, outline button); text stays neutral. */
+.vt-pillars {
+  gap: 0;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.vt-pillars > .card.tone {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-text-neutral);
+  padding: var(--space-xl) var(--space-l);
+  --tick-bg: var(--tone-solid);
+}
+.vt-pillars > .card.tone + .card.tone {
+  border-inline-start: 1px solid var(--color-border-neutral-muted);
+}
+.vt-pillars > .card > p:not(.subgrid-card__footer) {
+  color: var(--color-text-neutral-muted);
+}
+.vt-pillars .cluster {
+  order: -1;
+}
+.vt-pillars .tag {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tone-solid);
+}
+.vt-pillars .tag::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--tone-solid);
+}
+.vt-pillars .cta,
+.vt-pillars .cta:hover {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--tone-solid);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--tone-solid);
+  text-decoration: none;
+}
+.vt-pillars .cta:hover {
+  background: color-mix(in oklab, var(--tone-solid) 12%, transparent);
+}
+.vt-pillars > .card.tone {
+  row-gap: var(--space-s);
+}
+.vt-pillars .cta::after {
+  content: ' ›';
+}
+@media (max-width: 47.99rem) {
+  .vt-pillars > .card.tone + .card.tone {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--color-border-neutral-muted);
+  }
 }

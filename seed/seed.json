@@ -733,7 +733,7 @@
                     {
                       "_type": "span",
                       "_key": "s06",
-                      "text": ". You can run your business.",
+                      "text": ".\nYou run your business.",
                       "marks": []
                     }
                   ]
@@ -873,7 +873,7 @@
                       "tone": "brand-secondary"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-pillars"
                 }
               ],
               "layout": "stack",
