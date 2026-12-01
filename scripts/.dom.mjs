@@ -1,17 +1,18 @@
 import { chromium } from 'playwright';
 const b = await chromium.launch();
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
-await p.goto('http://localhost:4325/dashboard', { waitUntil: 'networkidle' });
+await p.goto('http://localhost:4325/industries', { waitUntil: 'networkidle' });
 console.log(
   await p.evaluate(() => {
-    const i = document.querySelector('#who');
-    const g = document.querySelector('#get wc-cards');
-    return [
-      i?.tagName + '.' + i?.className,
-      getComputedStyle(document.querySelector('#who .section__inner')).display,
-      g.outerHTML.slice(0, 400),
-      [...document.querySelectorAll('#get wc-cards *')].slice(0, 3).map((e) => e.className),
-    ].join('\n');
+    const c = document.querySelector('.callout, [class*=callout]');
+    return (
+      c.outerHTML.slice(0, 900) +
+      '\n' +
+      document
+        .querySelector('#sec989, .section:nth-of-type(2)')
+        ?.querySelector('li.card')
+        .outerHTML.slice(0, 1200)
+    );
   }),
 );
 await b.close();
