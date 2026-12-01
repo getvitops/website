@@ -3346,42 +3346,54 @@
                       "title": "Software selection and setup",
                       "body": "We help you choose the right tools, move your data and set everything up, with your next stage of growth in mind.",
                       "href": "/software-selection-setup",
-                      "linkLabel": "Explore selection and setup"
+                      "linkLabel": "Explore selection and setup ›",
+                      "image": "/icons/svc-selection.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i122",
                       "title": "Connected software",
                       "body": "Your tools share information automatically. Nobody types the same thing twice.",
                       "href": "/connected-software",
-                      "linkLabel": "Explore connected software"
+                      "linkLabel": "Explore connected software ›",
+                      "image": "/icons/svc-connected.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i123",
                       "title": "Joining and leaving",
                       "body": "New staff get the right access on day one. People who leave lose it the same day.",
                       "href": "/joining-and-leaving",
-                      "linkLabel": "Explore joining and leaving"
+                      "linkLabel": "Explore joining and leaving ›",
+                      "image": "/icons/svc-joining.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i124",
                       "title": "Licences and cost control",
                       "body": "We track who uses what and cut licences you don’t need. You only pay for what you use.",
                       "href": "/licences-cost-control",
-                      "linkLabel": "Explore cost control"
+                      "linkLabel": "Explore cost control ›",
+                      "image": "/icons/svc-licences.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i126",
                       "title": "Support and vendor management",
                       "body": "One number to call. We fix most problems ourselves and deal with your vendors for the rest.",
                       "href": "/support-vendor-management",
-                      "linkLabel": "Explore support"
+                      "linkLabel": "Explore support ›",
+                      "image": "/icons/svc-support.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i127",
                       "title": "AI where it helps",
                       "body": "We add AI to repeated tasks where it saves real time, with the right permissions set up first.",
                       "href": "/ai",
-                      "linkLabel": "Explore AI"
+                      "linkLabel": "Explore AI ›",
+                      "image": "/icons/svc-ai.svg",
+                      "imageAlt": ""
                     }
                   ],
                   "className": "fade-in slide-up animate-view vt-rows"
@@ -3407,45 +3419,75 @@
                     {
                       "_key": "i130",
                       "title": "Productivity",
-                      "body": "Email, files and documents. Microsoft 365, Google Workspace, Zoho Workplace."
+                      "body": "Email, files and documents.\n\nMicrosoft 365, Google Workspace, Zoho Workplace",
+                      "image": "/icons/cat-productivity.svg",
+                      "imageAlt": "",
+                      "href": "/software-productivity",
+                      "linkLabel": "Explore productivity ›"
                     },
                     {
                       "_key": "i131",
                       "title": "Communication",
-                      "body": "Chat and video meetings. Teams, Slack, Zoho Cliq."
+                      "body": "Chat and video meetings.\n\nTeams, Slack, Zoho Cliq",
+                      "image": "/icons/cat-communication.svg",
+                      "imageAlt": "",
+                      "href": "/software-communication",
+                      "linkLabel": "Explore communication ›"
                     },
                     {
                       "_key": "i132",
                       "title": "CRM",
-                      "body": "Your customers and sales. Zoho Bigin, HubSpot, Jobber."
+                      "body": "Your customers and sales.\n\nZoho Bigin, HubSpot, Jobber",
+                      "image": "/icons/cat-crm.svg",
+                      "imageAlt": "",
+                      "href": "/software-crm",
+                      "linkLabel": "Explore CRM ›"
                     },
                     {
                       "_key": "i133",
                       "title": "HR systems",
-                      "body": "Your staff records control every other account. Rippling, Collage, Rise."
+                      "body": "Your staff records control every other account.\n\nRippling, Collage, Rise",
+                      "image": "/icons/cat-hr.svg",
+                      "imageAlt": "",
+                      "href": "/software-hr",
+                      "linkLabel": "Explore HR systems ›"
                     },
                     {
                       "_key": "i134",
                       "title": "Quotes, invoicing and payments",
-                      "body": "From quote to paid, on time. Ignition, QuickBooks, Jobber."
+                      "body": "From quote to paid, on time.\n\nIgnition, QuickBooks, Jobber",
+                      "image": "/icons/cat-invoicing.svg",
+                      "imageAlt": "",
+                      "href": "/software-invoicing",
+                      "linkLabel": "Explore quotes and invoicing ›"
                     },
                     {
                       "_key": "i135",
                       "title": "Bookkeeping and payroll",
-                      "body": "The systems your accountant works from. QuickBooks, Zoho Books, Payworks, ADP."
+                      "body": "The systems your accountant works from.\n\nQuickBooks, Zoho Books, Payworks, ADP",
+                      "image": "/icons/cat-bookkeeping.svg",
+                      "imageAlt": "",
+                      "href": "/software-bookkeeping-payroll",
+                      "linkLabel": "Explore bookkeeping and payroll ›"
                     },
                     {
                       "_key": "i136",
                       "title": "Job and project tracking",
-                      "body": "What’s promised and what’s done. Jobber, Zoho FSM, Zoho Projects."
+                      "body": "What’s promised and what’s done.\n\nJobber, Zoho FSM, Zoho Projects",
+                      "image": "/icons/cat-job-tracking.svg",
+                      "imageAlt": "",
+                      "href": "/software-job-tracking",
+                      "linkLabel": "Explore job and project tracking ›"
                     },
                     {
                       "_key": "i137",
                       "title": "Using something else?",
-                      "body": "We work with what you already have when it’s a good fit."
+                      "body": "We work with what you already have when it’s a good fit.",
+                      "href": "/contact",
+                      "linkLabel": "Talk to us ›"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-cats"
                 }
               ]
             },
@@ -3628,20 +3670,87 @@
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "h165",
+              "_key": "ms-h59",
               "layout": "stack",
-              "heading": "Tell us what you’d like help with.",
-              "width": "spotlight",
+              "kicker": "How it works",
+              "heading": "Getting started is simple.",
+              "body": [
+                {
+                  "_type": "vitops_steps",
+                  "_key": "ms-st06",
+                  "tone": "brand-primary",
+                  "steps": [
+                    {
+                      "_key": "ms-gs1",
+                      "title": "Free review",
+                      "text": "Send us a list of the software you use, or just your invoices. We’ll show you what’s unused or doubled up."
+                    },
+                    {
+                      "_key": "ms-gs2",
+                      "title": "Your plan",
+                      "text": "We give you a simple plan and one price per licence per month. You decide what to go ahead with."
+                    },
+                    {
+                      "_key": "ms-gs3",
+                      "title": "Setup",
+                      "text": "We clean up what you have, connect your tools and set up accounts for your team."
+                    },
+                    {
+                      "_key": "ms-gs4",
+                      "title": "Ongoing support",
+                      "text": "We run it day to day, help your team and check in regularly to keep costs down."
+                    }
+                  ],
+                  "layout": "row"
+                }
+              ],
+              "width": "spotlight"
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ms-h64",
+              "anchor": "talk",
+              "layout": "split",
               "kicker": "Talk to us",
+              "heading": "Tell us what you’d like help with.",
               "sub": "Send us a short note. A partner will reply and let you know if we’re a good fit.",
               "body": [
                 {
                   "_type": "vitops_widgetArea",
-                  "_key": "fm159-wa",
-                  "area": "form-general",
-                  "anchor": "contact"
+                  "_key": "ms-fm07-wa",
+                  "area": "form-software",
+                  "anchor": "contact",
+                  "theme": "surface"
+                },
+                {
+                  "_type": "block",
+                  "_key": "ms-pb13",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "ms-ml01",
+                      "href": "mailto:hi@vitops.ca"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "ms-sp14",
+                      "text": "Or email ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "ms-sp15",
+                      "text": "hi@vitops.ca",
+                      "marks": ["ms-ml01"]
+                    }
+                  ]
                 }
-              ]
+              ],
+              "width": "spotlight"
             },
             {
               "_type": "vitops_section",
@@ -15257,6 +15366,62 @@
                   "label": "What would you like help with?",
                   "name": "message",
                   "type": "textarea",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "form-software",
+      "label": "Form: software enquiry",
+      "description": "Contact form on the Managed software page: team size, what software you use.",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "vitops_form",
+              "heading": "",
+              "tone": "neutral",
+              "submitLabel": "Send message",
+              "fields": [
+                {
+                  "_key": "fs01",
+                  "label": "How many people are on your team?",
+                  "name": "team_size",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "1 to 10\n11 to 25\n26 to 50\n50+"
+                },
+                {
+                  "_key": "fs02",
+                  "label": "What software do you use?",
+                  "name": "software",
+                  "type": "textarea",
+                  "required": false
+                },
+                {
+                  "_key": "fs03",
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "_key": "fs04",
+                  "label": "Work email",
+                  "name": "email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "_key": "fs05",
+                  "label": "Company",
+                  "name": "company",
+                  "type": "text",
                   "required": false
                 }
               ]
