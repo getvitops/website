@@ -9,6 +9,8 @@ import type { BV } from './types';
 //   label | detail | tag | tone | mark | value   tone: good, warn, bad, muted      mark: tick, dot, num, date, big, x, tag. 6th part: a price on the right, or the date badge with mark date
 //   # Group heading                           a small mono label row
 //   ~ chip | chip | chip                      a row of outlined chips
+//   @ring Name | 98                          a score ring (0-100)
+//   @cal Label | 30 | 1,2,3,10 | tone          a month grid with the listed days filled
 // Table panels (cols set): each row line is the cells, `|` between them; add {g} {a} or {r} after a cell for a
 // green, amber or red cell. Footer lines: `Label | value | tone`, shown side by side.
 import type { BlockComponentProps } from 'emdash/ui';
@@ -30,6 +32,8 @@ interface Value {
   stats?: string;
   items?: string;
   caption?: string;
+  cta_label?: string;
+  cta_href?: string;
   layout?: string;
   panels?: PanelValue[];
 }
@@ -44,7 +48,7 @@ const cut = (l: string) => l.split('|').map((c) => c.trim());
 const stats = lines(value.stats).map((l) => cut(l));
 const items = lines(value.items).map((l) => cut(l));
 const panels = value.panels ?? [];
-const toneOf = (t = '') => (['good', 'warn', 'bad', 'muted'].includes(t) ? t : 'muted');
+const toneOf = (t = '') => (['good', 'warn', 'bad', 'muted', 'light'].includes(t) ? t : 'muted');
 const cell = (c: string) => {
   const m = c.match(/^(.*?)\s*\{([gar])\}$/);
   return m ? { text: m[1], tone: { g: 'good', a: 'warn', r: 'bad' }[m[2] as 'g' | 'a' | 'r'] } : { text: c, tone: '' };
@@ -63,6 +67,15 @@ const cell = (c: string) => {
             paragraphs.map((p) => (
               <p class="vt-figure__text">{accent(p).map(({ part, em }) => (em ? <em>{part}</em> : part))}</p>
             ))
+        }
+        {
+          !pair && value.cta_label && value.cta_href && (
+            <p class="vt-panel__cta">
+              <a class="cta" href={value.cta_href}>
+                {value.cta_label}
+              </a>
+            </p>
+          )
         }
         {
           !pair && items.length > 0 && (
@@ -128,6 +141,32 @@ const cell = (c: string) => {
               ) : (
                 <ul class="vt-panel__rows" role="list">
                   {lines(p.rows).map((l) => {
+                    if (l.startsWith('@ring')) {
+                      const [name, score] = cut(l.replace(/^@ring\s*/, ''));
+                      const n = Number(score) || 0;
+                      return (
+                        <li class="vt-panel__ring">
+                          <svg viewBox="0 0 44 44" role="img" aria-label={`${name} ${score}`}>
+                            <circle cx="22" cy="22" r="18" class="vt-ring__bg" />
+                            <circle cx="22" cy="22" r="18" class="vt-ring__fg" pathLength="100" stroke-dasharray={`${n} 100`} />
+                            <text x="22" y="26" text-anchor="middle">{score}</text>
+                          </svg>
+                          <span>{name}</span>
+                        </li>
+                      );
+                    }
+                    if (l.startsWith('@cal')) {
+                      const [label, days, mark, tone] = cut(l.replace(/^@cal\s*/, ''));
+                      const on = new Set((mark ?? '').split(/[ ,]+/).filter(Boolean).map(Number));
+                      return (
+                        <li class={`vt-panel__cal is-${toneOf(tone)}`}>
+                          <span>{label}</span>
+                          <div aria-hidden="true">
+                            {Array.from({ length: Number(days) || 30 }, (_, i) => <i class={on.has(i + 1) ? 'on' : ''} />)}
+                          </div>
+                        </li>
+                      );
+                    }
                     if (l.startsWith('#')) return <li class="vt-panel__group">{l.replace(/^#\s*/, '')}</li>;
                     if (l.startsWith('~'))
                       return (

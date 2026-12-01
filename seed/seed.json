@@ -472,6 +472,16 @@
               "type": "text"
             },
             {
+              "slug": "cta_label",
+              "label": "Button label (under the text)",
+              "type": "string"
+            },
+            {
+              "slug": "cta_href",
+              "label": "Button link",
+              "type": "string"
+            },
+            {
               "slug": "items",
               "label": "Short items with a left rule, one per line: Title | text",
               "type": "text"
@@ -500,7 +510,7 @@
                     "slug": "tone",
                     "type": "select",
                     "label": "Tone (header colour)",
-                    "options": ["neutral", "good", "bad", "warn"]
+                    "options": ["neutral", "good", "bad", "warn", "light"]
                   },
                   {
                     "slug": "title",
@@ -525,7 +535,7 @@
                   {
                     "slug": "rows",
                     "type": "text",
-                    "label": "Rows, one per line: label | detail | tag | tone | mark | value. # heading, ~ chips. Table: cells with |, {g} {a} {r} for colour"
+                    "label": "Rows, one per line: label | detail | tag | tone | mark | value. # heading, ~ chips. Table: cells with |, {g} {a} {r} for colour @ring Name | 98. @cal Label | days | filled days | tone"
                   },
                   {
                     "slug": "foot",
@@ -7187,11 +7197,10 @@
                       "_key": "i1178",
                       "title": "Vitops",
                       "body": "Our incentive is your jobs.",
-                      "checklist": "A flat monthly fee whatever you spend\nNo markup on your ad spend\nWe report on leads and jobs as well as clicks",
-                      "color": "amber"
+                      "checklist": "A flat monthly fee whatever you spend\nNo markup on your ad spend\nWe report on leads and jobs as well as clicks"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-vs fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Who we work for",
@@ -7200,31 +7209,52 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp003",
+              "kicker": "Google Ads",
+              "heading": "Every search lands on the right page.",
+              "sub": "We build your campaigns with separate ad groups that match your service pages. Someone searching for a specific service sees an ad for that service, and lands on the page about it.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "neutral",
+                  "title": "Three examples for a plumber",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "What they search | Ad group | Where they land",
+                  "rows": "“emergency plumber ottawa” | Emergency repairs | /services/emergency-repairs\n“water heater installation” | Water heaters | /services/water-heaters\n“drain cleaning near me” | Drain cleaning | /services/drain-cleaning",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "neutral",
+                  "title": "Blocked searches",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "~ plumber jobs | free | DIY drain fix | plumbing courses",
+                  "foot": ""
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1188",
+              "_key": "rs004",
               "width": "spotlight",
-              "heading": "Every search lands on the right page.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1180",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1181",
-                      "title": "What they search, ad group, where they land",
-                      "body": "Three examples for a plumber.",
-                      "checklist": "“emergency plumber ottawa”: Emergency repairs, /services/emergency-repairs\n“water heater installation”: Water heaters, /services/water-heaters\n“drain cleaning near me”: Drain cleaning, /services/drain-cleaning\nBlocked searches: plumber jobs, free, DIY drain fix, plumbing courses",
-                      "color": "amber"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
                 {
                   "_type": "vitops_steps",
                   "_key": "stp1182",
@@ -7259,67 +7289,70 @@
                   "_key": "co1187",
                   "heading": "Run a trade? Ask about Local Services Ads.",
                   "body": "For some home services, like plumbers, electricians and HVAC, Google offers Local Services Ads. They’re the “Google Verified” ads at the very top of search, and you pay per lead instead of per click. We’ll tell you if your business qualifies and set them up.",
-                  "primaryLabel": "Ask us",
-                  "primaryHref": "/contact",
                   "solid": false,
-                  "align": "center",
+                  "align": "start",
                   "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-note fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Google Ads",
-              "sub": "We build your campaigns with separate ad groups that match your service pages. Someone searching for a specific service sees an ad for that service, and lands on the page about it.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp008",
+              "kicker": "Facebook and Instagram ads",
+              "heading": "Every dollar goes to what’s working.",
+              "sub": "On Facebook and Instagram, people aren’t searching for you. The right audience and the right ad matter even more.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Example ad test. Sample numbers shown.",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn005",
+                  "tone": "good",
+                  "title": "Version A",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Photo of a finished job | | | muted\n$22 | Cost per lead | | good | big\nKeep and add budget | | | good | dot",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "Version B",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Short video walkthrough | | | muted\n$41 | Cost per lead | | bad | big\nPause | | | bad | dot",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn007",
+                  "tone": "neutral",
+                  "title": "Version C",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Before-and-after photo | | | muted\n$35 | Cost per lead | | warn | big\nKeep testing | | | warn | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1200",
+              "_key": "rs009",
               "width": "spotlight",
-              "heading": "Every dollar goes to what’s working.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1189",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1190",
-                      "title": "Version A: photo of a finished job",
-                      "body": "Cost per lead $22. Keep and add budget."
-                    },
-                    {
-                      "_key": "i1191",
-                      "title": "Version B: short video walkthrough",
-                      "body": "Cost per lead $41. Pause."
-                    },
-                    {
-                      "_key": "i1192",
-                      "title": "Version C: before-and-after photo",
-                      "body": "Cost per lead $35. Keep testing."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "p1193",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1194",
-                      "text": "Example ad test. Sample numbers shown.",
-                      "marks": []
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_steps",
                   "_key": "stp1195",
@@ -7349,11 +7382,7 @@
                     }
                   ]
                 }
-              ],
-              "kicker": "Facebook and Instagram ads",
-              "sub": "On Facebook and Instagram, people aren’t searching for you. The right audience and the right ad matter even more.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -7387,7 +7416,7 @@
                       "body": "The right page and the right ad turn more clicks into calls and form fills."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-up fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -7411,19 +7440,69 @@
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1208",
+              "_key": "ps015",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$500 a month, plus ad spend. A flat fee with no markup on what you spend with Google or Facebook. Call and form tracking included. Month to month, no long contract. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co016",
+                  "heading": "$500 a month, plus ad spend",
+                  "body": "A flat fee with no markup on what you spend with Google or Facebook. Call and form tracking included. Month to month, no long contract.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p023",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk018",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk021",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp017",
+                      "text": "See ad spend, leads and jobs won in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp019",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk018"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp020",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp022",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk021"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -7435,16 +7514,42 @@
               "body": [
                 {
                   "_type": "vitops_widgetArea",
-                  "_key": "fm1209-wa",
-                  "area": "form-review",
-                  "anchor": "review"
+                  "_key": "wa010",
+                  "area": "form-ads",
+                  "anchor": "review",
+                  "theme": "surface"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p014",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk012",
+                      "href": "mailto:hi@vitops.ca"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp011",
+                      "text": "Or email ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp013",
+                      "text": "hi@vitops.ca",
+                      "marks": ["lk012"]
+                    }
+                  ]
                 }
               ],
               "kicker": "Free review",
-              "sub": "We’ll look at your current ads and show you what’s working, what’s wasted and what we’d change first. You keep the review, whether you work with us or not. Or email hi@vitops.ca.",
-              "anchor": "review-section",
-              "layout": "stack",
-              "stack": "rhythm"
+              "sub": "We’ll look at your current ads and show you what’s working, what’s wasted and what we’d change first. You keep the review, whether you work with us or not.",
+              "anchor": "talk",
+              "layout": "split"
             },
             {
               "_type": "vitops_section",
@@ -8354,17 +8459,21 @@
                       "_key": "web97-c2",
                       "title": "Keep your website",
                       "body": "Keep your current design and pages. We find what’s slowing your site down, fix it, and look after it every month.",
-                      "checklist": "Your design and content stay the same\nFaster load times on phones\nSearch and accessibility fixes\nRegular updates to your existing pages"
+                      "checklist": "Your design and content stay the same\nFaster load times on phones\nSearch and accessibility fixes\nRegular updates to your existing pages",
+                      "image": "/icons/mk-websites.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "web97-c3",
                       "title": "Refresh or redesign",
                       "body": "A refreshed look or a brand new website, built to be fast from day one. We move your content over so nothing gets lost.",
-                      "checklist": "A modern design that fits your brand\nBuilt for phones first\nYour content moved over for you\nQuoted upfront, before any work starts"
+                      "checklist": "A modern design that fits your brand\nBuilt for phones first\nYour content moved over for you\nQuoted upfront, before any work starts",
+                      "image": "/icons/mk-seo.svg",
+                      "imageAlt": ""
                     }
                   ],
                   "color": "amber",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ap fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Two ways to start",
@@ -8373,86 +8482,41 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "Test your website ›",
+              "cta_href": "https://pagespeed.web.dev/",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "web97-sec15",
-              "width": "spotlight",
-              "heading": "See how your website scores.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "web97-al6",
-                  "label": "Test your website",
-                  "href": "https://pagespeed.web.dev/",
-                  "variant": "cta"
-                },
-                {
-                  "_type": "vitops_callout",
-                  "_key": "web97-co7",
-                  "heading": "Our guarantee: 90+ in every score",
-                  "body": "Every website we build or speed up scores 90 or higher in all four PageSpeed scores on mobile at launch. If we miss, we fix it at no cost. Tools you add later, like chat or booking widgets, can lower scores. We’ll tell you the impact before you add them.",
-                  "primaryLabel": "Get a free review",
-                  "primaryHref": "/contact#form",
-                  "solid": false,
-                  "align": "center",
-                  "secondaryLabel": "See pricing",
-                  "secondaryHref": "/pricing",
-                  "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_stats",
-                  "_key": "web97-st8",
-                  "animate": true,
-                  "variant": "figures",
-                  "stats": [
-                    {
-                      "_key": "web97-i9",
-                      "value": "98",
-                      "label": "Performance",
-                      "color": ""
-                    },
-                    {
-                      "_key": "web97-i10",
-                      "value": "100",
-                      "label": "Accessibility",
-                      "color": ""
-                    },
-                    {
-                      "_key": "web97-i11",
-                      "value": "100",
-                      "label": "Best practices",
-                      "color": ""
-                    },
-                    {
-                      "_key": "web97-i12",
-                      "value": "100",
-                      "label": "SEO",
-                      "color": ""
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view vt-stats-amber"
-                },
-                {
-                  "_type": "block",
-                  "_key": "web97-p13",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "web97-s14",
-                      "text": "Example PageSpeed Insights scores for vitops.ca on mobile.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp003",
               "kicker": "Test your website",
+              "heading": "See how your website scores.",
               "sub": "Speed is part of how Google ranks your website, and fast pages earn more trust, more leads and cheaper ad clicks. Google’s free PageSpeed Insights tool scores any website out of 100 in four areas. Run it on your site, and on your competitors’.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Example scores shown.",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "neutral",
+                  "title": "vitops.ca on mobile",
+                  "meta": "PageSpeed Insights",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "@ring Performance | 98\n@ring Accessibility | 100\n@ring Best practices | 100\n@ring SEO | 100",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "Our guarantee: 90+ in every score",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Every website we build or speed up scores 90 or higher in all four PageSpeed scores on mobile at launch. If we miss, we fix it at no cost. | Tools you add later, like chat or booking widgets, can lower scores. We’ll tell you the impact before you add them.",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -8484,7 +8548,7 @@
                     }
                   ],
                   "color": "amber",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ap tick-amber fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Hosting and care",
@@ -8493,44 +8557,31 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "web97-sec24",
-              "width": "spotlight",
-              "heading": "English and French built in.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "web97-cards23",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "web97-c20",
-                      "title": "Both languages",
-                      "body": "An English and a French version of every page, with a simple switch between them."
-                    },
-                    {
-                      "_key": "web97-c21",
-                      "title": "Found in both",
-                      "body": "Each language is set up so it can show up in search on its own."
-                    },
-                    {
-                      "_key": "web97-c22",
-                      "title": "Included in every plan",
-                      "body": "No extra fee for a bilingual website."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                }
-              ],
+              "_key": "vp005",
               "kicker": "Bilingual websites",
+              "heading": "English and French built in.",
               "sub": "Reach more customers in Ottawa and across Canada with a website in both official languages.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "neutral",
+                  "title": "",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Both languages | An English and a French version of every page, with a simple switch between them. | EN / FR | muted\nFound in both | Each language is set up so it can show up in search on its own. | Search | muted\nIncluded in every plan | No extra fee for a bilingual website. | Price | muted",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -8551,15 +8602,21 @@
                     {
                       "_key": "web97-c25",
                       "title": "Data privacy",
-                      "body": "A clear privacy policy, a cookie notice, and contact forms that handle your customers’ information properly."
+                      "body": "A clear privacy policy, a cookie notice, and contact forms that handle your customers’ information properly.",
+                      "image": "/icons/svc-licences.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "web97-c26",
                       "title": "Accessibility (AODA)",
-                      "body": "A website everyone can use, including people with disabilities. Ontario businesses with 50 or more employees are required to meet AODA rules for their websites."
+                      "body": "A website everyone can use, including people with disabilities. Ontario businesses with 50 or more employees are required to meet AODA rules for their websites.",
+                      "image": "/icons/svc-security.svg",
+                      "imageAlt": "",
+                      "href": "/website-accessibility",
+                      "linkLabel": "Learn about accessibility ›"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-icards vt-ap fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Privacy and accessibility",
@@ -8599,7 +8656,7 @@
                       "body": "Which pages and ads bring in the most leads. You know where to spend your time and budget."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ap fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Analytics and tracking",
@@ -8610,19 +8667,91 @@
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "web97-sec34",
+              "_key": "sec006",
               "width": "spotlight",
-              "heading": "",
+              "anchor": "pstrip",
+              "kicker": "Website plans",
+              "heading": "Plans start at $39 a month.",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "Plans start at $39 a month. Essentials is $39 a month: a fast website, hosting, security, analytics and 2 small edits a month. Plus is $119 a month: everything in Essentials, plus A/B testing, server-side conversion tracking, a monthly leads report and strategy call, and 6 edits a month. Both plans have a $500 setup fee. Extra pages are $50 each. Redesigns are quoted upfront. See visits, calls and form leads from your website in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "See full pricing",
-              "cta_href": "/pricing",
-              "secondary_label": "Estimate your cost",
-              "secondary_href": "/estimate",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_cards",
+                  "_key": "c007",
+                  "columns": "2",
+                  "variant": "default",
+                  "level": "3",
+                  "tone": "",
+                  "className": "vt-mplans fade-in slide-up animate-view",
+                  "cards": [
+                    {
+                      "_key": "i008",
+                      "title": "Essentials",
+                      "body": "$39 /month\n\nA fast website, hosting, security, analytics and 2 small edits a month."
+                    },
+                    {
+                      "_key": "i009",
+                      "title": "Plus",
+                      "body": "$119 /month\n\nEverything in Essentials, plus A/B testing, server-side conversion tracking, a monthly leads report and strategy call, and 6 edits a month."
+                    }
+                  ]
+                },
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co010",
+                  "heading": "",
+                  "body": "Both plans have a $500 setup fee. Extra pages are $50 each. Redesigns are quoted upfront.",
+                  "primaryLabel": "See full pricing ›",
+                  "primaryHref": "/pricing",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p017",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk012",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk015",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp011",
+                      "text": "See visits, calls and form leads from your website in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp013",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk012"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp014",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp016",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk015"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -8676,16 +8805,42 @@
               "body": [
                 {
                   "_type": "vitops_widgetArea",
-                  "_key": "web97-fm41-wa",
-                  "area": "form-review",
-                  "anchor": "review"
+                  "_key": "wa018",
+                  "area": "form-websites",
+                  "anchor": "review",
+                  "theme": "surface"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p022",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk020",
+                      "href": "mailto:hi@vitops.ca"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp019",
+                      "text": "Or email ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp021",
+                      "text": "hi@vitops.ca",
+                      "marks": ["lk020"]
+                    }
+                  ]
                 }
               ],
               "kicker": "Free review",
-              "sub": "We’ll test it and tell you what’s slowing it down and what we’d fix first. You keep the review, whether you work with us or not. Or email hi@vitops.ca.",
-              "anchor": "review-section",
-              "layout": "stack",
-              "stack": "rhythm"
+              "sub": "We’ll test it and tell you what’s slowing it down and what we’d fix first. You keep the review, whether you work with us or not.",
+              "anchor": "talk",
+              "layout": "split"
             },
             {
               "_type": "vitops_section",
@@ -16114,6 +16269,118 @@
                 },
                 {
                   "_key": "fp05",
+                  "label": "Company (optional)",
+                  "name": "company",
+                  "type": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "form-websites",
+      "label": "Form: websites review",
+      "description": "Free website review form on the Websites page.",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "vitops_form",
+              "heading": "",
+              "tone": "neutral",
+              "submitLabel": "Get my free review",
+              "fields": [
+                {
+                  "_key": "form-w0",
+                  "label": "Your website",
+                  "name": "website_url",
+                  "type": "text",
+                  "required": false
+                },
+                {
+                  "_key": "form-w1",
+                  "label": "What would you like us to look at?",
+                  "name": "look_at",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "Keep my website\nRedesign it\nNot sure yet"
+                },
+                {
+                  "_key": "form-w2",
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "_key": "form-w3",
+                  "label": "Work email",
+                  "name": "email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "_key": "form-w4",
+                  "label": "Company (optional)",
+                  "name": "company",
+                  "type": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "form-ads",
+      "label": "Form: ads review",
+      "description": "Free ads review form on the Ads page.",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "vitops_form",
+              "heading": "",
+              "tone": "neutral",
+              "submitLabel": "Get my free review",
+              "fields": [
+                {
+                  "_key": "form-a0",
+                  "label": "Your website",
+                  "name": "website_url",
+                  "type": "text",
+                  "required": false
+                },
+                {
+                  "_key": "form-a1",
+                  "label": "Are you running ads now?",
+                  "name": "ads_now",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "Google\nFacebook and Instagram\nNot yet"
+                },
+                {
+                  "_key": "form-a2",
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "_key": "form-a3",
+                  "label": "Work email",
+                  "name": "email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "_key": "form-a4",
                   "label": "Company (optional)",
                   "name": "company",
                   "type": "text",

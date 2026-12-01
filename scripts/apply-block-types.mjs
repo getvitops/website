@@ -46,7 +46,7 @@ for (const b of missing) {
   }
 }
 
-// Existing types: add select options the seed has and the site lacks (e.g. a new `vt_figure` kind). Same version,
+// Existing types: add fields and select options the seed has and the site lacks (e.g. a new `vt_figure` kind). Same version,
 // options only, nothing removed.
 for (const b of (seed.blockTypes ?? []).filter((x) => existing.has(x.slug))) {
   try {
@@ -54,7 +54,14 @@ for (const b of (seed.blockTypes ?? []).filter((x) => existing.has(x.slug))) {
     const cur = (await api(`/schema/block-types/${b.slug}`)).item;
     const active = cur.versions.find((v) => v.version === cur.currentVersion);
     let changed = false;
-    const fields = active.fields.map((f) => {
+    // Fields the seed has and the site lacks are added in the seed's position.
+    const have0 = new Set(active.fields.map((f) => f.slug));
+    const lacking = want.filter((w) => !have0.has(w.slug));
+    if (lacking.length) changed = true;
+    const merged = want
+      .map((w) => active.fields.find((f) => f.slug === w.slug) ?? w)
+      .concat(active.fields.filter((f) => !want.some((w) => w.slug === f.slug)));
+    const fields = merged.map((f) => {
       const w = want.find((x) => x.slug === f.slug);
       const have = f.validation?.options;
       const more = w?.validation?.options?.filter((o) => have && !have.includes(o));
