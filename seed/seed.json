@@ -3785,7 +3785,7 @@
                     {
                       "_key": "msq3",
                       "summary": "Isn’t Microsoft 365 already backed up?",
-                      "body": "Not in the way most people think. Microsoft keeps its systems running, but it can’t always bring back deleted emails or files. Our backup add-on lets you recover them.",
+                      "body": "Not in the way most people think. Microsoft keeps its systems running, but it can’t always bring back deleted emails or files.",
                       "open": true
                     },
                     {
