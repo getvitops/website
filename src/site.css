@@ -940,3 +940,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 [data-pillar='marketing'] .section__kicker {
   color: var(--color-amber-300);
 }
+
+/* ── Spec G4: only the step circles and numbers take the pillar colour; titles and text stay neutral ── */
+.steps .steps__title {
+  color: var(--color-text-neutral);
+}
+.steps .steps__text {
+  color: var(--color-text-neutral-muted);
+}

@@ -1127,7 +1127,7 @@
                 {
                   "_type": "vitops_steps",
                   "_key": "st06",
-                  "tone": "neutral",
+                  "tone": "brand-primary",
                   "steps": [
                     {
                       "_key": "i56",
@@ -3865,7 +3865,8 @@
                 {
                   "_type": "vitops_steps",
                   "_key": "s188",
-                  "tone": "neutral",
+                  "tone": "brand-secondary",
+                  "layout": "row",
                   "steps": [
                     {
                       "_key": "i189",
@@ -4089,7 +4090,8 @@
                 {
                   "_type": "vitops_steps",
                   "_key": "s220",
-                  "tone": "neutral",
+                  "tone": "brand-secondary",
+                  "layout": "row",
                   "steps": [
                     {
                       "_key": "i221",
@@ -5316,7 +5318,7 @@
                   "_key": "stp1018",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1019",
@@ -5797,7 +5799,7 @@
                   "_key": "stp1072",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1073",
@@ -6189,7 +6191,7 @@
                   "_key": "stp1119",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1120",
@@ -6474,7 +6476,7 @@
                   "_key": "stp1150",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1151",
@@ -6774,7 +6776,7 @@
                   "_key": "stp1182",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1183",
@@ -6869,7 +6871,7 @@
                   "_key": "stp1195",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1196",
@@ -7216,7 +7218,7 @@
                   "_key": "stp1239",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "i1240",
@@ -7528,7 +7530,7 @@
                   "_key": "das48-stp16",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "das48-i17",
@@ -8317,7 +8319,7 @@
                   "_key": "web97-stp35",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "web97-i36",
@@ -8682,7 +8684,7 @@
                   "_key": "sof16-stp31",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "sof16-i32",
@@ -9018,7 +9020,7 @@
                   "_key": "con19-stp21",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "con19-i22",
@@ -10018,7 +10020,7 @@
                   "_key": "soc62-stp16",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "soc62-i17",
@@ -10662,7 +10664,7 @@
                   "_key": "rev92-stp2",
                   "layout": "row",
                   "tone": "brand-secondary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "rev92-i3",
@@ -11197,7 +11199,7 @@
                   "_key": "crm20-stp24",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "crm20-i25",
@@ -11300,7 +11302,7 @@
                   "_key": "crm20-stp39",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "crm20-i40",
@@ -11662,7 +11664,7 @@
                   "_key": "inv21-stp27",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "inv21-i28",
@@ -11765,7 +11767,7 @@
                   "_key": "inv21-stp42",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "inv21-i43",
@@ -12112,7 +12114,7 @@
                   "_key": "hr22-stp24",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "hr22-i25",
@@ -12215,7 +12217,7 @@
                   "_key": "hr22-stp39",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "hr22-i40",
@@ -12559,7 +12561,7 @@
                   "_key": "com23-stp24",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "com23-i25",
@@ -12657,7 +12659,7 @@
                   "_key": "com23-stp38",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "com23-i39",
@@ -13134,7 +13136,7 @@
                   "_key": "prd24-stp46",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "prd24-i47",
@@ -13498,7 +13500,7 @@
                   "_key": "bkp25-stp26",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "bkp25-i27",
@@ -13652,7 +13654,7 @@
                   "_key": "bkp25-stp47",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "bkp25-i48",
@@ -14002,7 +14004,7 @@
                   "_key": "job26-stp25",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "job26-i26",
@@ -14105,7 +14107,7 @@
                   "_key": "job26-stp40",
                   "layout": "row",
                   "tone": "brand-primary",
-                  "className": "steps--cards steps--animated",
+                  "className": "steps--animated",
                   "steps": [
                     {
                       "_key": "job26-i41",
