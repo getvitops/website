@@ -34,6 +34,13 @@ CI passes. Merging triggers Deploy dev, which will probably fail before deployin
 - [ ] Optional: adopt `fade-slide-journey` (emitted by the Tailwind format since alpha.15) in place of
       `fade-in slide-up animate-view`; a visual change, see UPSTREAM.md Motion.
 
+- [ ] **Swap the "Supported vendors" row for the toolkit's Logo component once it ships.** Home's vendor row is a
+      `vitops_cards` block with the class `vt-vendors` (logo tile, name underneath), because `vitops_logos` has no
+      caption. The toolkit is building a "Logo" component; when it lands, replace the cards block with it, delete the
+      `.vt-vendors` rules in `src/site.css` and the `#vendors` note rule, and point `scripts/sync-partners.mjs` at the new
+      block. The cards give each vendor name a level-3 heading, which the Logo component should avoid. Apply the same
+      change to the dev and prod admin, since a seed only applies to an empty database.
+
 ## Needs a person (admin access)
 
 - [ ] **Set the `pages` collection URL pattern to `/{slug}`** on the local, dev and prod databases

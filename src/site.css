@@ -1117,7 +1117,8 @@ body {
   border: 1px solid var(--color-border-neutral-muted);
 }
 
-/* ── Supported vendors (Home): `vitops_cards` with `vt-vendors`. Each card is a logo tile with the vendor's
+/* TODO: replace with the toolkit's Logo component when it ships (see TODO.md).
+   ── Supported vendors (Home): `vitops_cards` with `vt-vendors`. Each card is a logo tile with the vendor's
    name underneath. 2 columns, then 3, 4 and 6 as the page widens (12 vendors make 2x6, 3x4, 4x3, 6x2). ── */
 .vt-vendors {
   --vendor-cols: 2;
