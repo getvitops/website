@@ -128,5 +128,9 @@
     "title": "Microsoft 365 Backup and Account Security",
     "description": "Daily backup of Microsoft 365 and Google email and files. Two-step login and locked-down accounts. For Ottawa and Ontario small businesses.",
     "noIndex": true
+  },
+  "website-accessibility": {
+    "title": "Website accessibility for Ontario businesses (AODA)",
+    "description": "Every website we build meets Ontario’s accessibility standard (WCAG 2.0 AA). Already have a site? We can refresh it to meet AODA. Free review."
   }
 }

@@ -32,7 +32,24 @@ let failed = 0;
 for (const page of seed.content.pages) {
   if (only ? !only.includes(page.slug) : legal.has(page.slug)) continue;
   try {
-    const { item, _rev } = await api(`/content/pages/${page.slug}`);
+    let existing;
+    try {
+      existing = await api(`/content/pages/${page.slug}`);
+    } catch (e) {
+      if (!/not found/i.test(e.message)) throw e;
+    }
+    if (!existing) {
+      // A page that is in the seed but not on the site yet is created, then published.
+      const made = await api('/content/pages', {
+        method: 'POST',
+        body: JSON.stringify({ slug: page.slug, data: page.data }),
+      });
+      const id = made.item?.id ?? made.id;
+      await api(`/content/pages/${id}/publish`, { method: 'POST', body: '{}' });
+      console.log(`created ${page.slug}`);
+      continue;
+    }
+    const { item, _rev } = existing;
     await api(`/content/pages/${item.id}`, {
       method: 'PUT',
       body: JSON.stringify({ data: page.data, _rev }),

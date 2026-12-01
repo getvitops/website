@@ -3214,3 +3214,68 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-tools > .card:last-child {
   border-color: var(--color-pine-400);
 }
+
+/* ── Legal pages (privacy, cookies, terms) ─────────────────────────────────────────────────────────── */
+.vt-legal-hero {
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-legal-hero h1 {
+  font-size: 3rem;
+}
+.vt-legal-hero__updated {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-legal-hero__switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+.vt-legal-hero__switch a {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+.vt-legal-hero__switch a[aria-current='page'] {
+  border-color: var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+.vt-legal__text > * {
+  max-inline-size: 45rem;
+}
+.vt-legal__text > * + * {
+  margin-block-start: 1rem;
+}
+.vt-legal__text {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-text-neutral-muted);
+}
+.vt-legal__text h2 {
+  margin-block: 2.5rem 0.75rem;
+  font-size: 1.625rem;
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-legal__text h3 {
+  margin-block: 1.5rem 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-legal__text ul {
+  list-style: disc;
+  padding-inline-start: 1.25rem;
+  margin-block: 0.5rem 1rem;
+}
+.vt-legal__text ol {
+  list-style: decimal;
+  padding-inline-start: 1.25rem;
+}
+.vt-legal__text a {
+  color: var(--color-pine-400);
+}

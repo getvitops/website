@@ -24,6 +24,20 @@ if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 const title = page.data.title as string | undefined;
 const layout = page.data.layout as unknown[] | undefined;
 const content = page.data.content as PortableTextValue | undefined;
+
+// Legal pages (spec Part 2, Legal): a short hero with a "Legal" kicker, the last-updated line and links between
+// the three policies. The wording itself comes from the content and is not touched here.
+const legalPages = [
+  ['privacy', 'Privacy policy'],
+  ['cookies', 'Cookie notice'],
+  ['terms', 'Terms of service'],
+] as const;
+const isLegal = legalPages.some(([s]) => s === slug) && !(layout && layout.length > 0);
+type TextBlock = { _type?: string; children?: Array<{ text?: string }> };
+const blockText = (b: unknown) => ((b as TextBlock).children ?? []).map((c) => c.text ?? '').join('');
+const body = (content ?? []) as unknown[];
+const updatedBlock = isLegal ? body.find((b) => /^last updated/i.test(blockText(b))) : undefined;
+const legalBody = (updatedBlock ? body.filter((b) => b !== updatedBlock) : body) as PortableTextValue;
 ---
 
 <Layout title={title} entry={page}>
@@ -31,10 +45,36 @@ const content = page.data.content as PortableTextValue | undefined;
     layout && layout.length > 0 ? (
       <PageBlocks value={layout} />
     ) : (
-      <article class="centered rhythm region">
-        <h1>{title}</h1>
-        {content && <PortableText value={content} />}
-      </article>
+      isLegal ? (
+        <>
+          <header class="vt-legal-hero region">
+            <div class="centered">
+              <div class="vt-legal-hero__inner rhythm spotlight">
+                <p class="font-eyebrow text-pine-400">Legal</p>
+                <h1>{title}</h1>
+                {updatedBlock && <p class="vt-legal-hero__updated">{blockText(updatedBlock)}</p>}
+                <nav class="vt-legal-hero__switch" aria-label="Legal pages">
+                  {legalPages.map(([s, label]) => (
+                    <a href={`/${s}`} aria-current={s === slug ? 'page' : undefined}>
+                      {label}
+                    </a>
+                  ))}
+                </nav>
+              </div>
+            </div>
+          </header>
+          <article class="centered region vt-legal">
+            <div class="vt-legal__text spotlight">
+              <PortableText value={legalBody} />
+            </div>
+          </article>
+        </>
+      ) : (
+        <article class="centered rhythm region">
+          <h1>{title}</h1>
+          {content && <PortableText value={content} />}
+        </article>
+      )
     )
   }
 </Layout>

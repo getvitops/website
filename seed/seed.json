@@ -743,7 +743,7 @@
         },
         {
           "type": "custom",
-          "label": "Digital Marketing",
+          "label": "Digital marketing",
           "url": "#",
           "children": [
             {
@@ -797,12 +797,6 @@
               "type": "custom",
               "label": "Industries",
               "url": "/industries"
-            },
-            {
-              "type": "custom",
-              "label": "Resources",
-              "url": "/resources",
-              "cssClasses": "draft"
             },
             {
               "type": "custom",
@@ -15420,6 +15414,260 @@
             }
           ],
           "layout": []
+        }
+      },
+      {
+        "id": "pages:website-accessibility",
+        "slug": "website-accessibility",
+        "status": "published",
+        "data": {
+          "title": "Website accessibility (AODA)",
+          "content": [],
+          "layout": [
+            {
+              "_type": "vitops_section",
+              "_key": "subnav-sec",
+              "width": "spotlight",
+              "layout": "stack",
+              "level": "2",
+              "heading": "",
+              "style": "--region-space-min: 0.75rem; --region-space-max: 0.75rem",
+              "body": [
+                {
+                  "_type": "vitops_widgetArea",
+                  "_key": "subnav-wa",
+                  "area": "subnav-marketing-detail",
+                  "className": "vt-subnav vt-subnav--amber"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "acc-hero",
+              "width": "spotlight",
+              "kicker": "Accessibility (AODA)",
+              "heading": "A website *everyone can use.*",
+              "level": "1",
+              "sub": "Every website we build is made to Ontario’s accessibility standard from day one. Already have a website? We can refresh it to meet the standard.",
+              "body": [],
+              "cta_label": "Get a free review",
+              "cta_href": "/contact#form",
+              "secondary_label": "Back to Websites",
+              "secondary_href": "/websites",
+              "style": "--accent-color: var(--color-amber-300)",
+              "layout": "stack",
+              "stack": "rhythm"
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp003",
+              "kicker": "Who needs to follow AODA",
+              "heading": "Does this apply to your business?",
+              "sub": "",
+              "body": "The website owner is responsible, even if someone else builds it. The standard is *WCAG 2.0 Level AA*, and it covers public content posted after January 1, 2012.",
+              "stats": "50+ | employees in Ontario",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "warn",
+                  "title": "Required",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Businesses and non-profits with 50 or more employees | | | | dot\nPublic sector organizations of any size | | | | dot",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "neutral",
+                  "title": "Recommended",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Businesses with fewer than 50 employees | | | | dot\nAn accessible website reaches more customers and works better for everyone | | | | dot",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp005",
+              "kicker": "What the standard asks for",
+              "heading": "What an accessible page looks like.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "1  Easy to see | Strong colour contrast, and text that can be enlarged without breaking the page.\n2  Images are described | Every image has a short description that screen readers can read out.\n3  Forms are clear | Every field has a label, and errors explain how to fix them.\n4  Works with a keyboard | Visitors can reach every button and link without a mouse, and can always see where they are.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "light",
+                  "title": "yourbusiness.ca",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Book your appointment | | | muted | num | 1\nClear, readable text with strong contrast, so it’s easy for everyone to read. | | | muted\nPhoto of our front desk | | | muted | num | 2\nYour email | name@ | | muted | num | 3\nPlease enter a full email address. | | | bad\nBook now | | | good | num | 4",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp008",
+              "kicker": "How we do it",
+              "heading": "New website or existing one, we build to the standard.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "New website: built in from day one",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Accessible design and code | From the first draft. | | | num | 1\nTested with automated tools | Before launch and after major changes. | | | num | 2\nA record of what we checked | So you can show your work if anyone asks. | | | num | 3",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn007",
+                  "tone": "neutral",
+                  "title": "Existing website: refreshed to meet the standard",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Audit | Your website, with automated tools. | | | num | 1\nA clear fix list | Starting with the most important issues. | | | num | 2\nFixes | That keep your design the way it is. | | | num | 3\nRe-test and report | With a record of what was fixed. | | | num | 4",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "st009",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co010",
+                  "heading": "90+",
+                  "body": "We aim for an accessibility score of 90 or higher on every page. Automated tools catch many issues, but not all of them. If your business needs a full accessibility audit, we can refer you to a specialist.",
+                  "primaryLabel": "Back to Websites ›",
+                  "primaryHref": "/websites",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "sec011",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co012",
+                  "heading": "Not sure if your website meets the standard?",
+                  "body": "We’ll check your website against Ontario’s standard as part of a free review, along with speed and privacy basics.",
+                  "primaryLabel": "Get a free review",
+                  "primaryHref": "/contact#form",
+                  "solid": false,
+                  "align": "center",
+                  "secondaryLabel": "Back to Websites",
+                  "secondaryHref": "/websites",
+                  "className": "vt-ctab fade-in slide-up animate-view",
+                  "tone": "brand-primary",
+                  "color": "amber-300"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "sec013",
+              "width": "spotlight",
+              "kicker": "Questions",
+              "heading": "Common questions",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_accordion",
+                  "_key": "acc014",
+                  "exclusive": false,
+                  "className": "fade-in slide-up animate-view vt-faq",
+                  "items": [
+                    {
+                      "_key": "q015",
+                      "summary": "Does my business have to follow AODA?",
+                      "body": "If you’re a business or non-profit with 50 or more employees, or a public sector organization, your public website must meet the standard. Smaller businesses aren’t required to.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q016",
+                      "summary": "What is WCAG 2.0 Level AA?",
+                      "body": "An international set of guidelines for accessible websites. Level AA is the level Ontario requires.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q017",
+                      "summary": "Does a high accessibility score mean I comply?",
+                      "body": "It’s a good sign, but automated tools can’t catch everything. If you need a full audit, we can refer you to a specialist.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q018",
+                      "summary": "Do I need to fix old pages?",
+                      "body": "Ontario’s rules cover public website content posted after January 1, 2012.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q019",
+                      "summary": "What about videos?",
+                      "body": "Pre-recorded videos need captions. Ontario doesn’t require live captions or pre-recorded audio descriptions.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q020",
+                      "summary": "Is this legal advice?",
+                      "body": "No. We build your website to the standard, and recommend talking to a lawyer for legal questions about your business.",
+                      "open": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       }
     ],
