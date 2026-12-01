@@ -4684,11 +4684,62 @@
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Talk to us",
-              "secondary_href": "/contact",
-              "body": []
+              "body": [
+                {
+                  "_type": "block",
+                  "_key": "pj-p",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "pj0",
+                      "href": "#software"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "pj1",
+                      "href": "#marketing"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "pj2",
+                      "href": "#packages"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "pj3",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "pjs0",
+                      "text": "Managed software",
+                      "marks": ["pj0"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "pjs1",
+                      "text": "Digital marketing",
+                      "marks": ["pj1"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "pjs2",
+                      "text": "Packages",
+                      "marks": ["pj2"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "pjs3",
+                      "text": "Estimate your cost",
+                      "marks": ["pj3"]
+                    }
+                  ]
+                }
+              ],
+              "anchor": "top"
             },
             {
               "_type": "vitops_section",
@@ -4714,39 +4765,200 @@
                       "features": "Choosing, setting up and connecting your software\nAccounts set up and removed as staff join or leave\nYour HR system set up and looked after\n2-step login on every account\nRoutine account and licence changes\nHelp by phone, email or ticket during business hours, with a reply by the next business day\nA monthly report on licences, savings and security",
                       "ctaLabel": "Get a free review",
                       "ctaHref": "/contact#form",
-                      "featured": true
+                      "featured": true,
+                      "note": "No minimum. $200 setup, waived with a yearly commitment. Bigger work is $80 an hour."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-plan"
                 },
                 {
                   "_type": "block",
                   "_key": "p929",
                   "style": "normal",
-                  "markDefs": [],
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lnk930",
+                      "href": "/licences-cost-control"
+                    }
+                  ],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "s930",
-                      "text": "No minimum. $200 setup, waived with a yearly commitment. Bigger work is $80 an hour. We don’t resell software. You keep your own licences at the vendor’s price. Cutting unused licences saves you money right away.",
+                      "_key": "s930a",
+                      "text": "We don’t resell software. You keep your own licences at the vendor’s price. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "s930b",
+                      "text": "Cutting unused licences",
+                      "marks": ["lnk930"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "s930c",
+                      "text": " saves you money right away.",
                       "marks": []
                     }
                   ]
+                },
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co-est",
+                  "heading": "Estimate your monthly cost",
+                  "body": "Add up Managed software, add-ons, marketing services or a package, and see your monthly total and setup fees.",
+                  "primaryLabel": "Open the estimator",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "fade-in slide-up animate-view vt-strip"
                 }
-              ]
+              ],
+              "anchor": "software"
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec951",
-              "kicker": "Websites",
-              "heading": "Website plans",
+              "_key": "sec-market",
+              "anchor": "marketing",
+              "kicker": "Digital marketing",
+              "heading": "Choose only what you need.",
               "level": "2",
-              "sub": "Most businesses only need Essentials. Choose Plus when your site already gets steady traffic and you want more leads from it.",
+              "sub": "Every service works with a package or on its own. Keep your current website, or let us build you a new one.",
               "layout": "stack",
               "stack": "rhythm",
               "width": "spotlight",
               "body": [
+                {
+                  "_type": "block",
+                  "_key": "sh1",
+                  "style": "h3",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sh1s",
+                      "text": "Marketing services",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "sl1",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sl1s",
+                      "text": "Works with any website, ours or yours.",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "vitops_cards",
+                  "_key": "c935",
+                  "columns": "3",
+                  "variant": "panel",
+                  "level": "4",
+                  "tone": "",
+                  "cards": [
+                    {
+                      "_key": "ad1",
+                      "title": "SEO and AI search",
+                      "tags": "$600 /mo",
+                      "body": "Ongoing work to rank on Google and show up in AI answers. Includes 1 blog post a month and a monthly search report.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/seo-ai-search"
+                    },
+                    {
+                      "_key": "ad2",
+                      "title": "Business profiles",
+                      "tags": "$100 /mo",
+                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date. Add directory management, like Yelp and HomeStars, for $100 a month.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/business-profiles"
+                    },
+                    {
+                      "_key": "ad3",
+                      "title": "Ads",
+                      "tags": "$500 /mo + ad spend",
+                      "body": "Google and Meta (Facebook and Instagram) ads, checked and adjusted every month. Ad spend is billed separately, with no markup.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/ads"
+                    },
+                    {
+                      "_key": "ad4",
+                      "title": "Social media",
+                      "tags": "$450 /mo",
+                      "body": "Regular posts on up to 3 channels, planned ahead and on brand.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/social-media"
+                    },
+                    {
+                      "_key": "ad5",
+                      "title": "Reviews and email campaigns",
+                      "tags": "$200 /mo",
+                      "body": "A regular newsletter, a sign-up form to grow your list, and a review request after every payment.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/reviews-email"
+                    },
+                    {
+                      "_key": "ad6",
+                      "title": "Business Health Dashboard",
+                      "tags": "Included",
+                      "body": "Included when your monthly plan totals over $400.",
+                      "ctaLabel": "Learn more ›",
+                      "ctaHref": "/dashboard"
+                    }
+                  ],
+                  "className": "vt-adds fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "hostfoot",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "hf1",
+                      "text": "If your website is hosted elsewhere, we’ll just need access to make changes. Any fixes needed first are quoted upfront.",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "sh2",
+                  "style": "h3",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sh2s",
+                      "text": "Website plans",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "sl2",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sl2s",
+                      "text": "Most businesses only need Essentials. Choose Plus when your site already gets steady traffic and you want more leads from it.",
+                      "marks": []
+                    }
+                  ]
+                },
                 {
                   "_type": "vitops_pricing",
                   "_key": "pr945",
@@ -4759,7 +4971,9 @@
                       "yearly": "$34 a month paid yearly",
                       "features": "A fast, modern website that works well on phones\n90+ in all four PageSpeed scores on mobile at launch\nSet up for Google and AI search\nEnglish and French versions\nHosting, security certificate, daily backups and updates\nA staging site to preview changes before they go live\nAnalytics, with form fills and calls counted\nContact forms sent where you want them\nPrivacy policy, cookie notice and accessibility basics\n2 small edits a month",
                       "ctaLabel": "Get started",
-                      "ctaHref": "/contact#form"
+                      "ctaHref": "/contact#form",
+                      "featured": true,
+                      "note": "Most businesses"
                     },
                     {
                       "_key": "i947",
@@ -4769,11 +4983,10 @@
                       "yearly": "$99 a month paid yearly",
                       "features": "Everything in Essentials\nMonthly A/B testing to improve your results\nServer-side conversion tracking, so Google and Meta ads get accurate results\nA monthly leads report\nA monthly strategy call\nA new landing page every 3 months\n6 edits a month, done faster",
                       "ctaLabel": "Get started",
-                      "ctaHref": "/contact#form",
-                      "featured": true
+                      "ctaHref": "/contact#form"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-plan vt-plan--amber"
                 },
                 {
                   "_type": "block",
@@ -4788,6 +5001,17 @@
                       "marks": []
                     }
                   ]
+                },
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co-tot",
+                  "heading": "Want a total for your business?",
+                  "body": "Add up Managed software, marketing and packages, with setup fees.",
+                  "primaryLabel": "Estimate your monthly cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "fade-in slide-up animate-view vt-strip"
                 }
               ]
             },
@@ -4823,13 +5047,24 @@
                       "note": "For businesses ready to grow online. Saves about $30 a month.",
                       "price": "$149",
                       "period": "/month + $500 one-time setup",
-                      "features": "Essentials website\nDomain and business email for the whole team\nBusiness profiles: Google, Bing and Apple, with monthly posts and review replies\nA review request after every payment\nManaged software for up to 10 licences, with 2-step login for everyone\nPriority response: a reply within one business hour, with a named person\nA one-time SEO and AI search review of your content, free (only in Growth)",
+                      "features": "Essentials website\nBusiness profiles: Google, Bing and Apple, with monthly posts and review replies\nA review request after every payment\nA one-time SEO and AI search review of your content, free (only in Growth)\nDomain and business email for the whole team\nManaged software for up to 10 licences, with 2-step login for everyone\nPriority response: a reply within one business hour, with a named person",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form",
                       "featured": true
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-plan vt-pk"
+                },
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co-upg",
+                  "heading": "Plus website upgrade: $80 /mo more",
+                  "body": "Growth only. Upgrade the website from Essentials ($39) to Plus ($119) for A/B testing, lead reports and a monthly strategy call.",
+                  "primaryLabel": "See website plans ›",
+                  "primaryHref": "/websites",
+                  "solid": false,
+                  "align": "start",
+                  "className": "fade-in slide-up animate-view vt-strip vt-strip--link"
                 },
                 {
                   "_type": "block",
@@ -4872,118 +5107,37 @@
                       "marks": []
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec944",
-              "kicker": "Add-ons",
-              "heading": "Add what you need, or buy it on its own.",
-              "level": "2",
-              "sub": "Every add-on works with a package or on its own. Keep your current website, or let us build you a new one.",
-              "layout": "stack",
-              "stack": "rhythm",
-              "width": "spotlight",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c935",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i933b",
-                      "title": "Faster response: $10 /user/mo",
-                      "body": "A reply within one business hour instead of the next business day, with a named person to contact. Included in Growth.",
-                      "href": "/support-vendor-management",
-                      "linkLabel": "Learn more",
-                      "color": "green"
-                    },
-                    {
-                      "_key": "i941x",
-                      "title": "Extra licences: $4 /licence/mo",
-                      "body": "More managed software licences than your plan includes.",
-                      "href": "/managed-software",
-                      "linkLabel": "Learn more",
-                      "color": "green"
-                    },
-                    {
-                      "_key": "i936",
-                      "title": "SEO and AI search: $600 /mo",
-                      "body": "Ongoing work to rank on Google and show up in AI answers. Includes 1 blog post a month and a monthly search report.",
-                      "href": "/seo-ai-search",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i937",
-                      "title": "Business profiles: $100 /mo",
-                      "body": "Your Google, Bing and Apple listings set up, verified and kept up to date. Add directory management, like Yelp and HomeStars, for $100 a month.",
-                      "href": "/business-profiles",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i938",
-                      "title": "Ads: $500 /mo + ad spend",
-                      "body": "Google and Meta (Facebook and Instagram) ads, checked and adjusted every month. Ad spend is billed separately, with no markup.",
-                      "href": "/ads",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i939",
-                      "title": "Social media: $450 /mo",
-                      "body": "Regular posts on up to 3 channels, planned ahead and on brand.",
-                      "href": "/social-media",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i940",
-                      "title": "Reviews and email campaigns: $200 /mo",
-                      "body": "A regular newsletter, a sign-up form to grow your list, and a review request after every payment.",
-                      "href": "/reviews-email",
-                      "linkLabel": "Learn more",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i941p",
-                      "title": "Plus website upgrade: $80 /mo more",
-                      "body": "Growth only. Upgrade the website from Essentials ($39) to Plus ($119) for A/B testing, lead reports and a monthly strategy call.",
-                      "href": "/pricing#websites",
-                      "linkLabel": "See website plans",
-                      "color": "amber"
-                    },
-                    {
-                      "_key": "i941",
-                      "title": "Business Health Dashboard: Included",
-                      "body": "Included when your monthly plan totals over $400.",
-                      "href": "/dashboard",
-                      "linkLabel": "Learn more"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
-                  "_key": "p942",
+                  "_key": "pkfoot2",
                   "style": "normal",
                   "markDefs": [],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "s943",
-                      "text": "If your website is hosted elsewhere, we’ll just need access to make changes. Any fixes needed first are quoted upfront.",
+                      "_key": "pkf2",
+                      "text": "Micro includes a one-page site and can’t add a website plan. For a full website, choose Growth or an Essentials plan on its own. Neither package includes the Business Health Dashboard on its own. It’s included when your monthly total is over $400.",
+                      "marks": []
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "pkfoot3",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "pkf3",
+                      "text": "Setup fees cover your website and software setup. Email licences are billed at the vendor’s price. Faster response is $10 per user per month on its own, and is included in Growth.",
                       "marks": []
                     }
                   ]
                 }
-              ]
+              ],
+              "anchor": "packages"
             },
             {
               "_type": "vitops_section",
@@ -5010,30 +5164,8 @@
                     }
                   ]
                 }
-              ]
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec963",
-              "level": "2",
-              "layout": "stack",
-              "stack": "rhythm",
-              "width": "spotlight",
-              "body": [
-                {
-                  "_type": "vitops_callout",
-                  "_key": "co962",
-                  "heading": "You may qualify for funding.",
-                  "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify before you apply.",
-                  "primaryLabel": "See funding programs",
-                  "primaryHref": "/funding",
-                  "solid": false,
-                  "align": "center",
-                  "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view vt-fund"
-                }
-              ]
+              ],
+              "anchor": "oneoff"
             },
             {
               "_type": "vitops_section",
@@ -5042,59 +5174,45 @@
               "kicker": "Get a quote",
               "heading": "Looking for something more custom?",
               "level": "2",
-              "sub": "Tell us your team size and what you need. We’ll put together a plan that fits, with a clear quote and no sales pitch. Or email hi@vitops.ca.",
-              "layout": "stack",
-              "stack": "rhythm",
+              "sub": "Tell us your team size and what you need. We’ll put together a plan that fits, with a clear quote and no sales pitch.",
+              "layout": "split",
               "width": "spotlight",
               "body": [
                 {
-                  "_type": "vitops_form",
-                  "_key": "fm964",
-                  "heading": "",
-                  "intro": "",
-                  "submitLabel": "Get a custom quote",
+                  "_type": "vitops_widgetArea",
+                  "_key": "pr-fm-wa",
+                  "area": "form-pricing",
                   "anchor": "contact",
-                  "fields": [
+                  "theme": "surface"
+                },
+                {
+                  "_type": "block",
+                  "_key": "pr-pb",
+                  "style": "normal",
+                  "markDefs": [
                     {
-                      "_key": "f965",
-                      "label": "How many people are on your team?",
-                      "name": "team_size",
-                      "type": "select",
-                      "required": false,
-                      "options": "Just me\n2 to 15\n16 to 50\n50+"
+                      "_type": "link",
+                      "_key": "pml",
+                      "href": "mailto:hi@vitops.ca"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "pre1",
+                      "text": "Or email ",
+                      "marks": []
                     },
                     {
-                      "_key": "f966",
-                      "label": "I’m interested in",
-                      "name": "interest",
-                      "type": "select",
-                      "required": false,
-                      "options": "Managed software\nDigital Marketing\nA package\nNot sure yet"
-                    },
-                    {
-                      "_key": "f967",
-                      "label": "Name",
-                      "name": "name",
-                      "type": "text",
-                      "required": true
-                    },
-                    {
-                      "_key": "f968",
-                      "label": "Work email",
-                      "name": "email",
-                      "type": "email",
-                      "required": true
-                    },
-                    {
-                      "_key": "f969",
-                      "label": "Company",
-                      "name": "company",
-                      "type": "text",
-                      "required": false
+                      "_type": "span",
+                      "_key": "pre2",
+                      "text": "hi@vitops.ca",
+                      "marks": ["pml"]
                     }
                   ]
                 }
-              ]
+              ],
+              "anchor": "talk"
             },
             {
               "_type": "vitops_section",
@@ -15823,6 +15941,63 @@
                 {
                   "_key": "fd05",
                   "label": "Company",
+                  "name": "company",
+                  "type": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "form-pricing",
+      "label": "Form: pricing quote",
+      "description": "Quote form on the Pricing page: team size and interest.",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "vitops_form",
+              "heading": "",
+              "tone": "neutral",
+              "submitLabel": "Get a custom quote",
+              "fields": [
+                {
+                  "_key": "fp01",
+                  "label": "How many people are on your team?",
+                  "name": "team_size",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "Just me\n2 to 15\n16 to 50\n50+"
+                },
+                {
+                  "_key": "fp02",
+                  "label": "I’m interested in",
+                  "name": "interest",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "Managed software\nDigital Marketing\nA package\nNot sure yet"
+                },
+                {
+                  "_key": "fp03",
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "_key": "fp04",
+                  "label": "Work email",
+                  "name": "email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "_key": "fp05",
+                  "label": "Company (optional)",
                   "name": "company",
                   "type": "text",
                   "required": false

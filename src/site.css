@@ -1928,3 +1928,220 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-weight: 500;
   font-size: var(--text-s);
 }
+
+/* ── Pricing ───────────────────────────────────────────────────────────────────────────────────────── */
+/* Jump links under the hero: one paragraph of links shown as outline pills with a coloured dot. */
+#top .section__body > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+#top .section__body > p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+#top .section__body > p a::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+#top .section__body > p a:nth-child(2)::before {
+  background: var(--color-amber-300);
+}
+#top .section__body > p a:nth-child(3)::before {
+  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+}
+#top .section__body > p a:nth-child(4)::before {
+  background: var(--color-text-neutral-muted);
+}
+/* Licence plan: the plan card on the left, the estimator card on the right. */
+#software .section__body {
+  display: grid;
+  gap: var(--space-m) var(--space-l);
+  align-items: start;
+}
+@media (min-width: 64rem) {
+  #software .section__body {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+  #software .section__body > .callout {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  #software .section__body > .pricing-grid {
+    grid-column: 1;
+  }
+}
+/* Plan cards: filled ticks on every feature, amber on the marketing plans. */
+.vt-plan .pricing-card__feature {
+  position: relative;
+  padding-inline-start: 1.75rem;
+}
+.vt-plan .pricing-card__feature::before {
+  content: '✓';
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.15em;
+  display: grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--tick-bg, var(--color-pine-400));
+  color: #0f151e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.vt-plan--amber {
+  --tick-bg: var(--color-amber-300);
+}
+.vt-plan--amber .pricing-card--featured {
+  border-color: var(--color-amber-300);
+}
+.vt-plan--amber .pricing-card--featured .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+.vt-plan--amber .pricing-card__note {
+  justify-self: start;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-amber-300);
+  color: #0f151e;
+}
+/* Packages: Growth's first four features are marketing (amber ticks), the rest software. */
+.vt-pk .pricing-card:nth-child(2) .pricing-card__feature:nth-child(-n + 4)::before {
+  background: var(--color-amber-300);
+}
+/* Marketing add-on cards: the price (the card's one tag) sits top right, beside the title. */
+.vt-adds > .card {
+  position: relative;
+}
+.vt-adds > .card .card__title {
+  padding-inline-end: 6rem;
+}
+.vt-adds > .card .cluster {
+  position: absolute;
+  inset-block-start: var(--space-m);
+  inset-inline-end: var(--space-m);
+  max-inline-size: 7rem;
+  text-align: end;
+}
+.vt-adds > .card .tag {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-neutral);
+  font-weight: 600;
+  white-space: normal;
+}
+.vt-adds > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-amber-300);
+  font-weight: 500;
+  font-size: var(--text-s);
+}
+.vt-adds > .card:last-child {
+  border-style: dashed;
+  background: transparent;
+}
+.vt-adds > .card:last-child .cta,
+.vt-adds > .card:last-child .tag {
+  color: var(--color-pine-400);
+}
+@media (max-width: 40rem) {
+  .vt-adds > .card .cluster {
+    position: static;
+    max-inline-size: none;
+    text-align: start;
+  }
+  .vt-adds > .card .card__title {
+    padding-inline-end: 0;
+  }
+}
+/* Pricing strip (spec G7): a bordered row, the text on the left and an outline button on the right. */
+.callout.vt-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-l);
+  text-align: start;
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral);
+}
+.callout.vt-strip .callout__title {
+  font-size: var(--text-m);
+}
+.callout.vt-strip .callout__text {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+.callout.vt-strip .cta {
+  background: transparent;
+  border: 1px solid var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+[data-pillar='marketing'] .callout.vt-strip .cta,
+#marketing .callout.vt-strip .cta,
+.vt-strip--link .cta {
+  border-color: var(--color-amber-300);
+  color: var(--color-amber-300);
+}
+.vt-strip--link .cta {
+  border: 0;
+  background: transparent;
+  font-weight: 600;
+}
+#software .callout.vt-strip {
+  display: grid;
+  align-content: start;
+}
+/* "Projects and advice": the hourly rate large at the end of the row. */
+#oneoff .section__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-l);
+}
+#oneoff .section__inner > * {
+  grid-column: 1;
+}
+#oneoff .section__inner::after {
+  content: '$80 /hour';
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--color-amber-300);
+}
+@media (max-width: 40rem) {
+  #oneoff .section__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#marketing > .centered .section__kicker,
+#marketing .section__head .section__kicker {
+  color: var(--color-amber-300);
+}
+#oneoff .section__inner {
+  row-gap: var(--space-s);
+}
