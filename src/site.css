@@ -1226,7 +1226,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
     align-self: start;
   }
 }
-@container (min-width: 48rem) {
+@container (min-width: 60rem) {
   .vt-fund:not(.callout--center) {
     grid-template-columns: auto minmax(0, 1fr) auto;
   }
