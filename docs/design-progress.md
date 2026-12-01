@@ -10,22 +10,22 @@ Dev content is applied with `scripts/apply-seed-pages.mjs`, `apply-widget-areas.
 
 ## Global fixes (Part 1)
 
-| Item                                           | Status                                                                                                                                     |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| G1 hero H1 and lede                            | Done (Home forced line break; spacing in `site.css`)                                                                                       |
-| G2 pillar-coloured kickers                     | Done (`data-pillar` on `<body>`)                                                                                                           |
-| G3 flat background, Home glow                  | Already the case                                                                                                                           |
-| G4 horizontal step timelines                   | Done in code; **seed edited for every page, applied only to Home, Managed software, Digital marketing**                                    |
-| G5 ticks and icon tiles                        | Ticks done (all variants as classes); icon tiles done for service rows and category cards                                                  |
-| G7 pricing strip, G8 CTA band, G11 link strips | Not started                                                                                                                                |
-| G9 funding band                                | Done in code (`vt-fund`); applied on Home, Managed software, Digital marketing. Contact and Pricing still to remove or fix per their pages |
-| G10 forms as option tags, pillar submit        | Done on Home, Managed software, Digital marketing. `/ads`, `/websites`, `/contact`, `/pricing`, `/dashboard` still to do                   |
-| G12 industry chips                             | Done on Home and Digital marketing; About still to do                                                                                      |
-| G13 footer                                     | Not started                                                                                                                                |
-| G14 count-up stats show final value            | Not started                                                                                                                                |
-| G15 mobile menu                                | Not started                                                                                                                                |
-| G16 FAQ accordion                              | Not started (check `vitops_accordion`)                                                                                                     |
-| G17 coloured words and figures                 | In progress, per page (Appendix A)                                                                                                         |
+| Item                                           | Status                                                                                                                                                                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| G1 hero H1 and lede                            | Done (Home forced line break; spacing in `site.css`)                                                                                                                                                    |
+| G2 pillar-coloured kickers                     | Done (`data-pillar` on `<body>`)                                                                                                                                                                        |
+| G3 flat background, Home glow                  | Already the case                                                                                                                                                                                        |
+| G4 horizontal step timelines                   | Done in code; **seed edited for every page, applied only to Home, Managed software, Digital marketing**                                                                                                 |
+| G5 ticks and icon tiles                        | Ticks done (all variants as classes); icon tiles done for service rows and category cards                                                                                                               |
+| G7 pricing strip, G8 CTA band, G11 link strips | Not started                                                                                                                                                                                             |
+| G9 funding band                                | Done in code (`vt-fund`); applied on Home, Managed software, Digital marketing. Contact and Pricing still to remove or fix per their pages                                                              |
+| G10 forms as option tags, pillar submit        | Done on Home, Managed software, Digital marketing. `/ads`, `/websites`, `/contact`, `/pricing`, `/dashboard` still to do                                                                                |
+| G12 industry chips                             | Done on Home and Digital marketing; About still to do                                                                                                                                                   |
+| G13 footer                                     | Done in CSS (type, spacing, grid, borders). Not done: heading links to /managed-software and /digital-marketing (the upstream footer renders headings as text; menu label is still "Digital Marketing") |
+| G14 count-up stats show final value            | Not started                                                                                                                                                                                             |
+| G15 mobile menu                                | Not started                                                                                                                                                                                             |
+| G16 FAQ accordion                              | Done: `<details>`, closed by default, pine +/−, 48px rows; `scripts/close-faqs.mjs` closes every FAQ on a running site (seed items now `open: false`)                                                   |
+| G17 coloured words and figures                 | In progress, per page (Appendix A)                                                                                                                                                                      |
 
 ## Pages (Part 2 order)
 

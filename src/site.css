@@ -479,20 +479,93 @@
   color: inherit;
   text-decoration: underline;
 }
+/* Spec G13: footer type, spacing and grid as in the mockup. */
+.sitefooter {
+  padding-block: 56px 48px;
+  border-block-start-color: rgba(255, 255, 255, 0.15);
+}
+.sitefooter__nav {
+  display: grid;
+  --footer-cols: 2;
+  gap: 32px 24px;
+  grid-template-columns: repeat(var(--footer-cols), minmax(0, 1fr));
+}
+.sitefooter__brand {
+  grid-column: 1 / -1;
+  max-inline-size: none;
+}
+.sitefooter__brand p {
+  max-inline-size: 300px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.sitefooter__brand .text-neutral-muted {
+  margin-block-start: 16px;
+}
+.sitefooter__brand p:last-child {
+  margin-block-start: 14px;
+  font-weight: 400;
+}
+.sitefooter .vt-brand {
+  font-size: 22px;
+  font-weight: 600;
+}
+.sitefooter__heading {
+  margin: 0 0 14px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-text-neutral);
+}
+.sitefooter__list--column {
+  gap: 6px;
+}
+.sitefooter__link,
+.sitefooter__address {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-neutral-muted);
+}
+.sitefooter__link {
+  display: inline-block;
+  padding: 0;
+}
+.sitefooter__address {
+  font-style: normal;
+  margin-block-end: 6px;
+}
+.sitefooter__link:hover {
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+.sitefooter__link:focus-visible {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: 2px;
+}
+.sitefooter__base {
+  margin-block-start: 48px;
+  padding-block-start: 24px;
+  border-block-start: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  color: var(--color-text-neutral-muted);
+}
+.sitefooter__base .sitefooter__link {
+  font-size: 14px;
+}
 @media (min-width: 48rem) {
-  .sitefooter__nav {
-    display: grid;
-    /* brand, up to three menu columns, the contact column */
-    grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
-    column-gap: var(--space-l);
-    row-gap: var(--space-m);
-  }
   .sitefooter__brand {
-    max-inline-size: none;
+    grid-column: auto;
   }
-  .sitefooter__base {
-    padding-block-start: var(--space-m);
-    border-block-start: 1px solid var(--color-border-neutral-muted);
+  .sitefooter__nav {
+    column-gap: 40px;
+    row-gap: 40px;
+  }
+}
+@media (min-width: 64rem) {
+  .sitefooter__nav {
+    grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -835,26 +908,76 @@ fieldset > legend.font-heading {
   font-weight: 600;
 }
 
-/* `vt-faq`: every question open, two to a row, as cards. */
+/* `vt-faq`: a drop-down per question (`<details>`), two to a row on desktop, one on tablet and phone (spec G16).
+   All closed by default; the whole summary row is the click target; a pine + turns into a - when open. */
 .accordion.vt-faq {
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 1rem;
 }
 .accordion.vt-faq > details {
   flex: 1 1 calc(50% - 0.5rem);
   min-inline-size: 18rem;
-  padding: 1.25rem 1.5rem;
+  padding: 0;
   border: 1px solid var(--color-border-neutral-muted);
   border-radius: var(--br-m, 0.5rem);
   background: var(--color-bg-neutral-x-muted);
 }
 .accordion.vt-faq summary {
-  pointer-events: none;
+  display: flex;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--space-s);
+  min-block-size: 3rem;
+  padding: 0.75rem 1.25rem;
   font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.accordion.vt-faq summary::-webkit-details-marker {
+  display: none;
+}
+.accordion.vt-faq summary:hover {
+  color: var(--color-pine-400);
+}
+.accordion.vt-faq summary:focus-visible {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: -2px;
+  border-radius: var(--br-m, 0.5rem);
 }
 .accordion.vt-faq .details-icon {
   display: none;
+}
+.accordion.vt-faq summary::after {
+  content: '+';
+  flex: none;
+  color: var(--color-pine-400);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.accordion.vt-faq details[open] > summary::after {
+  content: '\2212';
+}
+.accordion.vt-faq details[open] > :not(summary) {
+  padding-inline: 1.25rem;
+  color: var(--color-text-neutral-muted);
+  animation: vt-faq-open 0.2s ease-out;
+}
+.accordion.vt-faq details[open] > :last-child {
+  padding-block-end: 1.25rem;
+}
+@keyframes vt-faq-open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .accordion.vt-faq details[open] > :not(summary) {
+    animation: none;
+  }
 }
 
 /* `vt-rows--wide`: rows whose title is a sentence, so the title takes the space and the link sits at the end. */
