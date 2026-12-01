@@ -1016,3 +1016,34 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .steps .steps__text {
   color: var(--color-text-neutral-muted);
 }
+
+/* ── Spec G12: industry chips are larger, outlined badges (Home, Digital marketing, About); the link sits
+   under the heading in the section's `sub`, so it follows the pillar colour. */
+.vt-ichips .badge {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  background: transparent;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+}
+/* The link under the heading sits in the left column: the body dissolves so its link and chips become grid
+   cells of the split section. */
+@container (min-width: 48rem) {
+  #industries .section__inner {
+    grid-template-rows: auto 1fr;
+    row-gap: var(--space-s);
+  }
+  #industries .section__body {
+    display: contents;
+  }
+  #industries .section__body > .vt-ichips {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  #industries .section__body > a {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+  }
+}

@@ -1042,6 +1042,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "hbadges01",
+              "anchor": "industries",
               "kicker": "Industries",
               "heading": "Who we work with",
               "layout": "split",
@@ -1051,6 +1052,7 @@
                   "_type": "vitops_badges",
                   "_key": "hbadges-b",
                   "variant": "badge",
+                  "className": "vt-ichips",
                   "items": [
                     {
                       "_key": "i46",
@@ -1089,7 +1091,7 @@
                 {
                   "_type": "vitops_actionLink",
                   "_key": "hbadges-l",
-                  "label": "See industries we work with",
+                  "label": "See industries we work with ›",
                   "href": "/industries",
                   "variant": "link"
                 }
