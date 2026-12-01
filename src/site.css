@@ -2145,3 +2145,78 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 #oneoff .section__inner {
   row-gap: var(--space-s);
 }
+
+/* ── About ─────────────────────────────────────────────────────────────────────────────────────────── */
+/* "What this means for you:" before the pills, on one line. */
+.vt-means::before {
+  content: 'What this means for you:';
+  margin-inline-end: 0.5rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+}
+.vt-means {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+/* Team cards: a round initials avatar on top, credentials as small tags. */
+.vt-team > .card::before {
+  justify-self: start;
+  min-inline-size: 3rem;
+  min-block-size: 3rem;
+  display: grid;
+  place-items: center;
+  inline-size: 3rem;
+  block-size: 3rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font-weight: 600;
+}
+.vt-team > .card:nth-child(1)::before {
+  content: 'AG';
+}
+.vt-team > .card:nth-child(2)::before {
+  content: 'JL';
+}
+/* "A better way to run things": heading left, the paragraph right as a pull quote. */
+@container (min-width: 48rem) {
+  #why .section__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: var(--space-xl);
+    align-items: start;
+  }
+}
+#why .section__body > p {
+  margin: 0;
+  padding-inline-start: var(--space-l);
+  border-inline-start: 2px solid var(--color-pine-400);
+  font-size: 1.375rem;
+  line-height: 1.5;
+  color: var(--color-text-neutral);
+}
+/* "What we promise": four columns separated by a top rule, no boxes. */
+.vt-vals > .card {
+  border: 0;
+  border-block-start: 2px solid var(--color-pine-400);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+/* Industries link as an outline button where the chips block asks for it (About). */
+.section:has(.vt-ichips--btn) .section__body > a {
+  justify-self: start;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--color-pine-400);
+  border-radius: 0.5rem;
+  color: var(--color-pine-400);
+  text-decoration: none;
+}
+/* "What we don't do": muted hollow circle bullets. */
+.vt-nots .list--check .list__item::before {
+  background: transparent;
+  color: var(--color-text-neutral-muted);
+  border-color: #ffffff40;
+}

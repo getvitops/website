@@ -1334,25 +1334,33 @@
                     {
                       "_key": "abo21-c2",
                       "title": "First drafts, done faster",
-                      "body": "AI writes the first draft of posts, newsletters and reports. A person reviews and finishes every one."
+                      "body": "AI writes the first draft of posts, newsletters and reports. A person reviews and finishes every one.",
+                      "image": "/icons/ai-pen.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "abo21-c3",
                       "title": "Checks that never stop",
-                      "body": "AI checks licences, accounts and settings for problems. We catch issues before you notice them."
+                      "body": "AI checks licences, accounts and settings for problems. We catch issues before you notice them.",
+                      "image": "/icons/ai-search.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "abo21-c4",
                       "title": "Quicker answers",
-                      "body": "Routine questions get answered faster. Your team isn’t left waiting."
+                      "body": "Routine questions get answered faster. Your team isn’t left waiting.",
+                      "image": "/icons/ai-bolt.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "abo21-c5",
                       "title": "Clearer insight",
-                      "body": "AI helps us spot patterns in your numbers. They feed into your Business Health Dashboard."
+                      "body": "AI helps us spot patterns in your numbers. They feed into your Business Health Dashboard.",
+                      "image": "/icons/ai-chart.svg",
+                      "imageAlt": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-icards fade-in slide-up animate-view"
                 },
                 {
                   "_type": "vitops_cards",
@@ -1365,15 +1373,19 @@
                     {
                       "_key": "abo21-c7",
                       "title": "People make the decisions",
-                      "body": "Every piece of work is checked by a person before it reaches you."
+                      "body": "Every piece of work is checked by a person before it reaches you.",
+                      "image": "/icons/ai-people.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "abo21-c8",
                       "title": "Your data stays protected",
-                      "body": "We don’t use your data to train AI tools, and we set permissions so AI only sees what it should."
+                      "body": "We don’t use your data to train AI tools, and we set permissions so AI only sees what it should.",
+                      "image": "/icons/ai-lock.svg",
+                      "imageAlt": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-icards fade-in slide-up animate-view"
                 },
                 {
                   "_type": "vitops_badges",
@@ -1392,7 +1404,8 @@
                       "_key": "abo21-i13",
                       "label": "More done each month"
                     }
-                  ]
+                  ],
+                  "className": "vt-means"
                 }
               ],
               "kicker": "How we work",
@@ -1420,16 +1433,16 @@
                       "_key": "abo21-c15",
                       "title": "Alex Gagnon",
                       "body": "Alex has a Master’s in Computer Science focused on artificial intelligence, and years of experience building websites, search presence and the systems behind them for small businesses. They’re a Microsoft Certified Azure Solutions Architect Expert, and certified in security, compliance and identity. At Vitops, they lead the software and the marketing work.",
-                      "checklist": "Master’s in Computer Science\nArtificial intelligence\nMicrosoft Azure certified"
+                      "tags": "Master’s in Computer Science\nArtificial intelligence\nMicrosoft Azure certified"
                     },
                     {
                       "_key": "abo21-c16",
                       "title": "Justin Lang",
                       "body": "Justin has a PhD in Population Health and more than 10 years of experience turning large amounts of data into clear decisions. At Vitops, they run the Business Health Dashboard, bringing your sales, marketing and software numbers into one place and pointing out where your business can save time and money.",
-                      "checklist": "PhD\n10+ years in data\nBusiness Health Dashboard"
+                      "tags": "PhD\n10+ years in data\nBusiness Health Dashboard"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-team fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Our team",
@@ -1462,7 +1475,8 @@
               ],
               "kicker": "Why we started",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "why"
             },
             {
               "_type": "vitops_section",
@@ -1501,7 +1515,7 @@
                       "body": "If you’re paying for tools you don’t need, we’ll say so. See [licences and cost control](/licences-cost-control)."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-vals fade-in slide-up animate-view"
                 }
               ],
               "kicker": "What we believe",
@@ -1553,7 +1567,8 @@
                       "_key": "abo21-i36",
                       "label": "Automotive repair and detail shops"
                     }
-                  ]
+                  ],
+                  "className": "vt-ichips vt-ichips--btn"
                 },
                 {
                   "_type": "vitops_actionLink",
@@ -1565,8 +1580,8 @@
               ],
               "kicker": "Who we work with",
               "sub": "We work best with businesses that have outgrown doing IT and marketing themselves. They can’t justify a full-time hire for either.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "layout": "split",
+              "anchor": "industries"
             },
             {
               "_type": "vitops_section",
@@ -1596,7 +1611,7 @@
                       "body": "Ottawa is home. We meet local clients in person and show up at local business events. Ontario is our main focus, and we work with businesses across Canada remotely."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-nots fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Scope",
@@ -1622,7 +1637,7 @@
                   "align": "center",
                   "secondaryLabel": "Email hi@vitops.ca",
                   "secondaryHref": "mailto:hi@vitops.ca",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
