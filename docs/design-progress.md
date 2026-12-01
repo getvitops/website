@@ -29,24 +29,24 @@ Dev content is applied with `scripts/apply-seed-pages.mjs`, `apply-widget-areas.
 
 ## Pages (Part 2 order)
 
-| Page                                                          | Status                             | Notes                                                                  |
-| ------------------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------------------- |
-| Home                                                          | Done, on dev                       | 1440 checked against dev; 768 and 390 only checked on the local server |
-| Managed software                                              | Done, on dev                       | See flags below                                                        |
-| Digital marketing                                             | Done, on dev                       | 1440 checked on the local server; 768 and 390 still to compare         |
-| Business Health Dashboard                                     | Not started                        |                                                                        |
-| Industries                                                    | Not started                        |                                                                        |
-| Pricing                                                       | Not started                        | Follow the canvas, not `pricing.html`; fold in `pricing-update.md`     |
-| About, Contact, Estimate, Funding                             | Not started                        | Contact: remove the funding banner                                     |
-| Software selection, Connected, Joining, Licences, Support, AI | Not started                        | Need panel, comparison, table and timeline figure kinds                |
-| Websites, Ads, SEO, Business profiles, Social, Reviews        | Not started                        |                                                                        |
-| Software category pages (7)                                   | Not started                        |                                                                        |
-| Legal pages                                                   | Not started                        |                                                                        |
-| Resources                                                     | Hide from menu and footer (Part 3) |                                                                        |
+| Page                                                          | Status                             | Notes                                                                                                                                     |
+| ------------------------------------------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Home                                                          | Done, on dev                       | 1440 checked against dev; 768 and 390 only checked on the local server                                                                    |
+| Managed software                                              | Done, on dev                       | See flags below                                                                                                                           |
+| Digital marketing                                             | Done, on dev                       | 1440 checked on the local server; 768 and 390 still to compare                                                                            |
+| Business Health Dashboard                                     | Done, on dev                       | Numbered hero markers, flow diagram, legend, portal mock, industry tiles, Justin card, plan strip, form. 1440 checked; 768/390 local only |
+| Industries                                                    | Not started                        |                                                                                                                                           |
+| Pricing                                                       | Not started                        | Follow the canvas, not `pricing.html`; fold in `pricing-update.md`                                                                        |
+| About, Contact, Estimate, Funding                             | Not started                        | Contact: remove the funding banner                                                                                                        |
+| Software selection, Connected, Joining, Licences, Support, AI | Not started                        | Need panel, comparison, table and timeline figure kinds                                                                                   |
+| Websites, Ads, SEO, Business profiles, Social, Reviews        | Not started                        |                                                                                                                                           |
+| Software category pages (7)                                   | Not started                        |                                                                                                                                           |
+| Legal pages                                                   | Not started                        |                                                                                                                                           |
+| Resources                                                     | Hide from menu and footer (Part 3) |                                                                                                                                           |
 
 ## Block types added
 
-- `vt_figure`: a whole section with a code-owned illustration chosen by `kind` (`flows`, `hub`). Top-level only: site-local
+- `vt_figure`: a whole section with a code-owned illustration chosen by `kind` (`flows`, `hub`, `flowd`, `portal`, `inds`). Top-level only: site-local
   blocks do not resolve inside a `vitops_section` body. Add new kinds in `src/components/blocks/Figure.astro`.
 
 ## Flags for the user

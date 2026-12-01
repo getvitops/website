@@ -6,6 +6,9 @@ import type { BV } from './types';
 // See UPSTREAM.md items 8, 11 and 12 for what a generic block would need.
 //   flows: "Enter it once. It shows up everywhere." (Managed software)
 //   hub:   "One number for every vendor." (Managed software)
+//   flowd:  tools -> "Updates on its own" -> the dashboard (Business Health Dashboard)
+//   portal: six client-portal features beside a mock of the portal (Business Health Dashboard)
+//   inds:   three industries, each with mini metric tiles (Business Health Dashboard)
 import type { BlockComponentProps } from 'emdash/ui';
 
 type Props = BlockComponentProps<
@@ -42,6 +45,56 @@ const flows = [
 // Hub: your team -> Vitops -> five vendors. Drawn in a fixed 580x340 box that scales as a whole.
 const vendors = ['Microsoft 365', 'QuickBooks', 'Rippling', 'Jobber', 'Zoho'];
 const vendorY = [40, 104, 170, 236, 300];
+
+const sources: Array<[string, string, 'it' | 'mk']> = [
+  ['Accounting', 'QuickBooks', 'it'],
+  ['CRM and job tracking', 'HubSpot, Jobber, Zoho', 'it'],
+  ['Website and search', 'Google Analytics', 'mk'],
+  ['Ads and listings', 'Google ads', 'mk'],
+];
+const features: Array<[string, string]> = [
+  ['Your Business Health Dashboard', 'Your key IT and marketing numbers, updated on their own.'],
+  ['Approvals', 'New web pages, social posts, newsletters and AI drafts wait for your OK before anything goes live.'],
+  ['Requests', 'Ask for help, see who’s on it and when it was fixed. Email and phone requests show up here too.'],
+  ['Monthly reports', 'Licences, savings, security and what your marketing brought in.'],
+  ['Your vendors and accounts', 'Every software company you use, when it renews and who holds each admin login.'],
+  ['Files you send us', 'Photos and videos for social media, and documents for setup, all in one place.'],
+];
+const approvals: Array<[string, string]> = [
+  ['Blog post: When to book a furnace check', 'SEO and AI search'],
+  ['Instagram post for Fri Nov 6', 'Social media'],
+  ['Winter newsletter', 'Reviews and email campaigns'],
+];
+type Mt = [string, string, string, 'up' | 'warn'];
+const industries: Array<{ name: string; line: string; tiles: Mt[] }> = [
+  {
+    name: 'Dental clinic',
+    line: 'Keeps the schedule full.',
+    tiles: [
+      ['New bookings', '142', '▲ 12 from last month', 'up'],
+      ['No-show rate', '4%', '▼ 2% from last month', 'up'],
+      ['Google rating', '4.9', '18 new reviews', 'up'],
+    ],
+  },
+  {
+    name: 'Trades business',
+    line: 'Turns quotes into jobs.',
+    tiles: [
+      ['Quotes sent', '22', '▲ 5 from last month', 'up'],
+      ['Jobs won', '14', '$41,600 in sales', 'up'],
+      ['Cost per lead', '$31', '▼ $6 from last month', 'up'],
+    ],
+  },
+  {
+    name: 'Non-profit',
+    line: 'Grows support over time.',
+    tiles: [
+      ['Donations this month', '$8,450', '▲ 9% from last month', 'up'],
+      ['Newsletter sign-ups', '64', '▲ 20 from last month', 'up'],
+      ['Active staff and volunteer accounts', '38', '2 to remove', 'warn'],
+    ],
+  },
+];
 ---
 
 <section class="section region vt-figure-section" id={kind}>
@@ -118,6 +171,115 @@ const vendorY = [40, 104, 170, 236, 300];
               ))}
             </svg>
           </figure>
+        )
+      }
+      {
+        kind === 'flowd' && (
+          <figure class="vt-figure vt-flowd fade-in slide-up animate-view">
+            <ul class="vt-flowd__srcs" role="list">
+              {sources.map(([label, tools, side]) => (
+                <li class="vt-flowd__src">
+                  <span>
+                    <i class={`vt-dot ${side === 'mk' ? 'bg-amber-300' : 'bg-pine-400'}`} aria-hidden="true" />
+                    {label}
+                  </span>
+                  <em>{tools}</em>
+                </li>
+              ))}
+            </ul>
+            <div class="vt-flows__arrow vt-flowd__arrow" aria-hidden="true">
+              <svg width="80" height="16" viewBox="0 0 80 16">
+                <path d="M0 8h72M66 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <span>Updates on its own</span>
+            </div>
+            <div class="vt-flowd__box">
+              <b>Your dashboard</b>
+              <span>Everything in one view, inside your client portal.</span>
+              <div class="vt-flowd__mini" aria-hidden="true">
+                {Array.from({ length: 6 }, () => <i />)}
+              </div>
+            </div>
+          </figure>
+        )
+      }
+      {
+        kind === 'portal' && (
+          <div class="vt-cp fade-in slide-up animate-view">
+            <ul class="vt-cp__list" role="list">
+              {features.map(([t, d]) => (
+                <li>
+                  <b>{t}</b>
+                  <span>{d}</span>
+                </li>
+              ))}
+            </ul>
+            <figure class="vt-cp__win" aria-label="Sample client portal">
+              <div class="vt-cp__bar">
+                <span class="vt-cp__logo">
+                  <i aria-hidden="true" />
+                  Client portal
+                </span>
+                <span>Sample company</span>
+              </div>
+              <div class="vt-cp__body">
+                <ul class="vt-cp__nav" role="list">
+                  <li>Dashboard</li>
+                  <li class="is-on">Approvals <em>3</em></li>
+                  <li>Requests <em class="is-g">1</em></li>
+                  <li>Reports</li>
+                  <li>Vendors</li>
+                  <li>Files</li>
+                </ul>
+                <div class="vt-cp__main">
+                  <p class="vt-cp__h">Waiting for your OK</p>
+                  {approvals.map(([t, d]) => (
+                    <div class="vt-cp__row">
+                      <i class="is-mk" aria-hidden="true" />
+                      <div>
+                        <b>{t}</b>
+                        <span>{d}</span>
+                      </div>
+                      <span class="vt-cp__ok">Approve</span>
+                    </div>
+                  ))}
+                  <p class="vt-cp__h vt-cp__h--2">Open requests</p>
+                  <div class="vt-cp__row">
+                    <i class="is-it" aria-hidden="true" />
+                    <div>
+                      <b>QuickBooks not syncing invoices</b>
+                      <span>Vitops is on it, ticket opened with Jobber</span>
+                    </div>
+                    <span class="vt-cp__st">In progress</span>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </div>
+        )
+      }
+      {
+        kind === 'inds' && (
+          <ul class="vt-inds fade-in slide-up animate-view" role="list">
+            {industries.map((ind) => (
+              <li class="vt-inds__card">
+                <h3>{ind.name}</h3>
+                <p>{ind.line}</p>
+                {ind.tiles.map(([k, v, d, st]) => (
+                  <div class="vt-mtile">
+                    <span>{k}</span>
+                    <b>{v}</b>
+                    <em class={st === 'warn' ? 'is-warn' : 'is-up'}>{d}</em>
+                  </div>
+                ))}
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      {
+        value.caption && kind !== 'flows' && kind !== 'hub' && (
+          <p class="font-caption text-neutral-muted vt-figure__cap">{value.caption}</p>
         )
       }
       {

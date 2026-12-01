@@ -391,7 +391,7 @@
     {
       "slug": "vt_figure",
       "label": "Figure",
-      "description": "A whole page section with a code-owned illustration, chosen by kind (flows, hub). The drawing is in code; the kind, heading, text and caption are editable.",
+      "description": "A whole page section with a code-owned illustration, chosen by kind (flows, hub, flowd, portal, inds). The drawing is in code; the kind, heading, text and caption are editable.",
       "category": "Illustration",
       "currentVersion": 1,
       "versions": [
@@ -404,7 +404,7 @@
               "type": "select",
               "defaultValue": "flows",
               "validation": {
-                "options": ["flows", "hub"]
+                "options": ["flows", "hub", "flowd", "portal", "inds"]
               }
             },
             {
@@ -6901,7 +6901,7 @@
               "sub": "We work for you instead of Google or Facebook. Our job is to make every ad dollar go further and turn into more jobs.",
               "body": [],
               "cta_label": "Get a free review",
-              "cta_href": "#review-section",
+              "cta_href": "#talk",
               "secondary_label": "See pricing",
               "secondary_href": "/pricing",
               "style": "--accent-color: var(--color-amber-300)",
@@ -7625,7 +7625,7 @@
               "sub": "Your sales, marketing and software numbers in one dashboard. It updates on its own, and it lives in your client portal.",
               "body": [],
               "cta_label": "Talk to us",
-              "cta_href": "#review-section",
+              "cta_href": "#talk",
               "secondary_label": "See pricing",
               "secondary_href": "/pricing",
               "layout": "stack",
@@ -7636,9 +7636,7 @@
               "_version": 1,
               "_key": "dash-sample",
               "variant": "both",
-              "caption": "Sample data shown. Included when your monthly plan totals over $400.",
-              "caption_link_label": "Estimate your cost",
-              "caption_link_href": "/estimate"
+              "caption": "Sample data shown. The numbered parts are explained further down the page."
             },
             {
               "_type": "vitops_section",
@@ -7659,73 +7657,54 @@
                     {
                       "_key": "das48-c2",
                       "title": "Too many apps",
-                      "body": "You check your ads, website, accounting and CRM one at a time, and still can’t connect the dots."
+                      "body": "You check your ads, website, accounting and CRM one at a time, and still can’t connect the dots.",
+                      "image": "/icons/dash-apps.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "das48-c3",
                       "title": "Reports are out of date",
-                      "body": "A monthly report tells you about last month. By the time you read it, things have already changed."
+                      "body": "A monthly report tells you about last month. By the time you read it, things have already changed.",
+                      "image": "/icons/dash-calendar.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "das48-c4",
                       "title": "Money slips through",
-                      "body": "Unused licences, ads that don’t bring in work and leads nobody followed up are easy to miss."
+                      "body": "Unused licences, ads that don’t bring in work and leads nobody followed up are easy to miss.",
+                      "image": "/icons/dash-flame.svg",
+                      "imageAlt": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-icards fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Why it matters",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "why"
+            },
+            {
+              "_type": "vt_figure",
+              "_version": 1,
+              "_key": "das-flowd",
+              "kind": "flowd",
+              "kicker": "How it works",
+              "heading": "We connect your tools. You see the results.",
+              "sub": "",
+              "body": "",
+              "caption": ""
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "das48-sec20",
+              "_key": "das-how-steps",
               "width": "spotlight",
-              "heading": "We connect your tools. You see the results.",
+              "layout": "stack",
               "level": "2",
+              "heading": "",
+              "anchor": "how",
               "body": [
-                {
-                  "_type": "vitops_badges",
-                  "_key": "das48-bd7",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "das48-i8",
-                      "label": "QuickBooks"
-                    },
-                    {
-                      "_key": "das48-i9",
-                      "label": "Zoho"
-                    },
-                    {
-                      "_key": "das48-i10",
-                      "label": "HubSpot"
-                    },
-                    {
-                      "_key": "das48-i11",
-                      "label": "Jobber"
-                    },
-                    {
-                      "_key": "das48-i12",
-                      "label": "Google Analytics"
-                    },
-                    {
-                      "_key": "das48-i13",
-                      "label": "Google Business Profile"
-                    },
-                    {
-                      "_key": "das48-i14",
-                      "label": "Google ads"
-                    },
-                    {
-                      "_key": "das48-i15",
-                      "label": "Meta ads"
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_steps",
                   "_key": "das48-stp16",
@@ -7750,11 +7729,7 @@
                     }
                   ]
                 }
-              ],
-              "kicker": "How it works",
-              "layout": "stack",
-              "stack": "rhythm",
-              "anchor": "how"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -7788,7 +7763,7 @@
                       "body": "Plain suggestions on what to do next, like cutting unused licences or moving budget to an ad that works."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-legend fade-in slide-up animate-view"
                 }
               ],
               "kicker": "What your dashboard shows you",
@@ -7798,138 +7773,26 @@
               "anchor": "shows"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_figure",
               "_version": 1,
-              "_key": "das48-sec37",
-              "width": "spotlight",
-              "heading": "Everything we do for you in one place.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "das48-cards32",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "das48-c26",
-                      "title": "Your Business Health Dashboard",
-                      "body": "Your key IT and marketing numbers, updated on their own."
-                    },
-                    {
-                      "_key": "das48-c27",
-                      "title": "Approvals",
-                      "body": "New web pages, social posts, newsletters and AI drafts wait for your OK before anything goes live."
-                    },
-                    {
-                      "_key": "das48-c28",
-                      "title": "Requests",
-                      "body": "Ask for help, see who’s on it and when it was fixed. Email and phone requests show up here too."
-                    },
-                    {
-                      "_key": "das48-c29",
-                      "title": "Monthly reports",
-                      "body": "Licences, savings, security and what your marketing brought in."
-                    },
-                    {
-                      "_key": "das48-c30",
-                      "title": "Your vendors and accounts",
-                      "body": "Every software company you use, when it renews and who holds each admin login."
-                    },
-                    {
-                      "_key": "das48-c31",
-                      "title": "Files you send us",
-                      "body": "Photos and videos for social media, and documents for setup, all in one place."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "das48-bd33",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "das48-i34",
-                      "label": "Sample portal: 3 approvals waiting, 1 request in progress"
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "das48-p35",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "das48-s36",
-                      "text": "Every client gets the portal. Sign in any time from the Client portal button at the top of every page.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "das-portal",
+              "kind": "portal",
               "kicker": "Your client portal",
+              "heading": "Everything we do for you in one place.",
               "sub": "Your dashboard lives inside your client portal. It’s also where you approve our work, ask for help and see what’s happening, without digging through email.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "caption": "Every client gets the portal. Sign in any time from the Client portal button at the top of every page."
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_figure",
               "_version": 1,
-              "_key": "das48-sec44",
-              "width": "spotlight",
-              "heading": "Every business tracks different numbers.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "das48-cards41",
-                  "columns": "3",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "das48-c38",
-                      "title": "Dental clinic: keeps the schedule full",
-                      "body": "",
-                      "checklist": "New bookings: 142, up 12 from last month\nNo-show rate: 4%, down 2%\nGoogle rating: 4.9, 18 new reviews"
-                    },
-                    {
-                      "_key": "das48-c39",
-                      "title": "Trades business: turns quotes into jobs",
-                      "body": "",
-                      "checklist": "Quotes sent: 22, up 5 from last month\nJobs won: 14, $41,600 in sales\nCost per lead: $31, down $6"
-                    },
-                    {
-                      "_key": "das48-c40",
-                      "title": "Non-profit: grows support over time",
-                      "body": "",
-                      "checklist": "Donations this month: $8,450, up 9%\nNewsletter sign-ups: 64, up 20\nActive staff and volunteer accounts: 38, 2 to remove"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "das48-bd42",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "das48-i43",
-                      "label": "Sample data shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "das-inds",
+              "kind": "inds",
               "kicker": "Built around your business",
+              "heading": "Every business tracks different numbers.",
               "sub": "We set up your dashboard around the numbers that matter for your decisions. Here’s how it can look for different businesses.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "caption": "Sample data shown"
             },
             {
               "_type": "vitops_section",
@@ -7950,7 +7813,8 @@
               "kicker": "Designed by a data specialist",
               "sub": "Justin has more than 10 years of experience turning large amounts of data into clear decisions. They designed the dashboard to show owners what matters, without the clutter.",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "who"
             },
             {
               "_type": "vitops_section",
@@ -7971,25 +7835,32 @@
                     {
                       "_key": "das48-c47",
                       "title": "Only who you choose",
-                      "body": "Only the people you pick on your team, plus ours, can see your dashboard."
+                      "body": "Only the people you pick on your team, plus ours, can see your dashboard.",
+                      "image": "/icons/dash-eye.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "das48-c48",
                       "title": "You own your data",
-                      "body": "Your numbers stay in your accounts, in your name. If you leave, you keep everything."
+                      "body": "Your numbers stay in your accounts, in your name. If you leave, you keep everything.",
+                      "image": "/icons/dash-shield.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "das48-c49",
                       "title": "Read-only connections",
-                      "body": "The dashboard can only read your numbers. It never changes anything in your tools."
+                      "body": "The dashboard can only read your numbers. It never changes anything in your tools.",
+                      "image": "/icons/dash-book.svg",
+                      "imageAlt": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-icards fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Your data stays safe",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "safe"
             },
             {
               "_type": "vitops_section",
@@ -8002,7 +7873,7 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "das48-cards55",
-                  "columns": "3",
+                  "columns": "2",
                   "variant": "default",
                   "level": "3",
                   "tone": "",
@@ -8018,40 +7889,46 @@
                       "body": "Use both and your marketing, sales and software numbers all show up together."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-get fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
-                  "_key": "das48-p56",
+                  "_key": "das-incl",
                   "style": "normal",
-                  "markDefs": [],
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "das-lnk",
+                      "href": "/estimate"
+                    }
+                  ],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "das48-s57",
-                      "text": "The dashboard is included when your monthly plan totals over $400.",
+                      "_key": "das-s1",
+                      "text": "The dashboard is included when your monthly plan totals over $400. ",
                       "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "das-s2",
+                      "text": "Estimate your cost ›",
+                      "marks": ["das-lnk"]
                     }
                   ]
                 },
                 {
                   "_type": "vitops_actionLink",
-                  "_key": "das48-al58",
-                  "label": "Estimate your cost",
-                  "href": "/estimate",
-                  "variant": "cta"
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "das48-al59",
-                  "label": "See pricing",
+                  "_key": "das-al-pr",
+                  "label": "See pricing ›",
                   "href": "/pricing",
                   "variant": "link"
                 }
               ],
               "kicker": "How to get it",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "get"
             },
             {
               "_type": "vitops_section",
@@ -8062,56 +7939,43 @@
               "level": "2",
               "body": [
                 {
-                  "_type": "vitops_form",
-                  "_key": "das48-fm61",
-                  "heading": "",
-                  "intro": "",
-                  "submitLabel": "See your own numbers",
-                  "anchor": "review",
-                  "fields": [
+                  "_type": "vitops_widgetArea",
+                  "_key": "das-fm-wa",
+                  "area": "form-dashboard",
+                  "anchor": "contact",
+                  "theme": "surface"
+                },
+                {
+                  "_type": "block",
+                  "_key": "das-pb",
+                  "style": "normal",
+                  "markDefs": [
                     {
-                      "_key": "das48-f62",
-                      "label": "I’m interested in (Managed software, Digital Marketing, both, or not sure yet)",
-                      "name": "interest",
-                      "type": "text",
-                      "required": false
+                      "_type": "link",
+                      "_key": "das-ml",
+                      "href": "mailto:hi@vitops.ca"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "das-e1",
+                      "text": "Or email ",
+                      "marks": []
                     },
                     {
-                      "_key": "das48-f63",
-                      "label": "Which tools do you use?",
-                      "name": "message",
-                      "type": "textarea",
-                      "required": false
-                    },
-                    {
-                      "_key": "das48-f64",
-                      "label": "Name",
-                      "name": "name",
-                      "type": "text",
-                      "required": true
-                    },
-                    {
-                      "_key": "das48-f65",
-                      "label": "Work email",
-                      "name": "email",
-                      "type": "email",
-                      "required": true
-                    },
-                    {
-                      "_key": "das48-f66",
-                      "label": "Company",
-                      "name": "company",
-                      "type": "text",
-                      "required": false
+                      "_type": "span",
+                      "_key": "das-e2",
+                      "text": "hi@vitops.ca",
+                      "marks": ["das-ml"]
                     }
                   ]
                 }
               ],
               "kicker": "Talk to us",
-              "sub": "Tell us which tools you use, and we’ll show you what your dashboard could look like. Or email hi@vitops.ca.",
-              "anchor": "review-section",
-              "layout": "stack",
-              "stack": "rhythm"
+              "sub": "Tell us which tools you use, and we’ll show you what your dashboard could look like.",
+              "anchor": "talk",
+              "layout": "split"
             },
             {
               "_type": "vitops_section",
@@ -15883,6 +15747,62 @@
                   "_key": "subnav-marketing-detail-s3",
                   "text": "Talk to us",
                   "marks": ["subnav-marketing-detail-m3"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "form-dashboard",
+      "label": "Form: dashboard enquiry",
+      "description": "Form on the Business Health Dashboard page: interest and which tools you use.",
+      "widgets": [
+        {
+          "type": "content",
+          "content": [
+            {
+              "_type": "vitops_form",
+              "heading": "",
+              "tone": "neutral",
+              "submitLabel": "See your own numbers",
+              "fields": [
+                {
+                  "_key": "fd01",
+                  "label": "I’m interested in",
+                  "name": "interest",
+                  "type": "checkboxes",
+                  "required": false,
+                  "options": "Managed software\nDigital marketing\nBoth\nNot sure yet"
+                },
+                {
+                  "_key": "fd02",
+                  "label": "Which tools do you use?",
+                  "name": "message",
+                  "type": "textarea",
+                  "required": false
+                },
+                {
+                  "_key": "fd03",
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "_key": "fd04",
+                  "label": "Work email",
+                  "name": "email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "_key": "fd05",
+                  "label": "Company",
+                  "name": "company",
+                  "type": "text",
+                  "required": false
                 }
               ]
             }

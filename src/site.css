@@ -1437,3 +1437,408 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 [data-pillar='marketing'] .section__body > p a:not(.cta):not(.btn) {
   color: var(--color-amber-300);
 }
+
+/* ── Business Health Dashboard ─────────────────────────────────────────────────────────────────────── */
+/* Numbered markers in the hero preview (1, 2, 3), matched by the legend below. */
+.vt-nb,
+.vt-legend > .card::before {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-inline-start: 0.4rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font: 600 0.7rem/1 var(--font-body, inherit);
+  font-style: normal;
+  letter-spacing: 0;
+}
+/* Icon tiles on plain 3-up cards (the icon is the card `image`). */
+.vt-icards > .card > img {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  box-sizing: border-box;
+}
+/* Legend: three columns with a top rule and a numbered circle, no boxes. */
+.vt-legend {
+  counter-reset: lg;
+}
+.vt-legend > .card {
+  counter-increment: lg;
+  border: 0;
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+.vt-legend > .card::before {
+  content: counter(lg);
+  margin: 0 0 0.75rem;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  font-size: 0.8rem;
+}
+/* "How it works" figure: tool rows, an arrow, and a bordered dashboard box. */
+.vt-flowd {
+  display: grid;
+  gap: var(--space-m);
+  align-items: center;
+  margin-block-start: var(--space-l);
+}
+@container (min-width: 48rem) {
+  .vt-flowd {
+    grid-template-columns: minmax(0, 1fr) 7rem minmax(0, 1fr);
+  }
+}
+.vt-flowd__srcs {
+  display: grid;
+  gap: 0.625rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.vt-flowd__src {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-s);
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  background: var(--color-bg-neutral-muted);
+  font-size: var(--text-s);
+}
+.vt-flowd__src span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+.vt-flowd__src em {
+  font-style: normal;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flowd__box {
+  display: grid;
+  gap: 0.5rem;
+  padding: var(--space-m);
+  border: 1px solid var(--color-pine-400);
+  border-radius: 1rem;
+  background: color-mix(in oklab, var(--color-pine-400) 6%, transparent);
+}
+.vt-flowd__box span {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flowd__mini {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block-start: 0.5rem;
+}
+.vt-flowd__mini i {
+  flex: 1 1 28%;
+  block-size: 2.25rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-block-start: 2px solid var(--color-amber-300);
+  border-radius: 0.375rem;
+}
+.vt-flowd__mini i:nth-child(-n + 3) {
+  border-block-start-color: var(--color-pine-400);
+}
+/* Client portal: six features in a compact list, beside a mock of the portal. */
+.vt-cp {
+  display: grid;
+  gap: var(--space-l);
+  align-items: start;
+  margin-block-start: var(--space-l);
+}
+@container (min-width: 64rem) {
+  .vt-cp {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+.vt-cp__list {
+  display: grid;
+  gap: var(--space-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 40rem) {
+  .vt-cp__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.vt-cp__list b {
+  display: block;
+  font-weight: 600;
+}
+.vt-cp__list span {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__win {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  font-size: var(--text-xs);
+}
+.vt-cp__bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.9rem;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--color-text-neutral);
+  font-weight: 600;
+}
+.vt-cp__logo i {
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  border-radius: 3px;
+  background: var(--color-pine-400);
+}
+.vt-cp__body {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+}
+.vt-cp__nav {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.75rem 0.5rem;
+  list-style: none;
+  border-inline-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-cp__nav li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.375rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__nav .is-on {
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+  color: var(--color-text-neutral);
+}
+.vt-cp__nav em {
+  font-style: normal;
+  padding-inline: 0.35rem;
+  border-radius: 999px;
+  background: var(--color-amber-300);
+  color: #0f151e;
+  font-size: 0.65rem;
+}
+.vt-cp__nav em.is-g {
+  background: var(--color-pine-400);
+}
+.vt-cp__main {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem;
+}
+.vt-cp__h {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__h--2 {
+  margin-block-start: 0.5rem;
+}
+.vt-cp__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.5rem;
+}
+.vt-cp__row i {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+.vt-cp__row i.is-mk {
+  background: var(--color-amber-300);
+}
+.vt-cp__row b {
+  display: block;
+  font-weight: 500;
+}
+.vt-cp__row span {
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__ok {
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.375rem;
+  background: var(--color-pine-400);
+  color: #0f151e !important;
+  font-weight: 600;
+}
+/* Industry cards with mini metric tiles. */
+.vt-inds {
+  display: grid;
+  gap: var(--space-m);
+  margin: var(--space-l) 0 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 40rem) {
+  .vt-inds {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
+.vt-inds__card {
+  display: grid;
+  gap: 0.625rem;
+  align-content: start;
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.vt-inds__card h3 {
+  margin: 0;
+  font-size: var(--text-l);
+}
+.vt-inds__card p {
+  margin: 0;
+  color: var(--color-text-neutral-muted);
+}
+.vt-mtile {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-mtile span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-mtile b {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.vt-mtile em {
+  font-style: normal;
+  font-size: var(--text-xs);
+}
+.vt-mtile .is-up {
+  color: var(--color-pine-400);
+}
+.vt-mtile .is-warn {
+  color: var(--color-amber-300);
+}
+.vt-figure__cap {
+  margin-block-start: var(--space-s);
+}
+/* "Built by Justin Lang": a card with a round avatar, the name and bio, and the link at the end. */
+#who .section__inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-m) var(--space-l);
+  padding: var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+#who .section__inner::before {
+  content: 'JL';
+  display: grid;
+  place-items: center;
+  inline-size: 3.5rem;
+  block-size: 3.5rem;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--color-pine-400) 20%, transparent);
+  border: 1px solid var(--color-pine-400);
+  color: var(--color-pine-400);
+  font-weight: 600;
+}
+#who .section__title {
+  font-size: var(--text-xl);
+}
+@media (max-width: 48rem) {
+  #who .section__inner {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  #who .section__body {
+    grid-column: 1 / -1;
+  }
+}
+/* "Included with your plan": cards with a coloured dot before the title, then a full-width strip. */
+.vt-get > .card .card__title::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+.vt-get > .card:nth-child(2) .card__title::before {
+  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+}
+.vt-get > .card:nth-child(3) .card__title::before {
+  background: var(--color-amber-300);
+}
+#get .section__body {
+  display: grid;
+  column-gap: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+#get .section__body > wc-cards {
+  grid-column: 1 / -1;
+  margin-block-end: var(--space-m);
+}
+#get .section__body > p {
+  margin: 0;
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-end: 0;
+  border-radius: 0.75rem 0 0 0.75rem;
+  background: var(--color-bg-neutral);
+}
+#get .section__body > p a {
+  color: var(--color-pine-400);
+}
+#get .section__body > a {
+  display: grid;
+  align-content: center;
+  padding-inline: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-start: 0;
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: var(--color-bg-neutral);
+  color: var(--color-pine-400);
+  text-decoration: none;
+}
+@media (max-width: 48rem) {
+  .vt-flowd__arrow svg {
+    transform: rotate(90deg);
+    margin-block: 1rem;
+  }
+}

@@ -15,6 +15,9 @@ type Props = BlockComponentProps<BV<DashValue>>;
 
 const { value } = Astro.props;
 const variant = value.variant ?? 'both';
+// Numbered markers (1, 2, 3) tie the preview to the legend further down the /dashboard page. The block has no
+// field for it, so a caption that says "numbered" turns them on (spec Dashboard 1).
+const numbered = /numbered/i.test(value.caption ?? '');
 
 type Tile = { k: string; v: string; of?: string; d: string; state: 'up' | 'warn' | 'muted' };
 const marketing: Tile[] = [
@@ -108,11 +111,12 @@ const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-n
       </div>
       <div class="vt-portal__body">
         {
-          groups.map((g) => (
+          groups.map((g, gi) => (
             <section>
               <h3 class={`font-eyebrow cluster ${g.id === 'mk' ? 'text-amber-300' : 'text-pine-400'}`}>
                 <i class={`vt-dot ${g.id === 'mk' ? 'bg-amber-300' : 'bg-pine-400'}`} aria-hidden="true"></i>
                 {g.label}
+                {numbered && <i class="vt-nb" aria-hidden="true">{gi + 1}</i>}
               </h3>
               <ul class="subgrid subgrid-cols-4 subgrid-rows-3 subgrid-responsive vt-tiles" style="--subgrid-gap: var(--space-s)" role="list">
                 {g.tiles.map((t) => (
@@ -132,7 +136,10 @@ const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-n
         {
           variant !== 'marketing' ? (
             <p class="vt-tip">
-              <strong class="text-amber-300">Worth a look</strong>
+              <strong class="text-amber-300">
+                Worth a look
+                {numbered && <i class="vt-nb" aria-hidden="true">3</i>}
+              </strong>
               3 software licences aren’t being used. Removing them saves $96 a month.
             </p>
           ) : (

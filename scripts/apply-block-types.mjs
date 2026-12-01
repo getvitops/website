@@ -46,6 +46,36 @@ for (const b of missing) {
   }
 }
 
+// Existing types: add select options the seed has and the site lacks (e.g. a new `vt_figure` kind). Same version,
+// options only, nothing removed.
+for (const b of (seed.blockTypes ?? []).filter((x) => existing.has(x.slug))) {
+  try {
+    const want = b.versions.find((v) => v.version === b.currentVersion).fields;
+    const cur = (await api(`/schema/block-types/${b.slug}`)).item;
+    const active = cur.versions.find((v) => v.version === cur.currentVersion);
+    let changed = false;
+    const fields = active.fields.map((f) => {
+      const w = want.find((x) => x.slug === f.slug);
+      const have = f.validation?.options;
+      const more = w?.validation?.options?.filter((o) => have && !have.includes(o));
+      if (!more?.length) return f;
+      changed = true;
+      return { ...f, validation: { ...f.validation, options: [...have, ...more] } };
+    });
+    if (changed) {
+      if (!dry)
+        await api(`/schema/block-types/${b.slug}`, {
+          method: 'PUT',
+          body: JSON.stringify({ fields, expectedFingerprint: active.fingerprint }),
+        });
+      console.log(`${dry ? 'would update' : 'updated'} options of block type ${b.slug}`);
+    }
+  } catch (e) {
+    failed++;
+    console.error(`FAIL ${b.slug} options: ${e.message}`);
+  }
+}
+
 // Allow every seeded block type in the pages layout field (append only; never remove what an editor allowed).
 const wanted = seed.collections
   .find((c) => c.slug === 'pages')
