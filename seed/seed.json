@@ -3940,42 +3940,54 @@
                       "title": "Websites",
                       "body": "Fast, modern websites that work well on phones and make it easy to contact you. We host it, update it and keep it secure.",
                       "href": "/websites",
-                      "linkLabel": "Explore websites"
+                      "linkLabel": "Explore websites ›",
+                      "image": "/icons/mk-websites.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i179",
                       "title": "Ads",
                       "body": "Ads on Google, Facebook and Instagram, shown to people near you. We check them every month and move your budget to what works.",
                       "href": "/ads",
-                      "linkLabel": "Explore ads"
+                      "linkLabel": "Explore ads ›",
+                      "image": "/icons/mk-ads.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i180",
                       "title": "SEO and AI search",
                       "body": "Show up when people search on Google or ask AI tools like ChatGPT who to call. We set up your site so both can understand your business.",
                       "href": "/seo-ai-search",
-                      "linkLabel": "Explore SEO and AI search"
+                      "linkLabel": "Explore SEO and AI search ›",
+                      "image": "/icons/mk-seo.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i181",
                       "title": "Business profiles",
                       "body": "Your Google, Bing and Apple listings kept accurate, with the right hours, photos and contact details.",
                       "href": "/business-profiles",
-                      "linkLabel": "Explore business profiles"
+                      "linkLabel": "Explore business profiles ›",
+                      "image": "/icons/mk-profiles.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i182",
                       "title": "Social media",
                       "body": "Regular posts that match your brand, on the platforms your customers use. You stay visible without spending your evenings on it.",
                       "href": "/social-media",
-                      "linkLabel": "Explore social media"
+                      "linkLabel": "Explore social media ›",
+                      "image": "/icons/mk-social.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i183",
                       "title": "Reviews and email campaigns",
                       "body": "A regular newsletter keeps past customers in the loop, and a sign-up form on your website grows your list. A review request also goes out after every payment.",
                       "href": "/reviews-email",
-                      "linkLabel": "Explore reviews and email"
+                      "linkLabel": "Explore reviews and email ›",
+                      "image": "/icons/mk-reviews.svg",
+                      "imageAlt": ""
                     }
                   ],
                   "className": "fade-in slide-up animate-view vt-rows"
@@ -4023,34 +4035,35 @@
                     {
                       "_key": "i189",
                       "title": "They see your post or ad",
-                      "text": "Social media and ads."
+                      "text": "Social media and ads"
                     },
                     {
                       "_key": "i190",
                       "title": "They search your name",
-                      "text": "SEO and AI search."
+                      "text": "SEO and AI search"
                     },
                     {
                       "_key": "i191",
                       "title": "They read your Google reviews",
-                      "text": "Profiles and reviews."
+                      "text": "Profiles and reviews"
                     },
                     {
                       "_key": "i192",
                       "title": "They visit your website",
-                      "text": "Websites."
+                      "text": "Websites"
                     },
                     {
                       "_key": "i193",
                       "title": "They call or fill out a form",
-                      "text": "You get the lead."
+                      "text": "You get the lead"
                     },
                     {
                       "_key": "i194",
                       "title": "They come back again",
-                      "text": "Newsletter."
+                      "text": "Newsletter"
                     }
-                  ]
+                  ],
+                  "className": "vt-journey"
                 },
                 {
                   "_type": "block",
@@ -4061,23 +4074,67 @@
                     {
                       "_type": "span",
                       "_key": "sp196",
-                      "text": "When different people handle each piece, things stop matching. We keep them working together. You look the same everywhere and more people reach out.",
+                      "text": "When different people handle each piece, things stop matching. We keep them working together. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp196b",
+                      "text": "You look the same everywhere",
+                      "marks": ["em"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp196c",
+                      "text": " and more people reach out.",
                       "marks": []
                     }
                   ]
                 }
-              ]
+              ],
+              "anchor": "journey"
             },
             {
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h205",
-              "layout": "stack",
+              "layout": "split",
               "heading": "We fix your website before we spend on ads.",
               "width": "spotlight",
               "kicker": "Our approach",
-              "sub": "Sending more people to a slow website, or to a form nobody checks, wastes your money. So we start by looking at your website and how you follow up with leads.",
               "body": [
+                {
+                  "_type": "block",
+                  "_key": "ap-p1",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "ap-l1",
+                      "href": "/websites"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "ap-s1",
+                      "text": "Sending more people to a ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "ap-s2",
+                      "text": "slow website",
+                      "marks": ["ap-l1"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "ap-s3",
+                      "text": ", or to a form nobody checks, wastes your money. So we start by looking at your website and how you follow up with leads.",
+                      "marks": []
+                    }
+                  ]
+                },
                 {
                   "_type": "block",
                   "_key": "b198",
@@ -4095,38 +4152,26 @@
                 {
                   "_type": "vitops_cards",
                   "_key": "c200",
-                  "columns": "2",
+                  "variant": "panel",
+                  "level": "3",
+                  "columns": "1",
+                  "className": "fade-in slide-up animate-view vt-chk tick-amber tick-lg",
                   "cards": [
                     {
                       "_key": "i201",
-                      "title": "How fast your website loads on a phone",
-                      "body": "We check this first."
-                    },
-                    {
-                      "_key": "i202",
-                      "title": "Where your contact forms send leads",
-                      "body": "We check this first."
-                    },
-                    {
-                      "_key": "i203",
-                      "title": "Your Google, Bing and Apple listings",
-                      "body": "We check this first."
-                    },
-                    {
-                      "_key": "i204",
-                      "title": "How you show up in search and AI tools",
-                      "body": "We check this first."
+                      "title": "What we check first",
+                      "checklist": "How fast your website loads on a phone\nWhere your contact forms send leads\nYour Google, Bing and Apple listings\nHow you show up in search and AI tools"
                     }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  ]
                 }
-              ]
+              ],
+              "anchor": "approach"
             },
             {
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h207",
-              "layout": "stack",
+              "layout": "split",
               "heading": "All your marketing numbers in one place",
               "width": "spotlight",
               "kicker": "Business health dashboard",
@@ -4139,7 +4184,8 @@
                   "href": "/dashboard",
                   "variant": "cta"
                 }
-              ]
+              ],
+              "anchor": "dash"
             },
             {
               "_type": "vt_dashboard",
@@ -4154,7 +4200,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h219",
-              "layout": "stack",
+              "layout": "split",
               "heading": "Built for ongoing marketing.",
               "width": "spotlight",
               "kicker": "Who it’s for",
@@ -4197,16 +4243,18 @@
                       "_key": "i217",
                       "label": "Automotive repair and detail shops"
                     }
-                  ]
+                  ],
+                  "className": "vt-ichips"
                 },
                 {
                   "_type": "vitops_actionLink",
                   "_key": "a218",
-                  "label": "See industries we work with",
+                  "label": "See industries we work with ›",
                   "href": "/industries",
                   "variant": "link"
                 }
-              ]
+              ],
+              "anchor": "industries"
             },
             {
               "_type": "vitops_section",
@@ -4273,7 +4321,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h232",
-              "layout": "stack",
+              "layout": "split",
               "heading": "Send us your website.",
               "width": "spotlight",
               "kicker": "Free review",
@@ -4288,10 +4336,17 @@
                   "anchor": "contact",
                   "fields": [
                     {
+                      "_key": "f227a",
+                      "label": "Your website",
+                      "name": "website_url",
+                      "type": "text",
+                      "required": false
+                    },
+                    {
                       "_key": "f227",
-                      "label": "I’m interested in",
+                      "label": "What would you like help with?",
                       "name": "interest",
-                      "type": "select",
+                      "type": "checkboxes",
                       "required": false,
                       "options": "Websites\nAds\nSEO and AI search\nBusiness profiles\nSocial media\nReviews and email campaigns\nNot sure yet"
                     },
@@ -4315,17 +4370,11 @@
                       "name": "company",
                       "type": "text",
                       "required": false
-                    },
-                    {
-                      "_key": "f231",
-                      "label": "What would you like help with?",
-                      "name": "message",
-                      "type": "textarea",
-                      "required": false
                     }
                   ]
                 }
-              ]
+              ],
+              "anchor": "talk"
             },
             {
               "_type": "vitops_section",

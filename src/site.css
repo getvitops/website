@@ -1084,63 +1084,24 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 /* The link under the heading sits in the left column: the body dissolves so its link and chips become grid
    cells of the split section. */
 @container (min-width: 48rem) {
-  #industries .section__inner,
-  #talk .section__inner {
-    grid-template-rows: auto 1fr;
+  /* Sections with text on the left and one big element on the right (a list of chips, a form, a panel): the body
+     dissolves, so its paragraphs and links stack in the left column under the heading, and the one other
+     element fills the right column. The last row is flexible so the left column stays tight under the heading. */
+  :is(#industries, #talk, #approach) .section__inner {
+    grid-template-rows: auto auto auto auto 1fr;
     row-gap: var(--space-s);
   }
-  #industries .section__body,
-  #talk .section__body {
+  :is(#industries, #talk, #approach) .section__body {
     display: contents;
   }
-  #industries .section__body > .vt-ichips,
-  #talk .section__body > .widget-area {
+  :is(#industries, #talk, #approach) .section__body > :not(p):not(a) {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1 / -1;
   }
-  #industries .section__body > a,
-  #talk .section__body > p {
+  :is(#industries, #talk, #approach) .section__body > :is(p, a) {
     grid-column: 1;
-    grid-row: 2;
     align-self: start;
   }
-}
-/* ── Spec G9: the funding banner is a full-bleed band, not a card ─────────────────────────────
-   `vitops_callout` with `vt-fund`: a tinted background and hairlines that run edge to edge (a huge
-   spread shadow and a clipped box), a round "$" on the left, text, button right. The hairlines overflow
-   the viewport by design, so the page clips horizontal overflow (no scroll container, sticky still works). */
-body {
-  overflow-x: clip;
-}
-.vt-fund {
-  --fund: var(--tone-solid, var(--color-pine-400));
-  position: relative;
-  border: 0;
-  border-radius: 0;
-  background: color-mix(in oklab, var(--fund) 7%, transparent);
-  box-shadow: 0 0 0 100vmax color-mix(in oklab, var(--fund) 7%, transparent);
-  clip-path: inset(0 -100vmax);
-  padding-block: 2.75rem;
-  padding-inline: 0;
-}
-.vt-fund::after {
-  content: '';
-  position: absolute;
-  inset: 0 -100vmax;
-  border-block: 1px solid color-mix(in oklab, var(--fund) 25%, transparent);
-  pointer-events: none;
-}
-.vt-fund::before {
-  content: '$';
-  display: grid;
-  place-items: center;
-  inline-size: 4rem;
-  block-size: 4rem;
-  border: 1px solid var(--fund);
-  border-radius: 50%;
-  color: var(--fund);
-  font-size: var(--text-xl);
-  font-weight: 600;
 }
 @container (min-width: 48rem) {
   .vt-fund:not(.callout--center) {
@@ -1426,4 +1387,53 @@ body {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: end;
   }
+}
+
+/* ── Digital marketing ─────────────────────────────────────────────────────────────────────────────── */
+/* Links in the service rows and category cards follow the pillar colour. */
+[data-pillar='marketing'] .vt-rows .link,
+[data-pillar='marketing'] .vt-cats .link {
+  color: var(--color-amber-300);
+}
+/* "Customers check you out in more than one place": six steps in a row, each with a tag under its title. */
+.steps.vt-journey .steps__text {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-amber-300) 12%, transparent);
+  color: var(--color-amber-300);
+  font-size: var(--text-xs);
+}
+#journey .section__body > p em,
+[data-pillar='marketing'] .vt-figure__text em {
+  font-style: normal;
+  color: var(--color-amber-300);
+}
+/* "What we check first": a bordered panel with large amber ticks and a rule between rows. */
+.vt-chk > .card {
+  padding: var(--space-m) var(--space-l);
+}
+.vt-chk .list--check .list__item {
+  padding-block: 0.9rem;
+}
+/* Industries link as an outline button in the pillar colour (Digital marketing, About). */
+[data-pillar='marketing'] #industries .section__body > a {
+  justify-self: start;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--color-amber-300);
+  border-radius: 0.5rem;
+  color: var(--color-amber-300);
+  text-decoration: none;
+}
+/* The dashboard section's button is amber on marketing pages. */
+[data-pillar='marketing'] #dash .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+
+/* Prose links take the pillar colour (the framework uses the pine UI accent everywhere). */
+[data-pillar='marketing'] .section__body > p a:not(.cta):not(.btn) {
+  color: var(--color-amber-300);
 }

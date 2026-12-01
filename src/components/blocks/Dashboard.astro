@@ -52,10 +52,35 @@ const itOnly: Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }> = [
     ],
   },
 ];
+// The marketing-only preview (Digital marketing page) splits its tiles into two labelled rows, as in the mock.
+const mkOnly: Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }> = [
+  {
+    id: 'mk',
+    label: 'Ads and leads',
+    tiles: [
+      { k: 'Ad spend', v: '$1,180', d: 'Budget: $1,500', state: 'muted' },
+      { k: 'Ad clicks', v: '1,310', d: '▲ 8% from last month', state: 'up' },
+      { k: 'Cost per lead', v: '$31', d: '▼ $6 from last month', state: 'up' },
+      { k: 'New leads', v: '38', d: '▲ 9 from last month', state: 'up' },
+    ],
+  },
+  {
+    id: 'mk',
+    label: 'Search, listings and social',
+    tiles: [
+      { k: 'Visits from search', v: '1,420', d: '▲ 18% from last month', state: 'up' },
+      { k: 'Calls from Google', v: '46', d: '▲ 7 from last month', state: 'up' },
+      { k: 'Google rating', v: '4.8', d: '12 new reviews', state: 'up' },
+      { k: 'Social reach', v: '6,900', d: '▲ 11% from last month', state: 'up' },
+    ],
+  },
+];
 const groups = (
   variant === 'it'
     ? itOnly
-    : [
+    : variant === 'marketing'
+      ? mkOnly
+      : [
         { id: 'mk', label: 'Marketing', tiles: marketing },
         variant !== 'marketing' && { id: 'it', label: 'Software', tiles: it },
       ].filter(Boolean)
@@ -65,7 +90,7 @@ const crossSell =
   variant === 'it'
     ? { dot: 'bg-amber-300', text: 'Also use our Digital Marketing services? Your ads, leads and sales show up in the same dashboard.', href: '/digital-marketing', label: 'Explore Digital Marketing', link: 'text-amber-300' }
     : variant === 'marketing'
-      ? { dot: 'bg-pine-400', text: 'Also use our Managed software services? Your costs, licences and security show up in the same dashboard.', href: '/managed-software', label: 'Explore Managed software', link: 'text-pine-400' }
+      ? { dot: 'bg-pine-400', text: 'Also use our Managed software services? Your software, licences and costs show up in the same dashboard.', href: '/managed-software', label: 'Explore Managed software', link: 'text-pine-400' }
       : undefined;
 const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-neutral-muted' };
 ---
@@ -105,10 +130,15 @@ const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-n
           ))
         }
         {
-          variant !== 'marketing' && (
+          variant !== 'marketing' ? (
             <p class="vt-tip">
               <strong class="text-amber-300">Worth a look</strong>
               3 software licences aren’t being used. Removing them saves $96 a month.
+            </p>
+          ) : (
+            <p class="vt-tip">
+              <strong class="text-amber-300">Worth a look</strong>
+              One of your ads brings in leads for half the usual cost. Moving more budget there could bring in more jobs.
             </p>
           )
         }
