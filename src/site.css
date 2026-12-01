@@ -1030,20 +1030,89 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 /* The link under the heading sits in the left column: the body dissolves so its link and chips become grid
    cells of the split section. */
 @container (min-width: 48rem) {
-  #industries .section__inner {
+  #industries .section__inner,
+  #talk .section__inner {
     grid-template-rows: auto 1fr;
     row-gap: var(--space-s);
   }
-  #industries .section__body {
+  #industries .section__body,
+  #talk .section__body {
     display: contents;
   }
-  #industries .section__body > .vt-ichips {
+  #industries .section__body > .vt-ichips,
+  #talk .section__body > .widget-area {
     grid-column: 2;
     grid-row: 1 / span 2;
   }
-  #industries .section__body > a {
+  #industries .section__body > a,
+  #talk .section__body > p {
     grid-column: 1;
     grid-row: 2;
     align-self: start;
   }
+}
+/* ── Spec G9: the funding banner is a full-bleed band, not a card ─────────────────────────────
+   `vitops_callout` with `vt-fund`: a tinted background and hairlines that run edge to edge (a huge
+   spread shadow and a clipped box), a round "$" on the left, text, button right. The hairlines overflow
+   the viewport by design, so the page clips horizontal overflow (no scroll container, sticky still works). */
+body {
+  overflow-x: clip;
+}
+.vt-fund {
+  --fund: var(--tone-solid, var(--color-pine-400));
+  position: relative;
+  border: 0;
+  border-radius: 0;
+  background: color-mix(in oklab, var(--fund) 7%, transparent);
+  box-shadow: 0 0 0 100vmax color-mix(in oklab, var(--fund) 7%, transparent);
+  clip-path: inset(0 -100vmax);
+  padding-block: 2.75rem;
+  padding-inline: 0;
+}
+.vt-fund::after {
+  content: '';
+  position: absolute;
+  inset: 0 -100vmax;
+  border-block: 1px solid color-mix(in oklab, var(--fund) 25%, transparent);
+  pointer-events: none;
+}
+.vt-fund::before {
+  content: '$';
+  display: grid;
+  place-items: center;
+  inline-size: 4rem;
+  block-size: 4rem;
+  border: 1px solid var(--fund);
+  border-radius: 50%;
+  color: var(--fund);
+  font-size: var(--text-xl);
+  font-weight: 600;
+}
+@container (min-width: 48rem) {
+  .vt-fund:not(.callout--center) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+}
+@media (max-width: 47.99rem) {
+  .vt-fund::before {
+    inline-size: 3rem;
+    block-size: 3rem;
+  }
+}
+
+/* ── Spec G10: the submit button fills the form in the pillar colour (amber on marketing pages) ── */
+.form-block button.cta {
+  inline-size: 100%;
+  background: var(--color-pine-400);
+  border-color: var(--color-pine-400);
+  color: #0f151e;
+}
+[data-pillar='marketing'] .form-block button.cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+}
+
+/* Spec G10: form option tags carry a hairline border, like the mockup chips. */
+.form-block .tag {
+  border: 1px solid var(--color-border-neutral-muted);
 }

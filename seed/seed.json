@@ -1113,7 +1113,7 @@
                   "tone": "brand-primary",
                   "color": "pine-400",
                   "solid": false,
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-fund"
                 }
               ],
               "width": "spotlight"
@@ -1156,6 +1156,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h64",
+              "anchor": "talk",
               "layout": "split",
               "kicker": "Talk to us",
               "heading": "Tell us what you’d like help with.",
@@ -3578,10 +3579,10 @@
                   "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify before you apply.",
                   "primaryLabel": "See funding programs",
                   "primaryHref": "/funding",
-                  "tone": "brand-secondary",
-                  "color": "amber-300",
+                  "tone": "brand-primary",
+                  "color": "pine-400",
                   "solid": false,
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-fund"
                 }
               ]
             },
@@ -4076,7 +4077,7 @@
                   "tone": "brand-secondary",
                   "color": "amber-300",
                   "solid": false,
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-fund"
                 }
               ]
             },
@@ -4457,7 +4458,7 @@
                   "solid": false,
                   "align": "center",
                   "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-fund"
                 }
               ],
               "layout": "stack",
@@ -4832,7 +4833,7 @@
                   "solid": false,
                   "align": "center",
                   "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-fund"
                 }
               ]
             },
@@ -15187,7 +15188,7 @@
                   "_key": "ff08",
                   "label": "I’m interested in",
                   "name": "interest",
-                  "type": "select",
+                  "type": "checkboxes",
                   "required": false,
                   "options": "Managed software\nMarketing\nBoth\nNot sure yet"
                 },
