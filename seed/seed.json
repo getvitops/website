@@ -7655,34 +7655,52 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp003",
+              "kicker": "Two ways people find you",
+              "heading": "Search has changed. Your website needs to work for both.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "neutral",
+                  "title": "Search engines",
+                  "meta": "Google search",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# Google search: emergency plumber ottawa\nYour Business: 24/7 emergency plumbing | yourbusiness.ca/emergency-repairs | | good | dot\nCompetitor A | competitor-a.ca | | muted | dot",
+                  "foot": "Search engines | People search on Google or Bing and pick from a list of results. Ranking higher means more visits. | note"
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "AI answers",
+                  "meta": "Asking an AI tool",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# Who should I call for an emergency plumber in Ottawa?\nFor 24/7 help in Ottawa, Your Business offers emergency repairs and has strong reviews… | | | good | dot",
+                  "foot": "AI answers | More people now ask ChatGPT or Google’s AI who to call. These tools recommend businesses they can understand and trust. | note"
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1230",
+              "_key": "rs004",
               "width": "spotlight",
-              "heading": "Search has changed. Your website needs to work for both.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1225",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1226",
-                      "title": "Search engines",
-                      "body": "People search on Google or Bing and pick from a list of results. Ranking higher means more visits."
-                    },
-                    {
-                      "_key": "i1227",
-                      "title": "AI answers",
-                      "body": "More people now ask ChatGPT or Google’s AI who to call. These tools recommend businesses they can understand and trust."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
                 {
                   "_type": "vitops_cards",
                   "_key": "c1228",
@@ -7699,78 +7717,93 @@
                       "color": "amber"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-wedo tick-amber fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Two ways people find you",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1238",
-              "width": "spotlight",
+              "_key": "vp006",
+              "kicker": "The usual way",
               "heading": "SEO shouldn’t live in your inbox.",
-              "level": "2",
-              "body": [
+              "sub": "",
+              "body": "Most agencies run SEO through endless email threads, shared spreadsheets and trackers. Drafts get lost, feedback gets missed, and it’s hard to tell what’s been done.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
                 {
-                  "_type": "block",
-                  "_key": "p1231",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1232",
-                      "text": "Most agencies run SEO through endless email threads, shared spreadsheets and trackers. Drafts get lost, feedback gets missed, and it’s hard to tell what’s been done.",
-                      "marks": []
-                    }
-                  ]
+                  "_key": "pn005",
+                  "tone": "neutral",
+                  "title": "Inbox",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "RE: RE: FW: blog draft v3_FINAL | Can you approve this by Friday? | 9:41 | muted | dot\nUpdated keyword tracker (new link) | Please use this version instead… | Tue | muted | dot\nWhich page are we working on? | Following up on last month’s email… | Mon | muted | dot\nComments attached (see doc) | Not sure if these made it in… | Oct 2 | muted | dot",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp010",
+              "kicker": "Our way",
+              "heading": "Everything happens in your client portal.",
+              "sub": "Pick topics, review pages and approve them in one place. You get an email when something needs you, and every page is saved for later.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample portal view.",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn007",
+                  "tone": "neutral",
+                  "title": "Client portal",
+                  "meta": "SEO and AI search",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Choose topics | | 3 | warn | dot\nIn review | | 1 | muted | dot\nLive pages | | | muted | dot\nArchive | | | muted | dot",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_cards",
-                  "_key": "c1233",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1234",
-                      "title": "RE: RE: FW: blog draft v3_FINAL",
-                      "body": "Can you approve this by Friday?"
-                    },
-                    {
-                      "_key": "i1235",
-                      "title": "Updated keyword tracker (new link)",
-                      "body": "Please use this version instead…"
-                    },
-                    {
-                      "_key": "i1236",
-                      "title": "Which page are we working on?",
-                      "body": "Following up on last month’s email…"
-                    },
-                    {
-                      "_key": "i1237",
-                      "title": "Comments attached (see doc)",
-                      "body": "Not sure if these made it in…"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn008",
+                  "tone": "neutral",
+                  "title": "Proposed topics for November",
+                  "meta": "Pick the pages you want us to create next.",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Water heater repair vs. replacement | Answers a common question people search for | High demand | good | tick\nEmergency plumbing in Kanata | A local page for a nearby area | Medium | muted | x\nHow to prevent frozen pipes | Seasonal tip for winter | Seasonal | good | tick",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn009",
+                  "tone": "light",
+                  "title": "Page proof: Drain cleaning",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Drain cleaning in Ottawa | | | muted\nYour comment: Can we add that we offer same-day service? | | | muted",
+                  "foot": "Next step | Approve, or request changes"
                 }
-              ],
-              "kicker": "The usual way",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1250",
+              "_key": "rs011",
               "width": "spotlight",
-              "heading": "Everything happens in your client portal.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
                   "_type": "vitops_steps",
@@ -7826,40 +7859,75 @@
                     }
                   ],
                   "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "bd1248",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "i1249",
-                      "label": "Sample portal view"
-                    }
-                  ]
                 }
-              ],
-              "kicker": "Our way",
-              "sub": "Pick topics, review pages and approve them in one place. You get an email when something needs you, and every page is saved for later.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1251",
+              "_key": "ps012",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$600 a month. A new page or blog post every month, search and AI-ready setup, and monthly reporting. Month to month, no long contract. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co013",
+                  "heading": "$600 a month",
+                  "body": "A new page or blog post every month, search and AI-ready setup, and monthly reporting. Month to month, no long contract.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p020",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk015",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk018",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp014",
+                      "text": "See your search rankings, AI mentions and leads from search in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp016",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk015"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp017",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp019",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk018"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -7881,7 +7949,7 @@
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
                   "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ctab fade-in slide-up animate-view"
                 }
               ],
               "layout": "stack",
@@ -10363,32 +10431,36 @@
                   "_type": "vitops_cards",
                   "_key": "soc62-cards6",
                   "columns": "4",
-                  "variant": "default",
+                  "variant": "panel",
                   "level": "3",
                   "tone": "",
                   "cards": [
                     {
                       "_key": "soc62-c2",
                       "title": "Instagram",
-                      "body": "Photos and short videos. Good for clinics, studios and any business with work worth showing. Feed, Reels and Stories."
+                      "body": "Photos and short videos. Good for clinics, studios and any business with work worth showing.",
+                      "tags": "Feed\nReels\nStories"
                     },
                     {
                       "_key": "soc62-c3",
                       "title": "Facebook",
-                      "body": "Your local page. Where nearby customers check your news, see your work and send a message. Page posts and Reels."
+                      "body": "Your local page. Where nearby customers check your news, see your work and send a message.",
+                      "tags": "Page posts\nReels"
                     },
                     {
                       "_key": "soc62-c4",
                       "title": "LinkedIn",
-                      "body": "Your company page. For professional services and brokerages that win work through trust and referrals."
+                      "body": "Your company page. For professional services and brokerages that win work through trust and referrals.",
+                      "tags": "Company page"
                     },
                     {
                       "_key": "soc62-c5",
                       "title": "YouTube",
-                      "body": "Videos that last. How-tos and project videos that people keep finding months after you post them. Shorts and videos."
+                      "body": "Videos that last. How-tos and project videos that people keep finding months after you post them.",
+                      "tags": "Shorts\nVideos"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -10411,202 +10483,162 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "soc62-sec15",
-              "width": "spotlight",
-              "heading": "Steady posts beat big campaigns.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "soc62-cards12",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "soc62-c10",
-                      "title": "One big push",
-                      "body": "6 posts in week 1, then 3 quiet weeks."
-                    },
-                    {
-                      "_key": "soc62-c11",
-                      "title": "Steady posting",
-                      "body": "3 posts every week, on the same days."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "soc62-bd13",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "soc62-i14",
-                      "label": "Sample month shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp003",
               "kicker": "Our approach",
+              "heading": "Steady posts beat big campaigns.",
               "sub": "A big push posts a lot for one week, then goes quiet. People forget you in the gaps. We post on set days every week. You stay in their feed.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample month shown",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "One big push",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "@cal Mon to Sun, four weeks | 28 | 1,2,3,4,5,6 | bad",
+                  "foot": "Result | 6 posts in week 1, then 3 quiet weeks. | bad"
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "Steady posting",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "@cal Mon to Sun, four weeks | 28 | 2,4,6,9,11,13,16,18,20,23,25,27 | good",
+                  "foot": "Result | 3 posts every week, on the same days. | good"
+                }
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "soc62-sec28",
-              "width": "spotlight",
-              "heading": "A month planned and posted on time.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "soc62-stp16",
-                  "layout": "row",
-                  "tone": "brand-secondary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "soc62-i17",
-                      "title": "You send the photos and videos",
-                      "text": "Upload them to your client portal from your phone. Your work, your team and your space get the most attention."
-                    },
-                    {
-                      "_key": "soc62-i18",
-                      "title": "We plan the month ahead",
-                      "text": "We write the captions, pick the hashtags and lay out a month of posts. You see every post before it goes out."
-                    },
-                    {
-                      "_key": "soc62-i19",
-                      "title": "We post when your followers are online",
-                      "text": "Your account analytics show which days and hours get the most views. We schedule for those times."
-                    },
-                    {
-                      "_key": "soc62-i20",
-                      "title": "We check what works",
-                      "text": "Each month we look at reach and clicks, then plan more of what people respond to."
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_cards",
-                  "_key": "soc62-cards25",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "soc62-c21",
-                      "title": "Before and after: kitchen backsplash",
-                      "body": "Tue Nov 3, 10 am. Instagram and Facebook. Approved."
-                    },
-                    {
-                      "_key": "soc62-c22",
-                      "title": "Tip: book spring projects in winter",
-                      "body": "Wed Nov 4, 12 pm. Facebook and LinkedIn. Approved."
-                    },
-                    {
-                      "_key": "soc62-c23",
-                      "title": "Meet Dan, our lead carpenter",
-                      "body": "Fri Nov 6, 12 pm. Instagram and Facebook. Waiting for your OK."
-                    },
-                    {
-                      "_key": "soc62-c24",
-                      "title": "A deck build in 30 seconds",
-                      "body": "Tue Nov 10, 10 am. Instagram and YouTube. Needs a video."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "soc62-bd26",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "soc62-i27",
-                      "label": "Sample client portal view"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp005",
               "kicker": "How we do it",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "soc62-sec35",
-              "width": "spotlight",
-              "heading": "Need new photos or video? We know who to call.",
-              "level": "2",
-              "body": [
+              "heading": "A month planned and posted on time.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "You send the photos and videos | Upload them to your client portal from your phone. Your work, your team and your space get the most attention.\nWe plan the month ahead | We write the captions, pick the hashtags and lay out a month of posts. You see every post before it goes out.\nWe post when your followers are online | Your account analytics show which days and hours get the most views. We schedule for those times.\nWe check what works | Each month we look at reach and clicks, then plan more of what people respond to.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "soc62-cards32",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "soc62-c29",
-                      "title": "Half-day photo shoot at your shop",
-                      "body": "Quoted."
-                    },
-                    {
-                      "_key": "soc62-c30",
-                      "title": "3 short videos, filmed and edited",
-                      "body": "Quoted."
-                    },
-                    {
-                      "_key": "soc62-c31",
-                      "title": "Graphics for a spring offer",
-                      "body": "Quoted."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "soc62-bd33",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "soc62-i34",
-                      "label": "Sample quote"
-                    }
-                  ]
+                  "_key": "pn004",
+                  "tone": "neutral",
+                  "title": "Upcoming posts",
+                  "meta": "Best time this month: Wed 12 pm",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Before and after: kitchen backsplash | Tue Nov 3, 10 am. Instagram, Facebook | Approved | good | dot\nTip: book spring projects in winter | Wed Nov 4, 12 pm. Facebook, LinkedIn | Approved | good | dot\nMeet Dan, our lead carpenter | Fri Nov 6, 12 pm. Instagram, Facebook | Waiting for your OK | warn | dot\nA deck build in 30 seconds | Tue Nov 10, 10 am. Instagram, YouTube | Needs a video | bad | dot",
+                  "foot": ""
                 }
-              ],
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp007",
               "kicker": "Creative content",
-              "sub": "Most clients send us what they already have. When you need more, our trusted creative partner can shoot photos, film short videos or design graphics. It costs extra, and we quote it before any work starts. You approve the quote before any work starts.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Need new photos or video? We know who to call.",
+              "sub": "Most clients send us what they already have. When you need more, our trusted creative partner can shoot photos, film short videos or design graphics.",
+              "body": "It costs extra, and we quote it before any work starts.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "Creative quote",
+                  "meta": "Sample business",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Half-day photo shoot at your shop | | Quoted. | muted\n3 short videos, filmed and edited | | Quoted. | muted\nGraphics for a spring offer | | Quoted. | muted",
+                  "foot": "You approve the quote before any work starts. | Approve | good"
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "soc62-sec36",
+              "_key": "ps008",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$450 a month. Regular posts on up to 3 channels. Creative content from our partner is quoted per project. Month to month, no long contract. See reach, engagement and clicks from your posts in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co009",
+                  "heading": "$450 a month",
+                  "body": "Regular posts on up to 3 channels. Creative content from our partner is quoted per project. Month to month, no long contract.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p016",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk011",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk014",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp010",
+                      "text": "See reach, engagement and clicks from your posts in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp012",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk011"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp013",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp015",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk014"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -10627,7 +10659,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -10750,27 +10782,30 @@
                   "_type": "vitops_cards",
                   "_key": "bus49-cards5",
                   "columns": "3",
-                  "variant": "default",
+                  "variant": "panel",
                   "level": "3",
                   "tone": "",
                   "cards": [
                     {
                       "_key": "bus49-c2",
                       "title": "Google Business Profile",
-                      "body": "The listing people see when they search for you or look you up on Google Maps."
+                      "body": "The listing people see when they search for you or look you up on Google Maps.",
+                      "tags": "Google Search\nGoogle Maps"
                     },
                     {
                       "_key": "bus49-c3",
                       "title": "Bing Places",
-                      "body": "Your listing on Bing search and Bing Maps."
+                      "body": "Your listing on Bing search and Bing Maps.",
+                      "tags": "Bing Search\nBing Maps"
                     },
                     {
                       "_key": "bus49-c4",
                       "title": "Apple Business Connect",
-                      "body": "How your business shows up on Apple Maps and iPhone searches."
+                      "body": "How your business shows up on Apple Maps and iPhone searches.",
+                      "tags": "Apple Maps\niPhone"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -10793,48 +10828,52 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp003",
+              "kicker": "Consistent and complete",
+              "heading": "The same details everywhere.",
+              "sub": "When your phone number or hours don’t match, customers don’t know which to trust. We make every profile match and fill in every part of it. With directory management, your directory listings match too.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Before",
+                  "meta": "",
+                  "progress": "",
+                  "cols": " | Google | Bing | Apple",
+                  "rows": "Phone | 613-555-0142 {g} | 613-555-0199 {r} | Missing {r}\nHours | 8 to 6 {g} | 9 to 5 {r} | Missing {r}\nPhotos | 12 {g} | 0 {r} | 0 {r}",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "After",
+                  "meta": "",
+                  "progress": "",
+                  "cols": " | Google | Bing | Apple",
+                  "rows": "Phone | 613-555-0142 {g} | 613-555-0142 {g} | 613-555-0142 {g}\nHours | 8 to 6 {g} | 8 to 6 {g} | 8 to 6 {g}\nPhotos | On brand {g} | On brand {g} | On brand {g}",
+                  "foot": ""
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "bus49-sec23",
+              "_key": "rs004",
               "width": "spotlight",
-              "heading": "The same details everywhere.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "bus49-cards11",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "bus49-c9",
-                      "title": "Before",
-                      "body": "",
-                      "checklist": "Phone: three different numbers, one missing\nHours: 8 to 6, 9 to 5, missing\nPhotos: 12, 0, 0"
-                    },
-                    {
-                      "_key": "bus49-c10",
-                      "title": "After",
-                      "body": "",
-                      "checklist": "Phone: the same on all three\nHours: 8 to 6 on all three\nPhotos: on brand on all three"
-                    }
-                  ],
-                  "color": "amber",
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "bus49-bd12",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "bus49-i13",
-                      "label": "Sample business shown"
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_cards",
                   "_key": "bus49-cards22",
@@ -10884,21 +10923,46 @@
                       "body": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-fields fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Consistent and complete",
-              "sub": "When your phone number or hours don’t match, customers don’t know which to trust. We make every profile match and fill in every part of it. With directory management, your directory listings match too.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp006",
+              "kicker": "Monthly posts",
+              "heading": "An active profile gets more calls.",
+              "sub": "Google looks at how relevant, close and well known your business is when deciding what to show. Complete details help it match you to the right searches.",
+              "body": "We post to your profiles every month. Regular posts keep your profile fresh and give people more reasons to call, visit or book, which helps you show up.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn005",
+                  "tone": "light",
+                  "title": "Your Business",
+                  "meta": "Posted 2 days ago",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Photo of a finished furnace install | | | muted\nCold nights are coming. Book your furnace check before the first freeze, and we’ll make sure your home stays warm all winter. | | Book now | good",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "bus49-sec29",
+              "_key": "rs007",
               "width": "spotlight",
-              "heading": "An active profile gets more calls.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
                   "_type": "vitops_badges",
@@ -10923,52 +10987,124 @@
                     }
                   ]
                 }
-              ],
-              "kicker": "Monthly posts",
-              "sub": "Google looks at how relevant, close and well known your business is when deciding what to show. Complete details help it match you to the right searches. We post to your profiles every month. Regular posts keep your profile fresh and give people more reasons to call, visit or book, which helps you show up.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "bus49-sec33",
-              "width": "spotlight",
-              "heading": "We reply to every review.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_callout",
-                  "_key": "bus49-al32-bar",
-                  "heading": "",
-                  "body": "Want more reviews coming in? That’s our Reviews and email campaigns service.",
-                  "primaryLabel": "Learn more about reviews and email campaigns",
-                  "primaryHref": "/reviews-email",
-                  "solid": false,
-                  "className": "vt-bar"
-                }
-              ],
+              "_key": "vp009",
               "kicker": "Review replies",
+              "heading": "We reply to every review.",
               "sub": "Good or bad, every review gets a thoughtful reply. It shows customers you care, and people reading your reviews notice.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn008",
+                  "tone": "light",
+                  "title": "★★★★☆  Sarah M.",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Great work on our water heater. Took a little longer than expected, but the team was friendly and cleaned up after. | | | muted",
+                  "foot": "Reply from the owner | Thanks, Sarah! Sorry about the wait, we had a parts delay that morning. We’re glad the new water heater is working well. | note"
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "bus49-sec34",
+              "_key": "st010",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$100 a month. Included in the Growth package. Setup and upkeep on Google, Bing and Apple, monthly posts and review replies. Add directory management for $100 a month. Month to month, no long contract. See calls, direction requests and new reviews in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co011",
+                  "heading": "",
+                  "body": "Want more reviews coming in? That’s our Reviews and email campaigns service.",
+                  "primaryLabel": "Learn more ›",
+                  "primaryHref": "/reviews-email",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ps012",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co013",
+                  "heading": "$100 a month",
+                  "body": "Included in the Growth package. Setup and upkeep on Google, Bing and Apple, monthly posts and review replies. Add directory management for $100 a month. Month to month, no long contract.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p020",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk015",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk018",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp014",
+                      "text": "See calls, direction requests and new reviews in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp016",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk015"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp017",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp019",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk018"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -10989,7 +11125,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -11101,61 +11237,31 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "rev92-sec9",
-              "width": "spotlight",
-              "heading": "Ask for a review when they pay.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "rev92-stp2",
-                  "layout": "row",
-                  "tone": "brand-secondary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "rev92-i3",
-                      "title": "Paid",
-                      "text": "Day 0."
-                    },
-                    {
-                      "_key": "rev92-i4",
-                      "title": "Thank-you note",
-                      "text": "With a review link."
-                    },
-                    {
-                      "_key": "rev92-i5",
-                      "title": "One reminder",
-                      "text": "Day 3, if no review."
-                    },
-                    {
-                      "_key": "rev92-i6",
-                      "title": "Review posted",
-                      "text": "On Google."
-                    }
-                  ]
-                },
-                {
-                  "_type": "block",
-                  "_key": "rev92-p7",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "rev92-s8",
-                      "text": "Sample thank-you note: “Hi Sarah, thanks for your payment of $1,240.00 for your kitchen backsplash. Your receipt is attached. How did we do? A quick Google review helps other homeowners find us.”",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp018",
               "kicker": "Our approach",
-              "sub": "The best time to ask is right after the job, while it’s fresh. We add the ask to the receipt or thank-you note your payment system already sends. It goes out after every payment. Nobody on your team has to remember to ask.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Ask for a review when they pay.",
+              "sub": "The best time to ask is right after the job, while it’s fresh. We add the ask to the receipt or thank-you note your payment system already sends.",
+              "body": "It goes out after every payment. Nobody on your team has to remember to ask.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn017",
+                  "tone": "light",
+                  "title": "Your Business",
+                  "meta": "Thanks for your payment",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Hi Sarah, thanks for your payment of $1,240.00 for your kitchen backsplash. Your receipt is attached. | | | muted\nHow did we do? A quick Google review helps other homeowners find us. | | Leave a Google review | good",
+                  "foot": "Day 0 | Paid\nDay 0 | Thank-you note\nDay 3 | One reminder"
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -11191,10 +11297,11 @@
                   "_key": "rev92-al15-bar",
                   "heading": "",
                   "body": "Want every review answered? That’s part of our Business profiles service.",
-                  "primaryLabel": "Learn more about business profiles",
+                  "primaryLabel": "Learn more ›",
                   "primaryHref": "/business-profiles",
                   "solid": false,
-                  "className": "vt-bar"
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view",
+                  "align": "start"
                 }
               ],
               "kicker": "Why reviews matter",
@@ -11203,74 +11310,135 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "rev92-sec19",
-              "width": "spotlight",
-              "heading": "Stay in touch with past clients.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_badges",
-                  "_key": "rev92-bd17",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "rev92-i18",
-                      "label": "Sample list: 214 past clients, 58 website subscribers"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp021",
               "kicker": "Newsletters",
-              "sub": "Past clients already trust you. A newsletter every quarter keeps you in mind when they need you again, or when a friend asks who to call. We write it, you approve it, and we send it from your CRM. Seasonal tips, news and offers work best. We also set up your email so newsletters land in the inbox, not spam. Gmail, Outlook and Yahoo now check that email really comes from you before they deliver it.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "rev92-sec22",
-              "width": "spotlight",
-              "heading": "Turn website visitors into subscribers.",
-              "level": "2",
-              "body": [
+              "heading": "Stay in touch with past clients.",
+              "sub": "Past clients already trust you. A newsletter every quarter keeps you in mind when they need you again, or when a friend asks who to call.",
+              "body": "We write it, you approve it, and we send it from your CRM. Seasonal tips, news and offers work best.\n\nWe also set up your email so newsletters land in the inbox, not spam. Gmail, Outlook and Yahoo now check that email really comes from you before they deliver it.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
                 {
-                  "_type": "block",
-                  "_key": "rev92-p20",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "rev92-s21",
-                      "text": "Sample form: “Get our seasonal home tips. Four short emails a year. Unsubscribe any time.” With a consent checkbox: “Yes, email me tips and offers from Your Business.”",
-                      "marks": []
-                    }
-                  ]
+                  "_key": "pn019",
+                  "tone": "neutral",
+                  "title": "Sent to, from your CRM",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Past clients | | 214 | muted\nWebsite subscribers | | 58 | muted",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn020",
+                  "tone": "light",
+                  "title": "Your Business",
+                  "meta": "Spring is coming. Is your deck ready?",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Photo of a finished deck | | | muted\nThree quick checks to do before summer, and when to call us for the rest. | Also this season: 10% off spring bookings made before April 1. | Book a spring visit | good",
+                  "foot": ""
                 }
-              ],
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp023",
               "kicker": "Grow your list",
-              "sub": "We add a sign-up form to your website and offer something worth signing up for, like seasonal tips or a short guide. Every new subscriber goes straight into your CRM, ready for the next newsletter.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Turn website visitors into subscribers.",
+              "sub": "We add a sign-up form to your website and offer something worth signing up for, like seasonal tips or a short guide.",
+              "body": "Every new subscriber goes straight into your CRM, ready for the next newsletter.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn022",
+                  "tone": "light",
+                  "title": "yourbusiness.ca/tips",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Get our seasonal home tips | Four short emails a year. Unsubscribe any time. | Sign me up | good\n✓ Yes, email me tips and offers from Your Business. | | | muted",
+                  "foot": "CRM | ✓ New contact added to your CRM | good"
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "rev92-sec23",
+              "_key": "ps024",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$200 a month. A review request after every payment, a quarterly newsletter and a website sign-up form. Review requests after every payment are included in the Growth package. Month to month, no long contract. See new reviews, your rating and newsletter results in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co025",
+                  "heading": "$200 a month",
+                  "body": "A review request after every payment, a quarterly newsletter and a website sign-up form. Review requests after every payment are included in the Growth package. Month to month, no long contract.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p032",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk027",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk030",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp026",
+                      "text": "See new reviews, your rating and newsletter results in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp028",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk027"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp029",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp031",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk030"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -11291,7 +11459,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }

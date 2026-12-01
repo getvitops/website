@@ -63,6 +63,24 @@ for (const b of (seed.blockTypes ?? []).filter((x) => existing.has(x.slug))) {
       .concat(active.fields.filter((f) => !want.some((w) => w.slug === f.slug)));
     const fields = merged.map((f) => {
       const w = want.find((x) => x.slug === f.slug);
+      // Repeater sub-fields: same rule for their select options (and new sub-fields).
+      if (f.validation?.subFields && w?.validation?.subFields) {
+        const subs = [...f.validation.subFields];
+        for (const ws of w.validation.subFields) {
+          const i = subs.findIndex((x) => x.slug === ws.slug);
+          if (i < 0) {
+            subs.push(ws);
+            changed = true;
+          } else if (ws.options && subs[i].options) {
+            const more = ws.options.filter((o) => !subs[i].options.includes(o));
+            if (more.length) {
+              subs[i] = { ...subs[i], options: [...subs[i].options, ...more] };
+              changed = true;
+            }
+          }
+        }
+        return { ...f, validation: { ...f.validation, subFields: subs } };
+      }
       const have = f.validation?.options;
       const more = w?.validation?.options?.filter((o) => have && !have.includes(o));
       if (!more?.length) return f;
