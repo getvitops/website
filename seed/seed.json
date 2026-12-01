@@ -4493,44 +4493,65 @@
                     {
                       "_key": "i902",
                       "title": "Phone",
-                      "body": "[613-518-7984](tel:+16135187984). Goes straight to a partner."
+                      "body": "[613-518-7984](tel:+16135187984)\n\nGoes straight to a partner.",
+                      "image": "/icons/ct-phone.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i903",
                       "title": "Email",
-                      "body": "[hi@vitops.ca](mailto:hi@vitops.ca). We reply the same or next business day."
+                      "body": "[hi@vitops.ca](mailto:hi@vitops.ca)\n\nWe reply the same or next business day.",
+                      "image": "/icons/ct-mail.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i904",
                       "title": "Hours",
-                      "body": "Mon to Fri, 9 to 6. Eastern time."
+                      "body": "Mon to Fri, 9 to 6\n\nEastern time.",
+                      "image": "/icons/ct-clock.svg",
+                      "imageAlt": ""
                     },
                     {
                       "_key": "i905",
                       "title": "Where we work",
-                      "body": "Ottawa, Ontario. Across Ontario and the rest of Canada remotely."
+                      "body": "Ottawa, Ontario\n\nAcross Ontario, and the rest of Canada remotely.",
+                      "image": "/icons/ct-pin.svg",
+                      "imageAlt": ""
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-ways vt-icards fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
                   "_key": "p906",
                   "style": "normal",
-                  "markDefs": [],
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "clk",
+                      "href": "https://portal.vitops.ca"
+                    }
+                  ],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "s907",
-                      "text": "Already a client? Log in to your client portal for help and support.",
+                      "_key": "cl1",
+                      "text": "Already a client? Log in to your client portal for help and support. ",
                       "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "cl2",
+                      "text": "Client portal ›",
+                      "marks": ["clk"]
                     }
                   ]
                 }
               ],
               "kicker": "Ways to reach us",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "ways"
             },
             {
               "_type": "vitops_section",
@@ -4552,7 +4573,7 @@
                       "_key": "f910",
                       "label": "I’m interested in",
                       "name": "interest",
-                      "type": "select",
+                      "type": "checkboxes",
                       "required": false,
                       "options": "Managed software\nDigital Marketing\nBoth\nNot sure yet"
                     },
@@ -4600,11 +4621,77 @@
                       "required": false
                     }
                   ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "alt-h",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "ah1",
+                      "text": "Not ready to talk yet?",
+                      "marks": ["strong"]
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "alt-1",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "m1",
+                      "href": "#form"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "a11",
+                      "text": "Pick what you’d like us to look at in the form. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "a12",
+                      "text": "Free review ›",
+                      "marks": ["m1"]
+                    }
+                  ]
+                },
+                {
+                  "_type": "block",
+                  "_key": "alt-2",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "m2",
+                      "href": "/funding"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "a21",
+                      "text": "See if your business qualifies for funding. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "a22",
+                      "text": "Funding programs ›",
+                      "marks": ["m2"]
+                    }
+                  ]
                 }
               ],
               "kicker": "Send us a note",
               "sub": "Tell us where things stand today. We’ll let you know honestly if we’re a good fit.",
-              "anchor": "form-section",
+              "anchor": "talk",
               "layout": "split",
               "stack": "rhythm"
             },
@@ -4650,30 +4737,6 @@
                 }
               ],
               "kicker": "Questions",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec925",
-              "width": "spotlight",
-              "heading": "",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_callout",
-                  "_key": "co924",
-                  "heading": "You may qualify for funding.",
-                  "body": "Ontario businesses can get up to $15,000 through DMAP to plan their technology. We’ll tell you if you’re likely to qualify before you apply.",
-                  "primaryLabel": "See funding programs",
-                  "primaryHref": "/funding",
-                  "solid": false,
-                  "align": "center",
-                  "tone": "brand-secondary",
-                  "className": "fade-in slide-up animate-view vt-fund"
-                }
-              ],
               "layout": "stack",
               "stack": "rhythm"
             }

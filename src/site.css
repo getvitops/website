@@ -2220,3 +2220,64 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-text-neutral-muted);
   border-color: #ffffff40;
 }
+
+/* ── Contact ───────────────────────────────────────────────────────────────────────────────────────── */
+/* Four ways to reach us: icon tile, mono label, the value larger, then a muted line. */
+.vt-ways > .card {
+  gap: 0.25rem;
+}
+.vt-ways > .card .card__title {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-ways > .card p {
+  white-space: pre-line;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-ways > .card p::first-line {
+  font-size: var(--text-l);
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-ways > .card p a {
+  color: inherit;
+  text-decoration: none;
+}
+/* "Already a client?" as a strip with the portal link at the end. */
+#ways .section__body > p {
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+}
+#ways .section__body > p a {
+  float: inline-end;
+  color: var(--color-pine-400);
+  font-weight: 600;
+  text-decoration: none;
+}
+/* "Not ready to talk yet?" box under the intro (left column of the contact form). */
+#talk .section__body > p:has(> strong:only-child) {
+  margin-block-start: var(--space-m);
+  font-size: var(--text-m);
+}
+#talk .section__body > p:has(a[href='#form']),
+#talk .section__body > p:has(a[href='/funding']) {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+#talk .section__body > p a[href='#form'],
+#talk .section__body > p a[href='/funding'] {
+  float: inline-end;
+  font-weight: 600;
+  text-decoration: none;
+}
