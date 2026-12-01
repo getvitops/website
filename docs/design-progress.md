@@ -57,6 +57,16 @@ Dev content is applied with `scripts/apply-seed-pages.mjs`, `apply-widget-areas.
   add-on was removed from pricing and the backup page is hidden, so this tile may claim something we no longer sell.
 - **Category cards** (Managed software): the description wraps onto a second line in a smaller font because `::first-line`
   styles only the first visual line. Needs a separate paragraph field to fix properly (upstream candidate).
-- **Step-timeline seed changes** are in `seed/seed.json` for about 28 other pages but not applied to dev, so those pages still
-  show boxed step cards on dev until their page work is done and applied.
+- **Pages not applied to dev:** the pages not listed as "on dev" in the table (Resources, the legal pages and the hidden
+  `_backup-security`) were not touched. Other pages have had their boxed step cards removed in the seed and applied.
+- **Count-up stats (G14):** the HTML already holds the final value, but the upstream `<wc-counter>` script rewrites it to the
+  start value as soon as it connects. A quick screenshot can show "0". Fixing it needs an upstream option.
+- **Footer heading links (G13)** to `/managed-software` and `/digital-marketing`: the upstream footer renders headings as text.
+  The "Digital Marketing" menu label is still capitalised on dev (no menu-item update route found).
+- **Not built:** the product-card mono label on the software category pages, the Productivity hub diagram, the Communication
+  channel tags, Growth's "Marketing / Software" group labels on Pricing, ad image placeholders on Ads, and the privacy summary
+  card, cookie table and in-text links on the legal pages.
+- **SEO** for `/website-accessibility` is in `seed/seo.json` but not written to dev (`apply-seo.mjs` rewrites every page).
+- **`pricing-update.md`:** the `_backup-security` slug rename, its noindex and the menu removal were not done by this work.
+- **Part 4 final checks:** Lighthouse mobile scores and the form submission tests were not run.
 - Dev has the Managed software form wording "Send message" (kept), not the mock's "Get my free review".

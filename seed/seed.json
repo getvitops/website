@@ -6253,7 +6253,7 @@
                   "solid": false,
                   "align": "center",
                   "tone": "warning",
-                  "className": "fade-in slide-up animate-view"
+                  "className": "fade-in slide-up animate-view vt-ctab"
                 },
                 {
                   "_type": "block",
@@ -6384,7 +6384,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "fade-in slide-up animate-view vt-ctab",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
