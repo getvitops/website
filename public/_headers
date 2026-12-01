@@ -23,3 +23,9 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   X-Frame-Options: SAMEORIGIN
+
+# Email signature logo: referenced from outside the site, keep the URL stable and cacheable for a day.
+/email-v.png
+  Cache-Control: public, max-age=86400
+/email-v.svg
+  Cache-Control: public, max-age=86400

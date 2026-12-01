@@ -50,4 +50,6 @@ public/vitops/
 
 # design mocks (local copy of the WorkDrive folder) and comparison output
 mocks/
+mockups-responsive/
 .compare/
+.compare-all/
