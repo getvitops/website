@@ -5221,7 +5221,7 @@
                     {
                       "_key": "i953",
                       "name": "Micro",
-                      "note": "For early-stage and low-tech businesses that mainly need a credible web presence",
+                      "note": "For early-stage and low-tech businesses. Best if you mainly need a credible web presence.",
                       "price": "$39",
                       "period": "/month + $200 one-time setup",
                       "features": "A one-page website, with privacy and terms pages\nHosting, security, backups and updates\nYour own domain and business email set up\nYour Google Business Profile, set up and verified\nManaged software for up to 5 licences, with 2-step login\nEmail licences are billed at the vendor’s price",
@@ -5690,7 +5690,7 @@
                     {
                       "_key": "q1002",
                       "summary": "What size of business do you work with?",
-                      "body": "Usually 5 to 150 people. Smaller teams often start with our Startup package.",
+                      "body": "Usually 5 to 150 people. Smaller teams often start with our Micro package.",
                       "open": false
                     },
                     {

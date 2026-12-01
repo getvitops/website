@@ -35,6 +35,11 @@ const legalPages = [
 const isLegal = legalPages.some(([s]) => s === slug) && !(layout && layout.length > 0);
 type TextBlock = { _type?: string; children?: Array<{ text?: string }> };
 const blockText = (b: unknown) => ((b as TextBlock).children ?? []).map((c) => c.text ?? '').join('');
+// "Last updated: 2026-11-26" reads as "Last updated: November 26, 2026" (spec Part 5).
+const longDate = (t: string) =>
+  t.replace(/(\d{4})-(\d{2})-(\d{2})/, (_m, y, mo, d) =>
+    new Date(Date.UTC(+y, +mo - 1, +d)).toLocaleDateString('en-CA', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }),
+  );
 const body = (content ?? []) as unknown[];
 const updatedBlock = isLegal ? body.find((b) => /^last updated/i.test(blockText(b))) : undefined;
 const legalBody = (updatedBlock ? body.filter((b) => b !== updatedBlock) : body) as PortableTextValue;
@@ -52,7 +57,7 @@ const legalBody = (updatedBlock ? body.filter((b) => b !== updatedBlock) : body)
               <div class="vt-legal-hero__inner rhythm spotlight">
                 <p class="font-eyebrow text-pine-400">Legal</p>
                 <h1>{title}</h1>
-                {updatedBlock && <p class="vt-legal-hero__updated">{blockText(updatedBlock)}</p>}
+                {updatedBlock && <p class="vt-legal-hero__updated">{longDate(blockText(updatedBlock))}</p>}
                 <nav class="vt-legal-hero__switch" aria-label="Legal pages">
                   {legalPages.map(([s, label]) => (
                     <a href={`/${s}`} aria-current={s === slug ? 'page' : undefined}>
