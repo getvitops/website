@@ -43,6 +43,19 @@ interface Props {
 
 const { title, description, image, entry, collection = 'pages', pageType = 'website', crumbs: givenCrumbs } = Astro.props;
 const settings = await getSiteSettings();
+// Pillar colour (spec G2): marketing pages use amber accents, everything else pine. CSS reads `data-pillar`.
+const MARKETING = new Set([
+  'digital-marketing',
+  'websites',
+  'ads',
+  'seo-ai-search',
+  'business-profiles',
+  'social-media',
+  'reviews-email',
+  'data-privacy',
+  'website-accessibility',
+]);
+const pillar = MARKETING.has(Astro.url.pathname.replace(/^\/|\/$/g, '')) ? 'marketing' : 'software';
 // getSiteSettings().title is the editable, client-facing display name (set in
 // the EmDash admin) — it wins whenever it's set. resolveOrganizationName(config)
 // is the fallback rather than a second hardcoded string, so a fresh scaffold
@@ -142,7 +155,7 @@ const pageCtx = createPublicPageContext({
     <Ads />
     <Tracking />
   </head>
-  <body class="bg-neutral-muted text-neutral">
+  <body class="bg-neutral-muted text-neutral" data-pillar={pillar}>
     <VitopsWidgetArea name="announcement" class="centered" />
     <!-- Look and nav behaviour come from `site.chrome` in vitops.json. -->
     <Masthead config={config}>

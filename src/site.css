@@ -932,3 +932,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
     border-block-start: 1px solid var(--color-border-neutral-muted);
   }
 }
+
+/* ── Spec G2: kicker labels are coloured by pillar (software pine, marketing amber); headings stay white ── */
+.section__kicker {
+  color: var(--color-pine-400);
+}
+[data-pillar='marketing'] .section__kicker {
+  color: var(--color-amber-300);
+}
