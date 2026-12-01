@@ -11680,22 +11680,22 @@
                       "_key": "crm20-c3",
                       "title": "Zoho Bigin",
                       "body": "A simple sales pipeline for small teams. A good fit if you want something light, or already use Zoho.",
-                      "checklist": "Sales pipeline\nSmall teams"
+                      "tags": "Sales pipeline\nSmall teams"
                     },
                     {
                       "_key": "crm20-c4",
                       "title": "HubSpot",
                       "body": "Contacts, deals and email in one place, with marketing tools you can add as you grow.",
-                      "checklist": "Sales pipeline\nMarketing"
+                      "tags": "Sales pipeline\nMarketing"
                     },
                     {
                       "_key": "crm20-c5",
                       "title": "Jobber",
                       "body": "Built for field service. Quotes, scheduling and invoices for trades and home services.",
-                      "checklist": "Jobs\nField teams"
+                      "tags": "Jobs\nField teams"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Three common choices",
@@ -11762,7 +11762,7 @@
                       "checklist": "HubSpot Breeze\nZoho Zia\nCopilot or Gemini, connected"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -11785,155 +11785,118 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "crm20-sec23",
-              "width": "spotlight",
+              "_key": "vp003",
+              "kicker": "Our approach",
               "heading": "A CRM nobody uses is usually a setup problem.",
-              "level": "2",
-              "body": [
+              "sub": "Many small teams already pay for a CRM. The leads still live in inboxes and spreadsheets because the CRM asks for too much and gives too little back. We fix the setup before we suggest a new one.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown.",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "crm20-cards18",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "crm20-c19",
-                      "title": "Set up for a demo",
-                      "body": "",
-                      "checklist": "New leads: sitting in three inboxes\nFields to fill: 32, most left blank\nFollow-ups: on sticky notes\nWho’s using it: the owner, sometimes"
-                    },
-                    {
-                      "_key": "crm20-c20",
-                      "title": "Set up for your team",
-                      "body": "",
-                      "checklist": "New leads: arrive in the CRM on their own\nFields to fill: 8 that matter\nFollow-ups: reminders sent automatically\nWho’s using it: the whole team, every day"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Set up for a demo",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New leads | | sitting in three inboxes | bad\nFields to fill | | 32, most left blank | bad\nFollow-ups | | on sticky notes | bad\nWho’s using it | | the owner, sometimes | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_badges",
-                  "_key": "crm20-bd21",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "crm20-i22",
-                      "label": "Sample business shown"
-                    }
-                  ]
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "Set up for your team",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New leads | | arrive in the CRM on their own | good\nFields to fill | | 8 that matter | good\nFollow-ups | | reminders sent automatically | good\nWho’s using it | | the whole team, every day | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "Our approach",
-              "sub": "Many small teams already pay for a CRM. The leads still live in inboxes and spreadsheets because the CRM asks for too much and gives too little back. We fix the setup before we suggest a new one.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp005",
+              "kicker": "Why connections matter",
+              "heading": "A lead entered once and followed to paid.",
+              "sub": "Your CRM sits between your marketing and your accounting. When it’s connected to both, you can see which ads and reviews bring in work, and nobody retypes a customer into another system.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Website form → CRM | A new lead arrives on its own. | | muted | dot\nCRM → team chat | Your team gets an alert. | | muted | dot\nDeal won → QuickBooks | The invoice is ready. | | muted | dot\nJob paid → review request | Past clients are asked for a review. | | muted | dot\nPast clients → newsletter | They stay in touch with you. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "crm20-sec33",
+              "_key": "st006",
               "width": "spotlight",
-              "heading": "A lead entered once and followed to paid.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "crm20-stp24",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "crm20-i25",
-                      "title": "Website form to CRM",
-                      "text": "A new lead arrives on its own."
-                    },
-                    {
-                      "_key": "crm20-i26",
-                      "title": "CRM to team chat",
-                      "text": "Your team gets an alert."
-                    },
-                    {
-                      "_key": "crm20-i27",
-                      "title": "Deal won to QuickBooks",
-                      "text": "The invoice is ready."
-                    },
-                    {
-                      "_key": "crm20-i28",
-                      "title": "Job paid to review request",
-                      "text": "Past clients are asked for a review."
-                    },
-                    {
-                      "_key": "crm20-i29",
-                      "title": "Past clients to newsletter",
-                      "text": "They stay in touch with you."
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "crm20-al32-bar",
+                  "_key": "co007",
                   "heading": "",
                   "body": "Your CRM also powers your newsletters and review requests.",
-                  "primaryLabel": "Reviews and email campaigns",
+                  "primaryLabel": "Reviews and email campaigns ›",
                   "primaryHref": "/reviews-email",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "Your CRM sits between your marketing and your accounting. When it’s connected to both, you can see which ads and reviews bring in work, and nobody retypes a customer into another system.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "crm20-sec38",
-              "width": "spotlight",
-              "heading": "Clean, current and checked every month.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "crm20-cards34",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "crm20-c35",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Duplicate contacts merged\nLeads from people who left reassigned\nPipeline stages still match how you sell\nAutomations and connections tested\nLicences match the people using them"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "crm20-p36",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "crm20-s37",
-                      "text": "When a salesperson leaves, their leads and deals are handed to someone else that day. No customer falls out of sight.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp009",
               "kicker": "How we look after it",
+              "heading": "Clean, current and checked every month.",
               "sub": "A CRM is only useful if people trust what’s in it. We keep duplicates out, check that automations still fire, and adjust the pipeline as your business changes.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "When a salesperson leaves, their leads and deals are handed to someone else that day. No customer falls out of sight.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn008",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Duplicate contacts merged | | | | tick\nLeads from people who left reassigned | | | | tick\nPipeline stages still match how you sell | | | | tick\nAutomations and connections tested | | | | tick\nLicences match the people using them | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -11997,7 +11960,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -12127,28 +12090,28 @@
                       "_key": "inv21-c3",
                       "title": "Ignition",
                       "body": "Proposals and engagement letters clients sign online, with payment details collected upfront. Popular with accountants and professional services.",
-                      "checklist": "Proposals\nAuto billing"
+                      "tags": "Proposals\nAuto billing"
                     },
                     {
                       "_key": "inv21-c4",
                       "title": "Zoho Invoice",
                       "body": "Estimates, invoices, online payments and reminders. A good fit if you already use Zoho.",
-                      "checklist": "Estimates\nInvoices"
+                      "tags": "Estimates\nInvoices"
                     },
                     {
                       "_key": "inv21-c5",
                       "title": "QuickBooks",
                       "body": "Estimates and invoices built into your books. Paid invoices are already in the right place.",
-                      "checklist": "Estimates\nBookkeeping"
+                      "tags": "Estimates\nBookkeeping"
                     },
                     {
                       "_key": "inv21-c6",
                       "title": "Jobber",
                       "body": "Quote, schedule and invoice each job from your phone, for trades and home services.",
-                      "checklist": "Quotes\nJobs"
+                      "tags": "Quotes\nJobs"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Four common choices",
@@ -12227,7 +12190,7 @@
                       "checklist": "Thank-you note\nGoogle review request\nNewsletter sign-up"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -12250,155 +12213,118 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "inv21-sec26",
-              "width": "spotlight",
+              "_key": "vp043",
+              "kicker": "Our approach",
               "heading": "Set up once. Every quote and invoice runs the same way.",
-              "level": "2",
-              "body": [
+              "sub": "Quote templates, taxes, payment terms and reminders are set once and never retyped. Clients sign and pay a deposit online, and paid invoices land in your books without anyone retyping them.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown.",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "inv21-cards21",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "inv21-c22",
-                      "title": "By hand",
-                      "body": "",
-                      "checklist": "Quote: Word file, printed, signed and scanned\nInvoice: made in Word, emailed as a PDF\nPayment: cheque, deposited Friday\nLate payers: chased by phone, when someone remembers\nBookkeeping: retyped at month end"
-                    },
-                    {
-                      "_key": "inv21-c23",
-                      "title": "Set up properly",
-                      "body": "",
-                      "checklist": "Quote: signed online, deposit paid\nInvoice: sent when the job is done\nPayment: paid online from the invoice\nLate payers: polite reminders sent on their own\nBookkeeping: recorded and coded automatically"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn041",
+                  "tone": "bad",
+                  "title": "By hand",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Quote | | Word file, printed, signed and scanned | bad\nInvoice | | made in Word, emailed as a PDF | bad\nPayment | | cheque, deposited Friday | bad\nLate payers | | chased by phone, when someone remembers | bad\nBookkeeping | | retyped at month end | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_badges",
-                  "_key": "inv21-bd24",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "inv21-i25",
-                      "label": "Sample business shown"
-                    }
-                  ]
+                  "_key": "pn042",
+                  "tone": "good",
+                  "title": "Set up properly",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Quote | | signed online, deposit paid | good\nInvoice | | sent when the job is done | good\nPayment | | paid online from the invoice | good\nLate payers | | polite reminders sent on their own | good\nBookkeeping | | recorded and coded automatically | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "Our approach",
-              "sub": "Quote templates, taxes, payment terms and reminders are set once and never retyped. Clients sign and pay a deposit online, and paid invoices land in your books without anyone retyping them.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp045",
+              "kicker": "Why connections matter",
+              "heading": "From signed quote to review request.",
+              "sub": "When quoting, invoicing and payments are connected, a signed quote starts the job, the payment updates your books and your CRM, and a thank-you note asks for a review. Nobody has to do any of it by hand.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn044",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Quote signed → deposit | The deposit is collected. | | muted | dot\nQuote signed → CRM or job app | The job is created. | | muted | dot\nJob done → invoice | The invoice is sent. | | muted | dot\nPayment → your books | The payment is recorded. | | muted | dot\nPayment → thank-you note | The note is sent. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "inv21-sec36",
+              "_key": "st046",
               "width": "spotlight",
-              "heading": "From signed quote to review request.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "inv21-stp27",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "inv21-i28",
-                      "title": "Quote signed to deposit",
-                      "text": "The deposit is collected."
-                    },
-                    {
-                      "_key": "inv21-i29",
-                      "title": "Quote signed to CRM or job app",
-                      "text": "The job is created."
-                    },
-                    {
-                      "_key": "inv21-i30",
-                      "title": "Job done to invoice",
-                      "text": "The invoice is sent."
-                    },
-                    {
-                      "_key": "inv21-i31",
-                      "title": "Payment to your books",
-                      "text": "The payment is recorded."
-                    },
-                    {
-                      "_key": "inv21-i32",
-                      "title": "Payment to thank-you note",
-                      "text": "The note is sent."
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "inv21-al35-bar",
+                  "_key": "co047",
                   "heading": "",
                   "body": "This is where your software and your marketing meet: the moment a client pays is the best time to ask for a review.",
-                  "primaryLabel": "Reviews and email campaigns",
+                  "primaryLabel": "Reviews and email campaigns ›",
                   "primaryHref": "/reviews-email",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "When quoting, invoicing and payments are connected, a signed quote starts the job, the payment updates your books and your CRM, and a thank-you note asks for a review. Nobody has to do any of it by hand.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "inv21-sec41",
-              "width": "spotlight",
-              "heading": "Checked every month so billing never stalls.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "inv21-cards37",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "inv21-c38",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Quote templates, taxes and terms still correct\nOnline payments tested\nReminders going out on schedule\nPaid invoices matching your books\nLicences match the people using them"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "inv21-p39",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "inv21-s40",
-                      "text": "When prices or taxes change, we update your quote and invoice templates once. Everything after that is right.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp049",
               "kicker": "How we look after it",
+              "heading": "Checked every month so billing never stalls.",
               "sub": "A broken payment link or a stopped connection can go unnoticed for weeks. We test them every month, and fix anything that’s stopped working before it costs you a payment.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "When prices or taxes change, we update your quote and invoice templates once. Everything after that is right.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn048",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Quote templates, taxes and terms still correct | | | | tick\nOnline payments tested | | | | tick\nReminders going out on schedule | | | | tick\nPaid invoices matching your books | | | | tick\nLicences match the people using them | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -12462,7 +12388,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -12592,28 +12518,28 @@
                       "_key": "hr22-c3",
                       "title": "Zoho People",
                       "body": "Records, time off and policies. A good fit if you already run Zoho.",
-                      "checklist": "Records\nTime off"
+                      "tags": "Records\nTime off"
                     },
                     {
                       "_key": "hr22-c4",
                       "title": "Rippling",
                       "body": "HR that connects to hundreds of apps. New hires get their accounts on day one.",
-                      "checklist": "Records\nApp access"
+                      "tags": "Records\nApp access"
                     },
                     {
                       "_key": "hr22-c5",
                       "title": "Collage HR",
                       "body": "Simple HR built for Canadian teams, with onboarding and time off.",
-                      "checklist": "Records\nOnboarding"
+                      "tags": "Records\nOnboarding"
                     },
                     {
                       "_key": "hr22-c6",
                       "title": "Rise People",
                       "body": "HR and payroll together, built for Canadian teams.",
-                      "checklist": "Records\nPayroll"
+                      "tags": "Records\nPayroll"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Four common choices",
@@ -12674,7 +12600,7 @@
                       "checklist": "Microsoft 365\nGoogle Workspace\nSlack and Teams\nYour CRM\nYour job app"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -12697,36 +12623,52 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp012",
+              "kicker": "Our approach",
+              "heading": "The HR record should set up the accounts instead of an email chain.",
+              "sub": "In many small teams, a new hire starts with a chain of emails: HR tells the manager, the manager tells whoever handles your software, and something gets missed. When someone leaves, their accounts stay on until someone remembers.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn010",
+                  "tone": "bad",
+                  "title": "Email chain",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New hire added in HR | | HR emails the manager | bad\nManager | | forwards it a day later | bad\nAccounts | | job app forgotten | bad\nSomeone leaves | | logins stay on for weeks | bad",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn011",
+                  "tone": "good",
+                  "title": "Connected",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New hire added in HR | | setup starts on its own | good\nAccounts | | created from their role | good\nRole change | | access updated | good\nSomeone leaves | | access removed that day | good",
+                  "foot": ""
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "hr22-sec23",
+              "_key": "rs013",
               "width": "spotlight",
-              "heading": "The HR record should set up the accounts instead of an email chain.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "hr22-cards18",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "hr22-c19",
-                      "title": "Email chain",
-                      "body": "",
-                      "checklist": "New hire added in HR: HR emails the manager\nManager: forwards it a day later\nAccounts: job app forgotten\nSomeone leaves: logins stay on for weeks"
-                    },
-                    {
-                      "_key": "hr22-c20",
-                      "title": "Connected",
-                      "body": "",
-                      "checklist": "New hire added in HR: setup starts on its own\nAccounts: created from their role\nRole change: access updated\nSomeone leaves: access removed that day"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
                 {
                   "_type": "block",
                   "_key": "hr22-p21",
@@ -12741,114 +12683,84 @@
                     }
                   ]
                 }
-              ],
-              "kicker": "Our approach",
-              "sub": "In many small teams, a new hire starts with a chain of emails: HR tells the manager, the manager tells whoever handles your software, and something gets missed. When someone leaves, their accounts stay on until someone remembers.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp015",
+              "kicker": "Why connections matter",
+              "heading": "One change in HR reaches everything.",
+              "sub": "When your HR system is connected, a start date, a role change or a last day updates every other app. Nobody has to remember the list.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn014",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New hire → email and files | Accounts are created. | | muted | dot\nNew hire → team chat | They are added. | | muted | dot\nNew hire → payroll | They are added. | | muted | dot\nRole change → folders and apps | Access is updated. | | muted | dot\nLast day → every app | Access is removed. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "hr22-sec33",
+              "_key": "st016",
               "width": "spotlight",
-              "heading": "One change in HR reaches everything.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "hr22-stp24",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "hr22-i25",
-                      "title": "New hire to email and files",
-                      "text": "Accounts are created."
-                    },
-                    {
-                      "_key": "hr22-i26",
-                      "title": "New hire to team chat",
-                      "text": "They are added."
-                    },
-                    {
-                      "_key": "hr22-i27",
-                      "title": "New hire to payroll",
-                      "text": "They are added."
-                    },
-                    {
-                      "_key": "hr22-i28",
-                      "title": "Role change to folders and apps",
-                      "text": "Access is updated."
-                    },
-                    {
-                      "_key": "hr22-i29",
-                      "title": "Last day to every app",
-                      "text": "Access is removed."
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "hr22-al32-bar",
+                  "_key": "co017",
                   "heading": "",
                   "body": "It also gives us a way to check that nobody’s access has outlived their job.",
-                  "primaryLabel": "See the full onboarding and offboarding process",
+                  "primaryLabel": "See the full onboarding and offboarding process ›",
                   "primaryHref": "/joining-and-leaving",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "When your HR system is connected, a start date, a role change or a last day updates every other app. Nobody has to remember the list.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "hr22-sec38",
-              "width": "spotlight",
-              "heading": "Private, accurate and checked every month.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "hr22-cards34",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "hr22-c35",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Every account matches someone on staff\nManagers see only their own team\nNew policies sent and signed off\nConnections to other apps tested\nLicences match the people using them"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "hr22-p36",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "hr22-s37",
-                      "text": "Each month we compare the staff list with every account. Access never outlives a job.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp019",
               "kicker": "How we look after it",
+              "heading": "Private, accurate and checked every month.",
               "sub": "Employee records hold some of your most private information. We set who can see what. Managers see their team and only a few people see pay.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "Each month we compare the staff list with every account. Access never outlives a job.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn018",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Every account matches someone on staff | | | | tick\nManagers see only their own team | | | | tick\nNew policies sent and signed off | | | | tick\nConnections to other apps tested | | | | tick\nLicences match the people using them | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -12912,7 +12824,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -13042,28 +12954,28 @@
                       "_key": "com23-c3",
                       "title": "Microsoft Teams",
                       "body": "Chat, calls and meetings, with files from OneDrive and SharePoint built in.",
-                      "checklist": "Microsoft 365"
+                      "tags": "Microsoft 365"
                     },
                     {
                       "_key": "com23-c4",
                       "title": "Google Chat and Meet",
                       "body": "Simple chat and video calls that open straight from Gmail and Calendar.",
-                      "checklist": "Google Workspace"
+                      "tags": "Google Workspace"
                     },
                     {
                       "_key": "com23-c5",
                       "title": "Zoho Cliq and Meeting",
                       "body": "Chat and meetings that link to your Zoho CRM, Books and Desk.",
-                      "checklist": "Zoho Workplace"
+                      "tags": "Zoho Workplace"
                     },
                     {
                       "_key": "com23-c6",
                       "title": "Slack",
                       "body": "Works with any suite and connects to thousands of apps. A good fit when you work with outside partners.",
-                      "checklist": "Any suite"
+                      "tags": "Any suite"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Four platforms",
@@ -13124,7 +13036,7 @@
                       "checklist": "Copilot in Teams\nGemini in Meet\nZoom AI Companion\nOtter.ai\nFireflies.ai"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -13147,150 +13059,118 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "com23-sec23",
-              "width": "spotlight",
+              "_key": "vp022",
+              "kicker": "Our approach",
               "heading": "One place to talk.",
-              "level": "2",
-              "body": [
+              "sub": "Most small teams end up with chat spread across several apps. Messages get missed, files get lost, and people who left are still in the group chat.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown.",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "com23-cards18",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "com23-c19",
-                      "title": "Spread out",
-                      "body": "",
-                      "checklist": "Teams: office staff\nWhatsApp group: field crew, plus 2 former staff\nText messages: job updates nobody else sees\nZoom: a paid account nobody remembers"
-                    },
-                    {
-                      "_key": "com23-c20",
-                      "title": "One place",
-                      "body": "",
-                      "checklist": "Teams: everyone, office and field\nChannels: one per job type or team\nMeetings: included, Zoom cancelled\nFormer staff: removed the day they leave"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn020",
+                  "tone": "bad",
+                  "title": "Spread out",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Teams | | office staff | bad\nWhatsApp group | | field crew, plus 2 former staff | bad\nText messages | | job updates nobody else sees | bad\nZoom | | a paid account nobody remembers | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_badges",
-                  "_key": "com23-bd21",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "com23-i22",
-                      "label": "Sample business shown"
-                    }
-                  ]
+                  "_key": "pn021",
+                  "tone": "good",
+                  "title": "One place",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Teams | | everyone, office and field | good\nChannels | | one per job type or team | good\nMeetings | | included, Zoom cancelled | good\nFormer staff | | removed the day they leave | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "Our approach",
-              "sub": "Most small teams end up with chat spread across several apps. Messages get missed, files get lost, and people who left are still in the group chat.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp024",
+              "kicker": "Why connections matter",
+              "heading": "The right message in the right channel.",
+              "sub": "When chat is connected to your other tools, updates arrive where your team already looks. Nobody has to forward an email or check another app.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn023",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "New website lead | From your CRM, posted to #sales. | | muted | dot\nJob marked done | From Jobber, posted to #office. | | muted | dot\nInvoice paid | From QuickBooks, posted to #office. | | muted | dot\nNew hire starts | From your HR system, posted to #team. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "com23-sec32",
+              "_key": "st025",
               "width": "spotlight",
-              "heading": "The right message in the right channel.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "com23-stp24",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "com23-i25",
-                      "title": "New website lead",
-                      "text": "From your CRM, posted to #sales."
-                    },
-                    {
-                      "_key": "com23-i26",
-                      "title": "Job marked done",
-                      "text": "From Jobber, posted to #office."
-                    },
-                    {
-                      "_key": "com23-i27",
-                      "title": "Invoice paid",
-                      "text": "From QuickBooks, posted to #office."
-                    },
-                    {
-                      "_key": "com23-i28",
-                      "title": "New hire starts",
-                      "text": "From your HR system, posted to #team."
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "com23-al31-bar",
+                  "_key": "co026",
                   "heading": "",
                   "body": "And because chat uses the same login as everything else, people who leave lose access to every channel at once.",
-                  "primaryLabel": "Connected software",
+                  "primaryLabel": "Connected software ›",
                   "primaryHref": "/connected-software",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "When chat is connected to your other tools, updates arrive where your team already looks. Nobody has to forward an email or check another app.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "com23-sec37",
-              "width": "spotlight",
-              "heading": "Tidy, private and checked every month.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "com23-cards33",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "com23-c34",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Guests from outside the company reviewed\nFormer staff removed from every channel\nOld channels archived\nMeeting recordings kept only as long as needed\nLicences match the people using them"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "com23-p35",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "com23-s36",
-                      "text": "If you use AI meeting notes, we set clear rules first, including letting people know when notes are being taken.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp028",
               "kicker": "How we look after it",
+              "heading": "Tidy, private and checked every month.",
               "sub": "Chat grows messy fast. Guests get added and forgotten, channels pile up, and recordings sit around for years. We keep it in order, and flag anything that needs your decision.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "If you use AI meeting notes, we set clear rules first, including letting people know when notes are being taken.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn027",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Guests from outside the company reviewed | | | | tick\nFormer staff removed from every channel | | | | tick\nOld channels archived | | | | tick\nMeeting recordings kept only as long as needed | | | | tick\nLicences match the people using them | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -13354,7 +13234,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -13484,22 +13364,22 @@
                       "_key": "prd24-c3",
                       "title": "Microsoft 365",
                       "body": "Outlook, Word, Excel, Teams and OneDrive. A good fit if your team lives in Word and Excel, or your clients and suppliers do.",
-                      "checklist": "Email\nFiles\nTeams\nCopilot"
+                      "tags": "Email\nFiles\nTeams\nCopilot"
                     },
                     {
                       "_key": "prd24-c4",
                       "title": "Google Workspace",
                       "body": "Gmail, Docs, Sheets, Meet and Drive. A good fit for teams that work in the browser and share files all day.",
-                      "checklist": "Email\nFiles\nMeet\nGemini"
+                      "tags": "Email\nFiles\nMeet\nGemini"
                     },
                     {
                       "_key": "prd24-c5",
                       "title": "Zoho Workplace",
                       "body": "Zoho Mail, WorkDrive, Writer and Sheet. A good fit if you already run Zoho for your CRM or books.",
-                      "checklist": "Email\nFiles\nMeeting\nZia"
+                      "tags": "Email\nFiles\nMeeting\nZia"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Three platforms",
@@ -13572,7 +13452,7 @@
                       "checklist": "Microsoft 365 Copilot\nGemini in Google Workspace\nZoho Zia\nChatGPT Business\nClaude"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -13595,179 +13475,154 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp030",
+              "kicker": "AI business tools",
+              "heading": "AI that knows your files and is set up safely.",
+              "sub": "Copilot, Gemini and Zia can summarize your email, draft documents and find files in seconds. Buying the licence is the easy part. The work is making sure it only sees what it should.",
+              "body": "We set up business plans, where your data isn’t used to train public models, and we tell you when a licence isn’t worth buying.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn029",
+                  "tone": "neutral",
+                  "title": "Before Copilot or Gemini is turned on",
+                  "meta": "",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "File sharing checked. AI only finds what each person should see | | | | tick\nBusiness plans, not personal accounts | | | | tick\nLicences only for the people who’ll use them | | | | tick\nA short how-to for the tasks it does well | | | | tick",
+                  "foot": ""
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "prd24-sec26",
+              "_key": "st031",
               "width": "spotlight",
-              "heading": "AI that knows your files and is set up safely.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "prd24-cards19",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "prd24-c20",
-                      "title": "Before AI tools are turned on, every time",
-                      "body": "",
-                      "checklist": "File sharing checked. AI only finds what each person should see\nBusiness plans, not personal accounts\nLicences only for the people who’ll use them\nA short how-to for the tasks it does well"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "prd24-p21",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "prd24-s22",
-                      "text": "We set up business plans, where your data isn’t used to train public models, and we tell you when a licence isn’t worth buying.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
                   "_type": "vitops_callout",
-                  "_key": "prd24-al25-bar",
+                  "_key": "co032",
                   "heading": "",
                   "body": "Want to see where AI could save your team time?",
-                  "primaryLabel": "AI where it helps",
+                  "primaryLabel": "AI where it helps ›",
                   "primaryHref": "/ai",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "AI business tools",
-              "sub": "Copilot, Gemini and Zia can summarize your email, draft documents and find files in seconds. Buying the licence is the easy part. The work is making sure it only sees what it should.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp034",
+              "kicker": "Why connections matter",
+              "heading": "Your suite is the centre of everything else.",
+              "sub": "Your Microsoft, Google or Zoho account is the one most other apps sign in with. When someone joins or leaves, every connected app follows it.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn033",
+                  "tone": "good",
+                  "title": "Your work account",
+                  "meta": "Connected apps",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "CRM | Signs in with your work account. | | muted | dot\nBooking app | Sends invites to your calendar. | | muted | dot\nAccounting | Links to files in your drive. | | muted | dot\nE-signatures | Files signed contracts automatically. | | muted | dot\nHR system | Adds and removes people. | | muted | dot\nAI tools | Read only what each person can see. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "prd24-sec37",
+              "_key": "st035",
               "width": "spotlight",
-              "heading": "Your suite is the centre of everything else.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "prd24-cards27",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "prd24-c28",
-                      "title": "CRM",
-                      "body": "Signs in with your work account."
-                    },
-                    {
-                      "_key": "prd24-c29",
-                      "title": "Booking app",
-                      "body": "Sends invites to your calendar."
-                    },
-                    {
-                      "_key": "prd24-c30",
-                      "title": "Accounting",
-                      "body": "Links to files in your drive."
-                    },
-                    {
-                      "_key": "prd24-c31",
-                      "title": "E-signatures",
-                      "body": "Files signed contracts automatically."
-                    },
-                    {
-                      "_key": "prd24-c32",
-                      "title": "HR system",
-                      "body": "Adds and removes people."
-                    },
-                    {
-                      "_key": "prd24-c33",
-                      "title": "AI tools",
-                      "body": "Read only what each person can see."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
                   "_type": "vitops_callout",
-                  "_key": "prd24-al36-bar",
+                  "_key": "co036",
                   "heading": "",
                   "body": "See how we connect the rest of your tools.",
-                  "primaryLabel": "Connected software",
+                  "primaryLabel": "Connected software ›",
                   "primaryHref": "/connected-software",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "Your Microsoft, Google or Zoho account is the one most other apps sign in with. When someone joins or leaves, every connected app follows it.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp038",
+              "kicker": "How we look after it",
+              "heading": "Checked every month.",
+              "sub": "Productivity suites change often. New features arrive, prices move, and sharing settings drift as people come and go. We keep an eye on all of it. You don’t have to.",
+              "body": "You see the results in your monthly report, and we flag anything that needs your decision.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn037",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Licences match the people using them | | | | tick\nFiles shared outside the company reviewed | | | | tick\n2-step login on every account | | | | tick\nUseful new features turned on | | | | tick\nRenewals and price changes flagged | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "prd24-sec45",
+              "_key": "st039",
               "width": "spotlight",
-              "heading": "Checked every month.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "prd24-cards38",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "prd24-c39",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Licences match the people using them\nFiles shared outside the company reviewed\n2-step login on every account\nUseful new features turned on\nRenewals and price changes flagged"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "prd24-p40",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "prd24-s41",
-                      "text": "You see the results in your monthly report, and we flag anything that needs your decision.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
                   "_type": "vitops_callout",
-                  "_key": "prd24-al44-bar",
+                  "_key": "co040",
                   "heading": "",
                   "body": "Paying for seats nobody uses? See how we keep costs down.",
-                  "primaryLabel": "Licences and cost control",
+                  "primaryLabel": "Licences and cost control ›",
                   "primaryHref": "/licences-cost-control",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "How we look after it",
-              "sub": "Productivity suites change often. New features arrive, prices move, and sharing settings drift as people come and go. We keep an eye on all of it. You don’t have to.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -13831,7 +13686,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -13961,28 +13816,28 @@
                       "_key": "bkp25-c3",
                       "title": "QuickBooks",
                       "body": "The books most Canadian accountants know best, with bank feeds and invoicing built in.",
-                      "checklist": "Bookkeeping\nBooks\nBank feeds"
+                      "tags": "Bookkeeping\nBooks\nBank feeds"
                     },
                     {
                       "_key": "bkp25-c4",
                       "title": "Zoho Books",
                       "body": "Books that connect directly to your Zoho CRM, invoicing and HR.",
-                      "checklist": "Bookkeeping\nBooks\nZoho"
+                      "tags": "Bookkeeping\nBooks\nZoho"
                     },
                     {
                       "_key": "bkp25-c5",
                       "title": "Payworks",
                       "body": "Canadian payroll with remittances, T4s and time off handled in one place.",
-                      "checklist": "Payroll\nCanadian"
+                      "tags": "Payroll\nCanadian"
                     },
                     {
                       "_key": "bkp25-c6",
                       "title": "ADP",
                       "body": "Payroll that grows with you, from a few staff to a few hundred.",
-                      "checklist": "Payroll\nGrowing teams"
+                      "tags": "Payroll\nGrowing teams"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Four common choices",
@@ -14049,7 +13904,7 @@
                       "checklist": "Intuit Assist\nZoho Zia\nDext receipt reading"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -14072,36 +13927,52 @@
               "stack": "rhythm"
             },
             {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp052",
+              "kicker": "The problem",
+              "heading": "Someone fixes disagreeing systems by hand.",
+              "sub": "Payroll thinks she’s part-time, the HR system thinks she’s full-time, and the bank feed stopped syncing in March. Connected software prevents this. Disconnected software creates the clean-up nobody has time for.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn050",
+                  "tone": "bad",
+                  "title": "Disconnected",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Payroll | | says part-time | bad\nHR system | | says full-time | bad\nBank feed | | stopped syncing in March | bad\nReceipts | | in a shoebox until tax time | bad",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn051",
+                  "tone": "good",
+                  "title": "Connected",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Payroll | | follows the HR record | good\nHR system | | one source of truth | good\nBank feed | | checked every month | good\nReceipts | | photographed, read and filed | good",
+                  "foot": ""
+                }
+              ]
+            },
+            {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "bkp25-sec25",
+              "_key": "rs053",
               "width": "spotlight",
-              "heading": "Someone fixes disagreeing systems by hand.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "bkp25-cards19",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "bkp25-c20",
-                      "title": "Disconnected",
-                      "body": "",
-                      "checklist": "Payroll: says part-time\nHR system: says full-time\nBank feed: stopped syncing in March\nReceipts: in a shoebox until tax time"
-                    },
-                    {
-                      "_key": "bkp25-c21",
-                      "title": "Connected",
-                      "body": "",
-                      "checklist": "Payroll: follows the HR record\nHR system: one source of truth\nBank feed: checked every month\nReceipts: photographed, read and filed"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
                 {
                   "_type": "vitops_stats",
                   "_key": "bkp25-st22",
@@ -14127,69 +13998,57 @@
                   ],
                   "className": "fade-in slide-up animate-view vt-stats-pine"
                 }
-              ],
-              "kicker": "The problem",
-              "sub": "Payroll thinks she’s part-time, the HR system thinks she’s full-time, and the bank feed stopped syncing in March. Connected software prevents this. Disconnected software creates the clean-up nobody has time for.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp055",
+              "kicker": "Why connections matter",
+              "heading": "Everything lands in your books on its own.",
+              "sub": "When your invoicing, payroll, bank and receipts all feed your books, your accountant spends time on advice instead of data entry.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn054",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Paid invoice → your books | Recorded. | | muted | dot\nBank account → your books | Synced daily. | | muted | dot\nReceipt photo → your books | Filed. | | muted | dot\nPayroll run → your books | Posted. | | muted | dot\nHR change → payroll | Updated. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "bkp25-sec35",
+              "_key": "st056",
               "width": "spotlight",
-              "heading": "Everything lands in your books on its own.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
-                  "_type": "vitops_steps",
-                  "_key": "bkp25-stp26",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "bkp25-i27",
-                      "title": "Paid invoice to your books",
-                      "text": "Recorded."
-                    },
-                    {
-                      "_key": "bkp25-i28",
-                      "title": "Bank account to your books",
-                      "text": "Synced daily."
-                    },
-                    {
-                      "_key": "bkp25-i29",
-                      "title": "Receipt photo to your books",
-                      "text": "Filed."
-                    },
-                    {
-                      "_key": "bkp25-i30",
-                      "title": "Payroll run to your books",
-                      "text": "Posted."
-                    },
-                    {
-                      "_key": "bkp25-i31",
-                      "title": "HR change to payroll",
-                      "text": "Updated."
-                    }
-                  ]
-                },
-                {
                   "_type": "vitops_callout",
-                  "_key": "bkp25-al34-bar",
+                  "_key": "co057",
                   "heading": "",
                   "body": "And when someone joins or leaves in your HR system, payroll follows it.",
-                  "primaryLabel": "Quotes, invoicing and payments",
+                  "primaryLabel": "Quotes, invoicing and payments ›",
                   "primaryHref": "/software-invoicing",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "When your invoicing, payroll, bank and receipts all feed your books, your accountant spends time on advice instead of data entry.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -14220,7 +14079,7 @@
                       "checklist": "Code transactions and reconcile accounts\nFile taxes and returns\nSubmit and approve every payroll run\nStay the employer of record"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-nots tick-outline fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -14243,49 +14102,31 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "bkp25-sec46",
-              "width": "spotlight",
-              "heading": "Checked every month before your accountant needs it.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "bkp25-cards42",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "bkp25-c43",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Bank feeds connected and syncing\nInvoicing and payroll posting correctly\nPayroll matches the HR record\nAccess checked, including your accountant’s\nPlan and licences match what you use"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "bkp25-p44",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "bkp25-s45",
-                      "text": "We also keep access tidy: your accountant has what they need, and people who leave lose access the same day.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp059",
               "kicker": "How we look after it",
+              "heading": "Checked every month before your accountant needs it.",
               "sub": "A bank feed that quietly stops syncing can leave months of gaps. We check every connection monthly. Your accountant isn’t the one who finds the problem at year end.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "We also keep access tidy: your accountant has what they need, and people who leave lose access the same day.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn058",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Bank feeds connected and syncing | | | | tick\nInvoicing and payroll posting correctly | | | | tick\nPayroll matches the HR record | | | | tick\nAccess checked, including your accountant’s | | | | tick\nPlan and licences match what you use | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -14349,7 +14190,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -14479,28 +14320,28 @@
                       "_key": "job26-c3",
                       "title": "Jobber",
                       "body": "Scheduling, dispatch, job notes and photos for trades and home services.",
-                      "checklist": "Field service\nJobs\nCrews"
+                      "tags": "Field service\nJobs\nCrews"
                     },
                     {
                       "_key": "job26-c4",
                       "title": "Zoho FSM",
                       "body": "Field jobs and dispatch that link to your Zoho CRM and Books.",
-                      "checklist": "Field service\nJobs\nZoho"
+                      "tags": "Field service\nJobs\nZoho"
                     },
                     {
                       "_key": "job26-c5",
                       "title": "Zoho Projects",
                       "body": "Tasks, timelines and timesheets for office teams and professional services.",
-                      "checklist": "Projects\nTime"
+                      "tags": "Projects\nTime"
                     },
                     {
                       "_key": "job26-c6",
                       "title": "monday.com",
                       "body": "Flexible boards for teams that want to see every project at a glance.",
-                      "checklist": "Projects\nBoards"
+                      "tags": "Projects\nBoards"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-plats fade-in slide-up animate-view"
                 }
               ],
               "kicker": "Two kinds of work",
@@ -14567,7 +14408,7 @@
                       "checklist": "Quotes and invoices\nBookkeeping\nPayroll hours\nYour CRM"
                     }
                   ],
-                  "className": "fade-in slide-up animate-view vt-tools"
+                  "className": "vt-tools fade-in slide-up animate-view"
                 },
                 {
                   "_type": "block",
@@ -14590,155 +14431,118 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "job26-sec24",
-              "width": "spotlight",
+              "_key": "vp062",
+              "kicker": "Our approach",
               "heading": "Promised and done in the same place.",
-              "level": "2",
-              "body": [
+              "sub": "When jobs live on a whiteboard, in texts and on paper job sheets, things get missed and invoices go out late. One system for the whole job means everyone sees the same thing, and nothing gets typed twice.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown.",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "job26-cards19",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "job26-c20",
-                      "title": "Whiteboard and texts",
-                      "body": "",
-                      "checklist": "Schedule: on the office whiteboard\nCrew: gets job details by text\nJob notes: on paper, sometimes lost\nInvoice: typed up days later from notes"
-                    },
-                    {
-                      "_key": "job26-c21",
-                      "title": "One system",
-                      "body": "",
-                      "checklist": "Schedule: everyone sees the same calendar\nCrew: job details on their phone\nJob notes: photos and notes on the job\nInvoice: created when the job is done"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn060",
+                  "tone": "bad",
+                  "title": "Whiteboard and texts",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Schedule | | on the office whiteboard | bad\nCrew | | gets job details by text | bad\nJob notes | | on paper, sometimes lost | bad\nInvoice | | typed up days later from notes | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_badges",
-                  "_key": "job26-bd22",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "job26-i23",
-                      "label": "Sample business shown"
-                    }
-                  ]
+                  "_key": "pn061",
+                  "tone": "good",
+                  "title": "One system",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Schedule | | everyone sees the same calendar | good\nCrew | | job details on their phone | good\nJob notes | | photos and notes on the job | good\nInvoice | | created when the job is done | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "Our approach",
-              "sub": "When jobs live on a whiteboard, in texts and on paper job sheets, things get missed and invoices go out late. One system for the whole job means everyone sees the same thing, and nothing gets typed twice.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
+            },
+            {
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp064",
+              "kicker": "Why connections matter",
+              "heading": "From signed quote to paid job.",
+              "sub": "The value is in the connections. A signed quote should create the job, a finished job should create the invoice, and logged hours should reach payroll and billing without anyone retyping them.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn063",
+                  "tone": "good",
+                  "title": "One change, start to finish",
+                  "meta": "● Connected",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Quote signed → job | The job is created. | | muted | dot\nJob scheduled → crew’s phone | The details are sent. | | muted | dot\nHours logged → payroll | The hours are added. | | muted | dot\nJob done → invoice | The invoice is created. | | muted | dot\nJob paid → review request | The request is sent. | | muted | dot",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "job26-sec34",
+              "_key": "st065",
               "width": "spotlight",
-              "heading": "From signed quote to paid job.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "job26-stp25",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "job26-i26",
-                      "title": "Quote signed to job",
-                      "text": "The job is created."
-                    },
-                    {
-                      "_key": "job26-i27",
-                      "title": "Job scheduled to crew’s phone",
-                      "text": "The details are sent."
-                    },
-                    {
-                      "_key": "job26-i28",
-                      "title": "Hours logged to payroll",
-                      "text": "The hours are added."
-                    },
-                    {
-                      "_key": "job26-i29",
-                      "title": "Job done to invoice",
-                      "text": "The invoice is created."
-                    },
-                    {
-                      "_key": "job26-i30",
-                      "title": "Job paid to review request",
-                      "text": "The request is sent."
-                    }
-                  ]
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "job26-al33-bar",
+                  "_key": "co066",
                   "heading": "",
                   "body": "See how quotes, invoices and payments connect to your jobs.",
-                  "primaryLabel": "Quotes, invoicing and payments",
+                  "primaryLabel": "Quotes, invoicing and payments ›",
                   "primaryHref": "/software-invoicing",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Why connections matter",
-              "sub": "The value is in the connections. A signed quote should create the job, a finished job should create the invoice, and logged hours should reach payroll and billing without anyone retyping them.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "cta_label": "",
+              "cta_href": "",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "job26-sec39",
-              "width": "spotlight",
-              "heading": "Ready for busy and quiet seasons.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "job26-cards35",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "job26-c36",
-                      "title": "Monthly check, October 2026",
-                      "body": "",
-                      "checklist": "Crew accounts match who’s working this season\nJob and project templates still current\nConnections to invoicing and payroll tested\nAccess removed for anyone who left\nLicences match the people using them"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "job26-p37",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "job26-s38",
-                      "text": "Each month we test that finished jobs still turn into invoices. Nothing slips through between the field and the office.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp068",
               "kicker": "How we look after it",
+              "heading": "Ready for busy and quiet seasons.",
               "sub": "Crews change through the year. We add seasonal staff quickly, remove them when the season ends, and make sure you only pay for licences while people are working.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "Each month we test that finished jobs still turn into invoices. Nothing slips through between the field and the office.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn067",
+                  "tone": "neutral",
+                  "title": "Monthly check",
+                  "meta": "October 2026",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Crew accounts match who’s working this season | | | | tick\nJob and project templates still current | | | | tick\nConnections to invoicing and payroll tested | | | | tick\nAccess removed for anyone who left | | | | tick\nLicences match the people using them | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -14802,7 +14606,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }

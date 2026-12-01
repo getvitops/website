@@ -3210,3 +3210,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-size: var(--text-s);
   font-weight: 500;
 }
+/* Software category pages: the AI row in the tools list is highlighted in green. */
+.vt-tools > .card:last-child {
+  border-color: var(--color-pine-400);
+}
