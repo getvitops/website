@@ -46,6 +46,8 @@ Dev content is applied with `scripts/apply-seed-pages.mjs`, `apply-widget-areas.
 
 ## Block types added
 
+- `vt_panel`: a section with text on one side and a panel on the other (checklist, before/after pair, table, request timeline, recommendation card). All content is editable text; row syntax is in the field labels and `Panel.astro`.
+
 - `vt_figure`: a whole section with a code-owned illustration chosen by `kind` (`flows`, `hub`, `flowd`, `portal`, `inds`). Top-level only: site-local
   blocks do not resolve inside a `vitops_section` body. Add new kinds in `src/components/blocks/Figure.astro`.
 

@@ -10,6 +10,7 @@ import Dashboard from './blocks/Dashboard.astro';
 import Estimate from './blocks/Estimate.astro';
 import Figure from './blocks/Figure.astro';
 import Hero from './blocks/Hero.astro';
+import Panel from './blocks/Panel.astro';
 
 interface Props {
   value: unknown[];
@@ -22,6 +23,7 @@ const components = defineBlockComponents<any>({
   vt_dashboard: Dashboard,
   vt_estimate: Estimate,
   vt_figure: Figure,
+  vt_panel: Panel,
 });
 ---
 

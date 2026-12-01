@@ -1,0 +1,185 @@
+---
+import type { BV } from './types';
+// A whole page section: text on one side and a "panel" on the other (a checklist, a before/after pair, a table, a
+// request timeline, a recommendation card...). Used by the Managed software detail pages for the mock-ups in the
+// design. Everything is editable text, so no copy lives in code. Top-level only: site-local blocks do not resolve
+// inside a `vitops_section` body. See UPSTREAM.md items 8, 11 and 12.
+//
+// Panel rows, one per line, parts separated by `|`:
+//   label | detail | tag | tone | mark | value   tone: good, warn, bad, muted      mark: tick, dot, num, date, big, x, tag. 6th part: a price on the right, or the date badge with mark date
+//   # Group heading                           a small mono label row
+//   ~ chip | chip | chip                      a row of outlined chips
+// Table panels (cols set): each row line is the cells, `|` between them; add {g} {a} or {r} after a cell for a
+// green, amber or red cell. Footer lines: `Label | value | tone`, shown side by side.
+import type { BlockComponentProps } from 'emdash/ui';
+
+interface PanelValue {
+  tone?: string;
+  title?: string;
+  meta?: string;
+  progress?: string;
+  cols?: string;
+  rows?: string;
+  foot?: string;
+}
+interface Value {
+  kicker?: string;
+  heading?: string;
+  sub?: string;
+  body?: string;
+  stats?: string;
+  items?: string;
+  caption?: string;
+  layout?: string;
+  panels?: PanelValue[];
+}
+type Props = BlockComponentProps<BV<Value>>;
+const { value } = Astro.props;
+const layout = value.layout ?? 'text-left';
+const pair = layout === 'pair';
+const accent = (text = '') => text.split(/\*([^*]+)\*/).map((part, i) => ({ part, em: i % 2 === 1 }));
+const paragraphs = (value.body ?? '').split(/\n\s*\n/).filter(Boolean);
+const lines = (t = '') => t.split('\n').map((l) => l.trim()).filter(Boolean);
+const cut = (l: string) => l.split('|').map((c) => c.trim());
+const stats = lines(value.stats).map((l) => cut(l));
+const items = lines(value.items).map((l) => cut(l));
+const panels = value.panels ?? [];
+const toneOf = (t = '') => (['good', 'warn', 'bad', 'muted'].includes(t) ? t : 'muted');
+const cell = (c: string) => {
+  const m = c.match(/^(.*?)\s*\{([gar])\}$/);
+  return m ? { text: m[1], tone: { g: 'good', a: 'warn', r: 'bad' }[m[2] as 'g' | 'a' | 'r'] } : { text: c, tone: '' };
+};
+---
+
+<section class:list={['section region vt-panel-section', `vt-panel-section--${layout}`]}>
+  <div class="centered">
+    <div class="section__inner spotlight">
+      <header class="section__head">
+        {value.kicker && <p class="section__kicker font-eyebrow">{value.kicker}</p>}
+        {value.heading && <h2 class="section__title font-title">{value.heading}</h2>}
+        {value.sub && <p class="section__sub font-lead">{value.sub}</p>}
+        {
+          !pair &&
+            paragraphs.map((p) => (
+              <p class="vt-figure__text">{accent(p).map(({ part, em }) => (em ? <em>{part}</em> : part))}</p>
+            ))
+        }
+        {
+          !pair && items.length > 0 && (
+            <ul class="vt-pitems" role="list">
+              {items.map(([t, d]) => (
+                <li>
+                  <b>{t}</b>
+                  <span>{d}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        {
+          !pair && stats.length > 0 && (
+            <ul class="vt-pstats" role="list">
+              {stats.map(([n, t, c]) => (
+                <li>
+                  <b>{n}</b>
+                  <span>
+                    {t}
+                    {c && <cite>{c}</cite>}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </header>
+      <div class="vt-panels" style={`--vt-panels:${Math.max(1, panels.length)}`}>
+        {
+          panels.map((p) => (
+            <figure class={`vt-panel vt-panel--${toneOf(p.tone)}`}>
+              {(p.title || p.meta) && (
+                <figcaption class="vt-panel__bar">
+                  <b>{p.title}</b>
+                  {p.meta && <span>{p.meta}</span>}
+                </figcaption>
+              )}
+              {p.progress && (
+                <div class="vt-panel__progress" aria-hidden="true">
+                  <i style={`inline-size:${Number(p.progress) || 0}%`} />
+                </div>
+              )}
+              {p.cols ? (
+                <div class="vt-panel__scroll">
+                  <table class="vt-panel__table">
+                    <thead>
+                      <tr>{cut(p.cols).map((c) => <th scope="col">{c}</th>)}</tr>
+                    </thead>
+                    <tbody>
+                      {lines(p.rows).map((l, ri) => (
+                        <tr class={ri === 0 && p.title?.toLowerCase().includes('shortlist') ? 'is-top' : ''}>
+                          {cut(l).map((c) => {
+                            const x = cell(c);
+                            return <td class={x.tone && `is-${x.tone}`}>{x.text}</td>;
+                          })}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : (
+                <ul class="vt-panel__rows" role="list">
+                  {lines(p.rows).map((l) => {
+                    if (l.startsWith('#')) return <li class="vt-panel__group">{l.replace(/^#\s*/, '')}</li>;
+                    if (l.startsWith('~'))
+                      return (
+                        <li class="vt-panel__chips">
+                          {cut(l.replace(/^~\s*/, '')).map((c) => <span>{c}</span>)}
+                        </li>
+                      );
+                    const [label, detail, tag, tone, mark, val] = cut(l);
+                    return (
+                      <li class:list={['vt-panel__row', mark && `has-${mark}`, `is-${toneOf(tone)}`]}>
+                        {mark === 'tag' && tag && <span class="vt-panel__tag vt-panel__tag--lead">{tag}</span>}
+                        {mark && mark !== 'big' && mark !== 'tag' && (
+                          <i class="vt-panel__mark" aria-hidden="true">
+                            {mark === 'tick' ? '✓' : mark === 'x' ? '×' : mark === 'num' || mark === 'date' ? val : ''}
+                          </i>
+                        )}
+                        {mark === 'big' ? (
+                          <>
+                            <b class="vt-panel__big">{label}</b>
+                            <span>{detail}</span>
+                          </>
+                        ) : (
+                          <span class="vt-panel__text">
+                            <b>{label}</b>
+                            {detail && <em>{detail}</em>}
+                          </span>
+                        )}
+                        {tag && mark !== 'tag' && <span class="vt-panel__tag">{tag}</span>}
+                        {val && mark !== 'date' && mark !== 'num' && <strong class="vt-panel__val">{val}</strong>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+              {p.foot && (
+                <div class="vt-panel__foot">
+                  {lines(p.foot).map((l) => {
+                    const [k, v, t] = cut(l);
+                    return (
+                      <p>
+                        <span>{k}</span>
+                        <b class={`is-${t === 'note' ? 'note' : toneOf(t)}`}>{v}</b>
+                      </p>
+                    );
+                  })}
+                </div>
+              )}
+            </figure>
+          ))
+        }
+      </div>
+      {value.caption && <p class="font-caption text-neutral-muted vt-figure__cap">{value.caption}</p>}
+    </div>
+  </div>
+</section>

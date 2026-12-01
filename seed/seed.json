@@ -435,6 +435,110 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "vt_panel",
+      "label": "Text and panel",
+      "description": "A page section with text on one side and a panel (checklist, before/after pair, table, timeline, recommendation) on the other. Everything is editable text.",
+      "category": "Illustration",
+      "currentVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "fields": [
+            {
+              "slug": "kicker",
+              "label": "Kicker (small line above the heading)",
+              "type": "string"
+            },
+            {
+              "slug": "heading",
+              "label": "Heading",
+              "type": "string"
+            },
+            {
+              "slug": "sub",
+              "label": "Lead-in text under the heading",
+              "type": "text"
+            },
+            {
+              "slug": "body",
+              "label": "Text beside the panel (blank line between paragraphs; *word* = accent colour)",
+              "type": "text"
+            },
+            {
+              "slug": "stats",
+              "label": "Stat cards, one per line: 46% | what it means | source (optional)",
+              "type": "text"
+            },
+            {
+              "slug": "items",
+              "label": "Short items with a left rule, one per line: Title | text",
+              "type": "text"
+            },
+            {
+              "slug": "caption",
+              "label": "Caption under the panels",
+              "type": "text"
+            },
+            {
+              "slug": "layout",
+              "label": "Layout",
+              "type": "select",
+              "defaultValue": "text-left",
+              "validation": {
+                "options": ["text-left", "text-right", "pair"]
+              }
+            },
+            {
+              "slug": "panels",
+              "label": "Panels",
+              "type": "repeater",
+              "validation": {
+                "subFields": [
+                  {
+                    "slug": "tone",
+                    "type": "select",
+                    "label": "Tone (header colour)",
+                    "options": ["neutral", "good", "bad", "warn"]
+                  },
+                  {
+                    "slug": "title",
+                    "type": "string",
+                    "label": "Panel title"
+                  },
+                  {
+                    "slug": "meta",
+                    "type": "string",
+                    "label": "Panel title, right side"
+                  },
+                  {
+                    "slug": "progress",
+                    "type": "string",
+                    "label": "Progress bar, percent (blank for none)"
+                  },
+                  {
+                    "slug": "cols",
+                    "type": "string",
+                    "label": "Table columns, | between (blank for a list panel)"
+                  },
+                  {
+                    "slug": "rows",
+                    "type": "text",
+                    "label": "Rows, one per line: label | detail | tag | tone | mark | value. # heading, ~ chips. Table: cells with |, {g} {a} {r} for colour"
+                  },
+                  {
+                    "slug": "foot",
+                    "type": "text",
+                    "label": "Footer lines: label | value | tone"
+                  }
+                ],
+                "maxItems": 3
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "collections": [
@@ -467,7 +571,8 @@
               "vt_compare",
               "vt_dashboard",
               "vt_estimate",
-              "vt_figure"
+              "vt_figure",
+              "vt_panel"
             ],
             "minItems": 0,
             "maxItems": 40
@@ -5662,274 +5767,204 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1017",
-              "width": "spotlight",
-              "heading": "One setup for every role.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "block",
-                  "_key": "p1009",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1010",
-                      "text": "When HR or a busy manager creates accounts without a technical background, each person ends up set up a little differently. Some get too much access, some too little. We build a standard setup for each role. Everyone gets the same thing with the right permissions.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1011",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1012",
-                      "title": "Front desk",
-                      "body": "Email, calendar, booking app. Sees: schedule, customers."
-                    },
-                    {
-                      "_key": "i1013",
-                      "title": "Technician",
-                      "body": "Email, field app on phone. Sees: their jobs only."
-                    },
-                    {
-                      "_key": "i1014",
-                      "title": "Manager",
-                      "body": "Email, booking app, QuickBooks. Sees: everything but payroll."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "bd1015",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "i1016",
-                      "label": "Sample roles shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp003",
               "kicker": "Our approach",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec1025",
-              "width": "spotlight",
-              "heading": "Ready on day one.",
-              "level": "2",
-              "body": [
+              "heading": "One setup for every role.",
+              "sub": "When HR or a busy manager creates accounts without a technical background, each person ends up set up a little differently. Some get too much access, some too little. We build a standard setup for each role. Everyone gets the same thing with the right permissions.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample roles shown",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_steps",
-                  "_key": "stp1018",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "i1019",
-                      "title": "We start when you hire",
-                      "text": "You tell us, or your HR system does. Either way, we take it from there."
-                    },
-                    {
-                      "_key": "i1020",
-                      "title": "Accounts come from the role",
-                      "text": "Every account, licence and folder comes from the role’s setup. Nothing is guessed or forgotten."
-                    },
-                    {
-                      "_key": "i1021",
-                      "title": "2-step login from the first day",
-                      "text": "Every account is protected before the new hire logs in for the first time."
-                    },
-                    {
-                      "_key": "i1022",
-                      "title": "A simple welcome",
-                      "text": "They get a short note on how to log in. Their first morning starts with work."
-                    }
-                  ]
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Set up by whoever has time",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Alex, technician | | No shared calendar | bad\nSam, technician | | Admin access by mistake | bad\nJo, front desk | | No 2-step login | bad",
+                  "foot": "Result | Three new hires, three different setups | bad"
                 },
                 {
-                  "_type": "vitops_stats",
-                  "_key": "st1023",
-                  "animate": true,
-                  "variant": "figures",
-                  "stats": [
-                    {
-                      "_key": "i1024",
-                      "value": "46%",
-                      "label": "of Canadians had a technology problem on their first day at a new job. Angus Reid Forum poll for TOPdesk Canada, 2020",
-                      "color": ""
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view vt-stats-pine"
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "Set up from a role",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Front desk | Email, calendar, booking app. Sees: schedule, customers. | | good | dot\nTechnician | Email, field app on phone. Sees: their jobs only. | | good | dot\nManager | Email, booking app, QuickBooks. Sees: everything but payroll. | | good | dot",
+                  "foot": ""
                 }
-              ],
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp005",
               "kicker": "Onboarding",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Ready on day one.",
+              "sub": "",
+              "body": "",
+              "stats": "46% | of Canadians had a technology problem on their first day at a new job. | Angus Reid Forum poll for TOPdesk Canada, 2020",
+              "items": "We start when you hire | You tell us, or your HR system does. Either way, we take it from there.\nAccounts come from the role | Every account, licence and folder comes from the role’s setup. Nothing is guessed or forgotten.\n2-step login from the first day | Every account is protected before the new hire logs in for the first time.\nA simple welcome | They get a short note on how to log in. Their first morning starts with work.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "neutral",
+                  "title": "New hire: Alex, technician",
+                  "meta": "Starts Mon Nov 2",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Email and calendar created | | | | tick\n2-step login turned on | | | | tick\nField app account ready to sign in | | | | tick\nAdded to team chat | | | | tick\nShared folders, technician access only | | | | tick\nWelcome note sent | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1030",
-              "width": "spotlight",
-              "heading": "Changing roles? One request.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "block",
-                  "_key": "p1026",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1027",
-                      "text": "When someone moves to a new role, there’s one place to ask. You don’t have to find someone with the time and know-how. We add what the new role needs and remove what it doesn’t. Access doesn’t pile up over the years.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_stats",
-                  "_key": "st1028",
-                  "animate": true,
-                  "variant": "figures",
-                  "stats": [
-                    {
-                      "_key": "i1029",
-                      "value": "55%",
-                      "label": "of IT professionals are sure that access people no longer need is removed when they change roles. Almost half aren’t. Ivanti survey of IT professionals, 2019",
-                      "color": ""
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view vt-stats-pine"
-                }
-              ],
+              "_key": "vp007",
               "kicker": "Changing roles",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec1041",
-              "width": "spotlight",
-              "heading": "Their access leaves with them.",
-              "level": "2",
-              "body": [
+              "heading": "Changing roles? One request.",
+              "sub": "When someone moves to a new role, there’s one place to ask. You don’t have to find someone with the time and know-how.",
+              "body": "We add what the new role needs and remove what it doesn’t. Access doesn’t pile up over the years.",
+              "stats": "55% | of IT professionals are sure that access people no longer need is removed when they change roles. Almost half aren’t. | Ivanti survey of IT professionals, 2019",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
                 {
-                  "_type": "block",
-                  "_key": "p1031",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1032",
-                      "text": "Leavers get the same care as new hires. We close every account. Former staff can’t log in months later. We also cancel their licences. You don’t keep paying for someone who left in the spring. And we change any passwords they shared, like the front desk login or your social media account. Nobody gets back in through an old shared login.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_steps",
-                  "_key": "stp1033",
-                  "layout": "column",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "i1034",
-                      "title": "5:00 pm",
-                      "text": "All accounts turned off"
-                    },
-                    {
-                      "_key": "i1035",
-                      "title": "5:05 pm",
-                      "text": "Email forwarded to the manager"
-                    },
-                    {
-                      "_key": "i1036",
-                      "title": "5:10 pm",
-                      "text": "Files moved to a shared folder"
-                    },
-                    {
-                      "_key": "i1037",
-                      "title": "5:15 pm",
-                      "text": "Licences cancelled"
-                    },
-                    {
-                      "_key": "i1038",
-                      "title": "5:20 pm",
-                      "text": "Shared passwords changed"
-                    },
-                    {
-                      "_key": "i1039",
-                      "title": "5:25 pm",
-                      "text": "Signed out of every account, on every device"
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "al1040",
-                  "label": "Licences and cost control",
-                  "href": "/licences-cost-control",
-                  "variant": "link"
+                  "_key": "pn006",
+                  "tone": "good",
+                  "title": "Priya moves to office manager on Nov 16",
+                  "meta": "Request in your client portal",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "QuickBooks and payroll | Access to finance folders | Add | good | tag\nField app | Licence moved to the next technician | Remove | warn | tag",
+                  "foot": "Requested by | Owner, in one message\nStatus | Done Nov 13 | good"
                 }
-              ],
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp009",
               "kicker": "Offboarding",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Their access leaves with them.",
+              "sub": "Leavers get the same care as new hires. We close every account. Former staff can’t log in months later.",
+              "body": "We also cancel their licences. You don’t keep paying for someone who left in the spring.\n\nAnd we change any passwords they shared, like the front desk login or your social media account. Nobody gets back in through an old shared login.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn008",
+                  "tone": "neutral",
+                  "title": "Last day: Jordan, front desk",
+                  "meta": "Fri Oct 30",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "All accounts turned off | | 5:00 pm | muted | tick\nEmail forwarded to the manager | | 5:05 pm | muted | tick\nFiles moved to a shared folder | | 5:10 pm | muted | tick\nLicences cancelled | | 5:15 pm | muted | tick\nShared passwords changed | | 5:20 pm | muted | tick\nSigned out of every account, on every device | | 5:25 pm | muted | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1045",
+              "_key": "st010",
               "width": "spotlight",
               "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
                 {
+                  "_type": "vitops_callout",
+                  "_key": "co011",
+                  "heading": "",
+                  "body": "Paying for licences nobody uses? See how we keep software costs in check.",
+                  "primaryLabel": "Licences and cost control ›",
+                  "primaryHref": "/licences-cost-control",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ps017",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co018",
+                  "heading": "Included with Managed software",
+                  "body": "$4 per licence per month. Onboarding, role changes and same-day offboarding are all included.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
                   "_type": "block",
-                  "_key": "p1042",
+                  "_key": "p025",
                   "style": "normal",
-                  "markDefs": [],
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk020",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk023",
+                      "href": "/estimate"
+                    }
+                  ],
                   "children": [
                     {
                       "_type": "span",
-                      "_key": "s1043",
-                      "text": "Included with Managed software: $4 per licence per month. Onboarding, role changes and same-day offboarding are all included.",
+                      "_key": "sp019",
+                      "text": "See who joined, who left and any licences still open in your ",
                       "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp021",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk020"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp022",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp024",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk023"]
                     }
                   ]
-                },
-                {
-                  "_type": "vitops_actionLink",
-                  "_key": "al1044",
-                  "label": "Estimate your cost",
-                  "href": "/estimate",
-                  "variant": "cta"
                 }
-              ],
-              "kicker": "Pricing",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -5950,7 +5985,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -5975,6 +6010,36 @@
                       "_key": "q1049",
                       "summary": "What’s the difference between onboarding and offboarding?",
                       "body": "Onboarding is setting up a new hire’s accounts and access. Offboarding is closing them when someone leaves.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q012",
+                      "summary": "How much notice do you need for a new hire?",
+                      "body": "As soon as you know. A few days lets us have everything ready for their first morning.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q013",
+                      "summary": "What happens on someone’s last day?",
+                      "body": "We turn off their accounts, forward their email, move their files to a shared folder, cancel their licences and change any passwords they shared.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q014",
+                      "summary": "What if someone leaves suddenly?",
+                      "body": "Call us. During business hours, we remove their access as soon as you tell us.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q015",
+                      "summary": "Do you set up and wipe laptops and phones?",
+                      "body": "No. We don’t set up or wipe devices. We remove access to every account, so a returned or lost device can’t get in.",
+                      "open": false
+                    },
+                    {
+                      "_key": "q016",
+                      "summary": "Can this connect to our HR system?",
+                      "body": "Often, yes. When it can, adding someone in HR starts their setup. See Connected software.",
                       "open": false
                     }
                   ],
@@ -6777,231 +6842,194 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1140",
-              "width": "spotlight",
-              "heading": "Most businesses pay for more than they use.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1136",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1137",
-                      "title": "Monthly software bill: sample business, 22 people",
-                      "body": "Today $1,045 a month. After changes, $608 a month.",
-                      "checklist": "Microsoft 365, 25 licences: 3 not used, $640\nDropbox, 10 licences: same job as OneDrive, $200\nZoom, 5 licences: Teams already included, $110\nDesign app, premium plan: basic would do, $95\nAccounting app, yearly plan: renews in 3 weeks",
-                      "color": "green"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "p1138",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1139",
-                      "text": "We go through every line. You know what each dollar pays for.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp002",
               "kicker": "Our approach",
+              "heading": "Most businesses pay for more than they use.",
               "sub": "Software costs creep up one licence at a time. Someone adds a tool, someone leaves, a plan gets upgraded for one feature. Nobody notices until the bill is far higher than it should be.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "We go through every line. You know what each dollar pays for.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "neutral",
+                  "title": "Monthly software bill",
+                  "meta": "Sample business, 22 people",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Microsoft 365 | 25 licences | 3 not used | warn | | $640\nDropbox | 10 licences | Same job as OneDrive | warn | | $200\nZoom | 5 licences | Teams already included | warn | | $110\nDesign app | Premium plan | Basic would do | warn | | $95\nAccounting app | Yearly plan | Renews in 3 weeks | muted | | Yearly",
+                  "foot": "Today | $1,045 a month\nAfter changes | $608 a month | good"
+                }
+              ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1149",
-              "width": "spotlight",
-              "heading": "Every licence checked every month.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1141",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1142",
-                      "title": "We review your whole setup",
-                      "body": "We look for gaps, overspending and better ways to use the tools you already have."
-                    },
-                    {
-                      "_key": "i1143",
-                      "title": "We track every licence",
-                      "body": "Each month we compare what you pay for with what people actually use."
-                    },
-                    {
-                      "_key": "i1144",
-                      "title": "We right-size plans",
-                      "body": "Each person gets the plan they need. Nobody gets the most expensive one by default."
-                    },
-                    {
-                      "_key": "i1145",
-                      "title": "We find apps bought on company cards",
-                      "body": "We check card statements for subscriptions nobody told us about. They’re counted, secured or cancelled."
-                    },
-                    {
-                      "_key": "i1146",
-                      "title": "We find better pricing",
-                      "body": "Yearly billing, bundles, non-profit pricing and deals, where they exist."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c1147",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1148",
-                      "title": "Licence tracker: October 2026",
-                      "body": "Paid for versus in use.",
-                      "checklist": "Microsoft 365: 25 paid, 22 in use, monthly\nJobber: 8 paid, 8 in use, monthly\nQuickBooks: 3 paid, 2 in use, monthly\nDesign app: 2 paid, 0 in use, renews Dec 1\nAntivirus: 22 paid, 22 in use, renews Jan 15",
-                      "color": "green"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                }
-              ],
+              "_key": "vp004",
               "kicker": "How we keep costs down",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Every licence checked every month.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "We review your whole setup | We look for gaps, overspending and better ways to use the tools you already have.\nWe track every licence | Each month we compare what you pay for with what people actually use.\nWe right-size plans | Each person gets the plan they need. Nobody gets the most expensive one by default.\nWe find apps bought on company cards | We check card statements for subscriptions nobody told us about. They’re counted, secured or cancelled.\nWe find better pricing | Yearly billing, bundles, non-profit pricing and deals, where they exist.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn003",
+                  "tone": "neutral",
+                  "title": "Licence tracker",
+                  "meta": "October 2026",
+                  "progress": "",
+                  "cols": "App | Paid | In use | Plan | Renews",
+                  "rows": "Microsoft 365 | 25 | 22 {a} | Standard | Monthly\nJobber | 8 | 8 {g} | Standard | Monthly\nQuickBooks | 3 | 2 {a} | Plus | Monthly\nDesign app | 2 | 0 {r} | Premium | Dec 1\nAntivirus | 22 | 22 {g} | Business | Jan 15",
+                  "foot": ""
+                }
+              ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sec1154",
-              "width": "spotlight",
-              "heading": "No surprise renewals.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_steps",
-                  "_key": "stp1150",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "i1151",
-                      "title": "Dec 1: design app, yearly",
-                      "text": "2 seats not used. Decide by Nov 17. Drop 2 seats."
-                    },
-                    {
-                      "_key": "i1152",
-                      "title": "Jan 15: antivirus, yearly",
-                      "text": "All seats in use. Price going up 8%. Compare options."
-                    },
-                    {
-                      "_key": "i1153",
-                      "title": "Mar 3: domain and website hosting",
-                      "text": "No changes needed. Renew."
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp006",
               "kicker": "Renewals",
+              "heading": "No surprise renewals.",
               "sub": "Yearly plans renew on their own, often at a higher price. We warn you weeks ahead. You have time to drop seats, change plans or switch.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sec1163",
-              "width": "spotlight",
-              "heading": "Get more from what you already pay for.",
-              "level": "2",
-              "body": [
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "c1155",
-                  "columns": "2",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "i1156",
-                      "title": "Use Bookings in Microsoft 365",
-                      "body": "Replaces your separate online booking app."
-                    },
-                    {
-                      "_key": "i1157",
-                      "title": "Use Teams for video calls",
-                      "body": "Replaces your Zoom licences."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "p1158",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "s1159",
-                      "text": "Apps you can drop: 2. Monthly saving: about $150.",
-                      "marks": []
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_callout",
-                  "_key": "al1162-bar",
-                  "heading": "",
-                  "body": "Thinking about replacing a tool? See how we help you choose.",
-                  "primaryLabel": "Software selection and setup",
-                  "primaryHref": "/software-selection-setup",
-                  "solid": false,
-                  "className": "vt-bar"
+                  "_key": "pn005",
+                  "tone": "neutral",
+                  "title": "Coming up for renewal",
+                  "meta": "Next 90 days",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Design app, yearly | 2 seats not used. Decide by Nov 17. | Drop 2 seats | warn | date | Dec 1\nAntivirus, yearly | All seats in use. Price going up 8%. | Compare options | muted | date | Jan 15\nDomain and website hosting | No changes needed. | Renew | good | date | Mar 3",
+                  "foot": ""
                 }
-              ],
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp008",
               "kicker": "Improving your setup",
+              "heading": "Get more from what you already pay for.",
               "sub": "Sometimes the best saving is a tool you already own. Many plans include features nobody turned on, while the team pays for a separate app to do the same job.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn007",
+                  "tone": "good",
+                  "title": "Microsoft 365 covers two of your apps",
+                  "meta": "You already pay for this",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Bookings in Microsoft 365 | Replaces your separate online booking app. | Use | good | tag\nTeams for video calls | Replaces your Zoom licences. | Use | good | tag",
+                  "foot": "Apps you can drop | 2\nMonthly saving | About $150 | good"
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sec1164",
+              "_key": "st009",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "Included with Managed software: $4 per licence per month. We don’t resell software. Every saving we find goes to you. See it in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co010",
+                  "heading": "",
+                  "body": "Thinking about replacing a tool? See how we help you choose.",
+                  "primaryLabel": "Software selection and setup ›",
+                  "primaryHref": "/software-selection-setup",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ps011",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co012",
+                  "heading": "Included with Managed software",
+                  "body": "$4 per licence per month, no minimum. We don’t resell software, so every saving we find goes to you.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p019",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk014",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk017",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp013",
+                      "text": "See your software costs, cost per person and savings found in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp015",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk014"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp016",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp018",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk017"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -7022,7 +7050,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -8762,204 +8790,112 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sof16-sec7",
-              "width": "spotlight",
-              "heading": "We’ve already done the research.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "sof16-cards4",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sof16-c2",
-                      "title": "Doing it yourself",
-                      "body": "",
-                      "checklist": "12 browser tabs open\n4 free trials to set up and cancel\n3 sales calls booked\n2+ days of a team member’s time, and still not sure"
-                    },
-                    {
-                      "_key": "sof16-c3",
-                      "title": "With Vitops",
-                      "body": "A shortlist for a 9-person trades business: Jobber (our pick, jobs in the field), Zoho Bigin (simple sales lists) and HubSpot (larger sales teams). All three connect to QuickBooks.",
-                      "checklist": "Why Jobber: your team books, quotes and invoices jobs in the field. Jobber does all three from a phone, and it still fits when you double in size."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "sof16-bd5",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "sof16-i6",
-                      "label": "Sample shortlist shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp003",
               "kicker": "Our approach",
+              "heading": "We’ve already done the research.",
               "sub": "Every kind of software has many competing options, each with pros and cons. Comparing them can take a team member days. We know what works, what doesn’t and why.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sof16-sec18",
-              "width": "spotlight",
-              "heading": "We pick for how your team works.",
-              "level": "2",
-              "body": [
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample shortlist shown",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "sof16-cards12",
-                  "columns": "4",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sof16-c8",
-                      "title": "We start with your day",
-                      "body": "The right software depends on how your team works. A list of features can’t tell you that."
-                    },
-                    {
-                      "_key": "sof16-c9",
-                      "title": "We keep what works",
-                      "body": "If your tools do the job, we help you use more of them. We only suggest a change when it saves time or money."
-                    },
-                    {
-                      "_key": "sof16-c10",
-                      "title": "We check it connects",
-                      "body": "New software has to work with what you already use, like your bookkeeping and email."
-                    },
-                    {
-                      "_key": "sof16-c11",
-                      "title": "We plan for growth",
-                      "body": "We pick software that still fits when your team is twice the size, and we tell you what switching will cost."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Doing it yourself",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "~ CRM reviews 2026 | Pricing: plan A | Pricing: plan B | Free trial | Reddit thread | +7\n12 | browser tabs open | | bad | big\n4 | free trials to set up and cancel | | bad | big\n3 | sales calls booked | | warn | big\n2+ days | of a team member’s time, and still not sure | | warn | big",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_cards",
-                  "_key": "sof16-cards15",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sof16-c13",
-                      "title": "Keep: Microsoft 365",
-                      "body": "Your team already knows it. Turning on shared calendars covers what you were missing."
-                    },
-                    {
-                      "_key": "sof16-c14",
-                      "title": "Switch: scheduling app to Jobber",
-                      "body": "One app for booking, quotes and invoices, connected to QuickBooks. Cost to switch: one-time setup, quoted. Monthly change: about $40 less."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "sof16-bd16",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "sof16-i17",
-                      "label": "Sample recommendation shown"
-                    }
-                  ]
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "CRM shortlist",
+                  "meta": "For a 9-person trades business",
+                  "progress": "",
+                  "cols": " | Price per licence | Best for | Connects to QuickBooks",
+                  "rows": "Jobber (our pick) {g} | $$ | Jobs in the field | Yes {g}\nZoho Bigin | $ | Simple sales lists | Yes {g}\nHubSpot | $$$ | Larger sales teams | Yes {g}",
+                  "foot": "Why Jobber | Your team books, quotes and invoices jobs in the field. Jobber does all three from a phone, and it still fits when you double in size. | note"
                 }
-              ],
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp005",
               "kicker": "How we choose",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "We pick for how your team works.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "We start with your day | The right software depends on how your team works. A list of features can’t tell you that.\nWe keep what works | If your tools do the job, we help you use more of them. We only suggest a change when it saves time or money.\nWe check it connects | New software has to work with what you already use, like your bookkeeping and email.\nWe plan for growth | We pick software that still fits when your team is twice the size, and we tell you what switching will cost.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "good",
+                  "title": "Keep Microsoft 365. Replace your scheduling app.",
+                  "meta": "Our recommendation",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Microsoft 365 | Your team already knows it. Turning on shared calendars covers what you were missing. | Keep | good | tag\nScheduling app to Jobber | One app for booking, quotes and invoices, connected to QuickBooks. | Switch | warn | tag",
+                  "foot": "Cost to switch | One-time setup, quoted\nMonthly change | About $40 less | good"
+                }
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp007",
+              "kicker": "Setup",
+              "heading": "Set up right by the team that runs it.",
+              "sub": "Setting up software takes background knowledge. Working with each software company’s support team has its own learning curve.",
+              "body": "We run your software day to day. We set it up the way it needs to run from the start. We move your data, set who can see what, and deal with the software company for you.",
+              "stats": "40% | of Canadian software buyers are happy with their last purchase. The rest ran into setup problems, regret or both. | Capterra, 2026 Software Buying Trends Report, Canadian buyers\n89% | of Canadian buyers who had problems during setup came to regret the purchase. | Capterra, 2026 Software Buying Trends Report, Canadian buyers",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "Jobber setup",
+                  "meta": "4 of 5 done",
+                  "progress": "80",
+                  "cols": "",
+                  "rows": "Accounts created for 9 people | | | | tick\nCustomers and job history moved | | | | tick\nPermissions set by role | | | | tick\nConnected to QuickBooks | | | | tick\nTeam walkthrough, Thursday 9 am | | | muted | x",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sof16-sec30",
+              "_key": "st008",
               "width": "spotlight",
-              "heading": "Set up right by the team that runs it.",
+              "heading": "",
               "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
               "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "sof16-cards23",
-                  "columns": "4",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sof16-c19",
-                      "title": "Accounts created",
-                      "body": "For everyone on your team."
-                    },
-                    {
-                      "_key": "sof16-c20",
-                      "title": "Data moved",
-                      "body": "Customers and job history come across."
-                    },
-                    {
-                      "_key": "sof16-c21",
-                      "title": "Permissions set by role",
-                      "body": "Each person sees what they need."
-                    },
-                    {
-                      "_key": "sof16-c22",
-                      "title": "Connected to your other tools",
-                      "body": "Like QuickBooks."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_stats",
-                  "_key": "sof16-st24",
-                  "animate": true,
-                  "variant": "figures",
-                  "stats": [
-                    {
-                      "_key": "sof16-i25",
-                      "value": "40%",
-                      "label": "of Canadian software buyers are happy with their last purchase. The rest ran into setup problems, regret or both. Capterra, 2026 Software Buying Trends Report, Canadian buyers",
-                      "color": ""
-                    },
-                    {
-                      "_key": "sof16-i26",
-                      "value": "89%",
-                      "label": "of Canadian buyers who had problems during setup came to regret the purchase. Capterra, 2026 Software Buying Trends Report, Canadian buyers",
-                      "color": ""
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view vt-stats-pine"
-                },
                 {
                   "_type": "vitops_callout",
-                  "_key": "sof16-al29-bar",
+                  "_key": "co009",
                   "heading": "",
-                  "body": "New software works best when it talks to the rest.",
-                  "primaryLabel": "Connected software",
+                  "body": "New software works best when it talks to the rest. See how we connect your tools.",
+                  "primaryLabel": "Connected software ›",
                   "primaryHref": "/connected-software",
                   "solid": false,
-                  "className": "vt-bar"
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
                 }
-              ],
-              "kicker": "Setup",
-              "sub": "Setting up software takes background knowledge. Working with each software company’s support team has its own learning curve. We run your software day to day. We set it up the way it needs to run from the start. We move your data, set who can see what, and deal with the software company for you.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
@@ -9006,19 +8942,69 @@
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sof16-sec37",
+              "_key": "ps010",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "Choosing and setting up your software is included with Managed software, $4 per licence per month. Moving to new software or a bigger setup project is quoted up front, and one-off advice is $80 an hour. See your software costs, licences in use and setup progress in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co011",
+                  "heading": "Included with Managed software",
+                  "body": "Choosing and setting up your software is included with Managed software, $4 per licence per month. Moving to new software or a bigger setup project is quoted up front, and one-off advice is $80 an hour.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p018",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk013",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk016",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp012",
+                      "text": "See your software costs, licences in use and setup progress in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp014",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk013"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp015",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp017",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk016"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -9039,7 +9025,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -9150,217 +9136,224 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "con19-sec7",
-              "width": "spotlight",
-              "heading": "Type it once.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "con19-cards4",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "con19-c2",
-                      "title": "Today: a new website enquiry from Maria Chen, deck repair",
-                      "body": "",
-                      "checklist": "CRM: typed by hand\nQuote: typed again\nInvoice: typed again, with a typo\nEmail list: forgotten\nAbout 3 hours a week of retyping"
-                    },
-                    {
-                      "_key": "con19-c3",
-                      "title": "Connected: the same enquiry",
-                      "body": "",
-                      "checklist": "CRM: contact added\nQuote: draft started\nInvoice: customer ready\nEmail list: added, with consent\nTyped once, by Maria"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "con19-bd5",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "con19-i6",
-                      "label": "Sample business shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp003",
               "kicker": "Our approach",
+              "heading": "Type it once.",
               "sub": "Every time someone retypes information, it costs time and invites typos. Connected software moves it for you.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "Sample business shown",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Today",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# New website enquiry: Maria Chen, deck repair\nCRM | | Typed by hand | bad\nQuote | | Typed again | bad\nInvoice | | Typed again, with a typo | bad\nEmail list | | Forgotten | bad",
+                  "foot": "Retyping | About 3 hours a week | bad"
+                },
+                {
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "Connected",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# New website enquiry: Maria Chen, deck repair\nCRM | | ✓ Contact added | good\nQuote | | ✓ Draft started | good\nInvoice | | ✓ Customer ready | good\nEmail list | | ✓ Added, with consent | good",
+                  "foot": "Result | Typed once, by Maria | good"
+                }
+              ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "con19-sec17",
-              "width": "spotlight",
-              "heading": "The right link for each job.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "con19-cards12",
-                  "columns": "4",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "con19-c8",
-                      "title": "We use built-in connections first",
-                      "body": "Most popular apps already link to each other. We set those up properly and test them."
-                    },
-                    {
-                      "_key": "con19-c9",
-                      "title": "We build the link when there isn’t one",
-                      "body": "If two apps can’t talk to each other, we build the connection ourselves."
-                    },
-                    {
-                      "_key": "con19-c10",
-                      "title": "We add AI where it reads or sorts",
-                      "body": "Some steps need someone to read a document or an email first. AI tools can do that part."
-                    },
-                    {
-                      "_key": "con19-c11",
-                      "title": "We watch every connection",
-                      "body": "If one stops working, we get an alert and fix it, often before your team notices."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_cards",
-                  "_key": "con19-cards14",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "con19-c13",
-                      "title": "Your connections: 6 running",
-                      "body": "",
-                      "checklist": "Website form to CRM (built-in)\nCRM to email list (built-in)\nJobber to QuickBooks (built-in)\nBooking app to QuickBooks (custom built)\nSupplier email to QuickBooks (AI step)\nHR system to Microsoft 365 (built-in)"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "con19-bd15",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "con19-i16",
-                      "label": "Sample connections shown"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp005",
               "kicker": "How we connect",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "con19-sec20",
-              "width": "spotlight",
-              "heading": "No built-in connection? We build one.",
-              "level": "2",
-              "body": [
+              "heading": "The right link for each job.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "We use built-in connections first | Most popular apps already link to each other. We set those up properly and test them.\nWe build the link when there isn’t one | If two apps can’t talk to each other, we build the connection ourselves.\nWe add AI where it reads or sorts | Some steps need someone to read a document or an email first. AI tools can do that part.\nWe watch every connection | If one stops working, we get an alert and fix it, often before your team notices.",
+              "caption": "Sample connections shown",
+              "layout": "text-left",
+              "panels": [
                 {
-                  "_type": "block",
-                  "_key": "con19-p18",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "con19-s19",
-                      "text": "Custom connections are an extra cost, quoted before any work starts.",
-                      "marks": []
-                    }
-                  ]
+                  "_key": "pn004",
+                  "tone": "neutral",
+                  "title": "Your connections",
+                  "meta": "● 6 running",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Website form → CRM | | Built-in | good\nCRM → Email list | | Built-in | good\nJobber → QuickBooks | | Built-in | good\nBooking app → QuickBooks | | Custom built | warn\nSupplier email → QuickBooks | | AI step | warn\nHR system → Microsoft 365 | | Built-in | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "Custom connections",
-              "sub": "Not every app links to every other app, especially software made for one industry. That shouldn’t mean your team keeps retyping. When there’s no built-in connection, we build one. It runs on a schedule, and we watch it like the rest.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "con19-sec28",
-              "width": "spotlight",
-              "heading": "Let AI do the reading and sorting.",
-              "level": "2",
-              "body": [
+              "_key": "vp007",
+              "kicker": "Custom connections",
+              "heading": "No built-in connection? We build one.",
+              "sub": "Not every app links to every other app, especially software made for one industry. That shouldn’t mean your team keeps retyping.",
+              "body": "When there’s no built-in connection, we build one. It runs on a schedule, and we watch it like the rest.\n\nCustom connections are an extra cost, quoted before any work starts.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
                 {
-                  "_type": "vitops_steps",
-                  "_key": "con19-stp21",
-                  "layout": "row",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "con19-i22",
-                      "title": "A supplier emails a bill",
-                      "text": "Invoice 4471.pdf arrives in your inbox."
-                    },
-                    {
-                      "_key": "con19-i23",
-                      "title": "AI reads it",
-                      "text": "Supplier: Lumber Co. Amount: $2,318.40. Due: Nov 20."
-                    },
-                    {
-                      "_key": "con19-i24",
-                      "title": "A draft bill waits in QuickBooks",
-                      "text": "Waiting for your OK."
-                    }
-                  ]
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "Your booking app  ·  Built by Vitops  ·  QuickBooks",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# Sync log\n12 invoices sent to QuickBooks | | 2:00 am | muted | dot\n3 new customers added | | 2:00 am | muted | dot\nPayments matched to 9 invoices | | 2:01 am | muted | dot\nFinished with no errors | | 2:01 am | good | tick",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp011",
+              "kicker": "AI in the process",
+              "heading": "Let AI do the reading and sorting.",
+              "sub": "Some steps need someone to read a document before anything gets entered. AI tools can do that part and hand it to the next app. We set permissions first, and a person approves anything that matters.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn008",
+                  "tone": "neutral",
+                  "title": "1  A supplier emails a bill",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Invoice 4471.pdf | Arrives in your inbox | PDF | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_callout",
-                  "_key": "con19-al27-bar",
-                  "heading": "",
-                  "body": "Want to see where else AI can save your team time?",
-                  "primaryLabel": "AI where it helps",
-                  "primaryHref": "/ai",
-                  "solid": false,
-                  "className": "vt-bar"
+                  "_key": "pn009",
+                  "tone": "neutral",
+                  "title": "2  AI reads it",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Supplier | | Lumber Co. | muted\nAmount | | $2,318.40 | muted\nDue | | Nov 20 | muted",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn010",
+                  "tone": "good",
+                  "title": "3  A draft bill waits in QuickBooks",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Draft bill | Waiting for your OK. | | good | dot",
+                  "foot": ""
                 }
-              ],
-              "kicker": "AI in the process",
-              "sub": "Some steps need someone to read a document before anything gets entered. AI tools can do that part and hand it to the next app. We set permissions first, and a person approves anything that matters.",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "con19-sec29",
+              "_key": "st012",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$4 per licence per month. Custom connections cost extra, and are quoted before any work starts. See your connections, records moved and hours saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co013",
+                  "heading": "",
+                  "body": "Want to see where else AI can save your team time?",
+                  "primaryLabel": "AI where it helps ›",
+                  "primaryHref": "/ai",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ps014",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co015",
+                  "heading": "Included with Managed software",
+                  "body": "$4 per licence per month. Custom connections cost extra, and are quoted before any work starts.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p022",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk017",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk020",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp016",
+                      "text": "See your connections, records moved and hours saved in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp018",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk017"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp019",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp021",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk020"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -9381,7 +9374,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -9492,253 +9485,237 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "sup35-sec7",
-              "width": "spotlight",
-              "heading": "Ten vendors. None of them know your business.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "sup35-cards4",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sup35-c2",
-                      "title": "Today",
-                      "body": "",
-                      "checklist": "Jobber support: “That’s a QuickBooks problem”\nQuickBooks support: “Check with Jobber”\nMicrosoft 365: 45 minutes on hold\nYour office manager: half a day gone"
-                    },
-                    {
-                      "_key": "sup35-c3",
-                      "title": "With Vitops",
-                      "body": "One call or email to Vitops.",
-                      "checklist": "Simple fixes: we fix them ourselves\nVendor problems: we call the vendor\nYour office manager: back to work"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_stats",
-                  "_key": "sup35-st5",
-                  "animate": true,
-                  "variant": "figures",
-                  "stats": [
-                    {
-                      "_key": "sup35-i6",
-                      "value": "3 hours",
-                      "label": "a week lost to IT issues, on average, by Canadian hybrid workers. CDW Canada, survey of over 1,000 hybrid workers",
-                      "color": ""
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view vt-stats-pine"
-                }
-              ],
+              "_key": "vp003",
               "kicker": "The problem",
+              "heading": "Ten vendors. None of them know your business.",
               "sub": "Every app comes with its own support line, and none of them see how your tools fit together. When something breaks, someone on your team spends the afternoon on hold, often fixing something they don’t fully understand.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sup35-sec20",
-              "width": "spotlight",
-              "heading": "We take the call and the follow-up.",
-              "level": "2",
-              "body": [
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
                 {
-                  "_type": "vitops_cards",
-                  "_key": "sup35-cards12",
-                  "columns": "4",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sup35-c8",
-                      "title": "We answer first",
-                      "body": "Most problems are fixed without ever calling a vendor."
-                    },
-                    {
-                      "_key": "sup35-c9",
-                      "title": "We deal with the vendor",
-                      "body": "We open the ticket, follow up and push it higher when it stalls. No more back-and-forth between companies."
-                    },
-                    {
-                      "_key": "sup35-c10",
-                      "title": "We know your setup",
-                      "body": "Your software, connections and accounts are written down. Nobody starts from scratch."
-                    },
-                    {
-                      "_key": "sup35-c11",
-                      "title": "You always know where it stands",
-                      "body": "Every request shows its status in your client portal."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
+                  "_key": "pn001",
+                  "tone": "bad",
+                  "title": "Today",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Jobber support | | “That’s a QuickBooks problem” | bad\nQuickBooks support | | “Check with Jobber” | bad\nMicrosoft 365 | | 45 minutes on hold | bad\nYour office manager | | Half a day gone | bad",
+                  "foot": ""
                 },
                 {
-                  "_type": "vitops_steps",
-                  "_key": "sup35-stp13",
-                  "layout": "column",
-                  "tone": "brand-primary",
-                  "className": "steps--animated",
-                  "steps": [
-                    {
-                      "_key": "sup35-i14",
-                      "title": "9:12 am",
-                      "text": "Request received from Sam"
-                    },
-                    {
-                      "_key": "sup35-i15",
-                      "title": "9:40 am",
-                      "text": "Vitops checked the connection"
-                    },
-                    {
-                      "_key": "sup35-i16",
-                      "title": "10:05 am",
-                      "text": "Ticket opened with Jobber"
-                    },
-                    {
-                      "_key": "sup35-i17",
-                      "title": "2:30 pm",
-                      "text": "Fixed and tested. Your team’s time: 2 minutes"
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "sup35-bd18",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "sup35-i19",
-                      "label": "Sample request: Jobber invoices not reaching QuickBooks"
-                    }
-                  ]
+                  "_key": "pn002",
+                  "tone": "good",
+                  "title": "With Vitops",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "# One call or email to Vitops.\nSimple fixes | | ✓ We fix them ourselves | good\nVendor problems | | ✓ We call the vendor | good\nYour office manager | | ✓ Back to work | good",
+                  "foot": ""
                 }
-              ],
-              "kicker": "How we support you",
-              "layout": "stack",
-              "stack": "rhythm"
+              ]
             },
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "sup35-sec30",
-              "width": "spotlight",
-              "heading": "Every vendor in one place.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "sup35-cards24",
-                  "columns": "3",
-                  "variant": "default",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sup35-c21",
-                      "title": "Microsoft 365",
-                      "body": "Standard plan. Renews monthly. Admin login in your name."
-                    },
-                    {
-                      "_key": "sup35-c22",
-                      "title": "Booking app",
-                      "body": "Email-only support. Renews Mar 3. Admin login held by former staff, which we’d fix."
-                    },
-                    {
-                      "_key": "sup35-c23",
-                      "title": "Antivirus",
-                      "body": "Business plan. Renews Jan 15. Admin login in your name."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "sup35-bd25",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "sup35-i26",
-                      "label": "Sample vendor list, kept in your client portal"
-                    }
-                  ]
-                },
-                {
-                  "_type": "vitops_callout",
-                  "_key": "sup35-al29-bar",
-                  "heading": "",
-                  "body": "Want to know if you’re paying too much for any of them?",
-                  "primaryLabel": "Licences and cost control",
-                  "primaryHref": "/licences-cost-control",
-                  "solid": false,
-                  "className": "vt-bar"
-                }
-              ],
-              "kicker": "Vendor management",
-              "sub": "We keep a list of every software company you use: who to call, your account number, your support plan and when it renews. We also check who holds each admin login. If it’s a former employee or an old contractor, we move it back into your name.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sup35-sec34",
-              "width": "spotlight",
-              "heading": "Know when you’ll hear back.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "sup35-cards33",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "sup35-c31",
-                      "title": "Included with Managed software: next business day",
-                      "body": "Call, email or open a ticket during business hours, and we’ll reply by the next business day."
-                    },
-                    {
-                      "_key": "sup35-c32",
-                      "title": "Faster response, $10 per user: within one business hour",
-                      "body": "A reply within one business hour, with a named person who knows your setup."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                }
-              ],
-              "kicker": "Response times",
-              "sub": "Every request gets a reply on a set schedule. If you need faster help, add Faster response for your team.",
-              "layout": "stack",
-              "stack": "rhythm"
-            },
-            {
-              "_type": "vitops_section",
-              "_version": 1,
-              "_key": "sup35-sec35",
+              "_key": "st022",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$4 per licence per month. Faster response, a reply within one business hour with a named person, is $10 per user per month. See every request, time to fix and vendor tickets in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co023",
+                  "heading": "3 hours",
+                  "body": "A week lost to IT issues, on average, by Canadian hybrid workers (CDW Canada, survey of over 1,000 hybrid workers).",
+                  "primaryLabel": "3 hours ›",
+                  "primaryHref": "/support-vendor-management#how",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp005",
+              "kicker": "How we support you",
+              "heading": "We take the call and the follow-up.",
+              "sub": "",
+              "body": "",
+              "stats": "",
+              "items": "We answer first | Most problems are fixed without ever calling a vendor.\nWe deal with the vendor | We open the ticket, follow up and push it higher when it stalls. No more back-and-forth between companies.\nWe know your setup | Your software, connections and accounts are written down. Nobody starts from scratch.\nYou always know where it stands | Every request shows its status in your client portal.",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn004",
+                  "tone": "neutral",
+                  "title": "Request: Jobber invoices not reaching QuickBooks",
+                  "meta": "Fixed",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Request received from Sam | | 9:12 am | muted | tick\nVitops checked the connection | | 9:40 am | muted | tick\nTicket opened with Jobber | | 10:05 am | muted | tick\nFixed and tested | | 2:30 pm | muted | tick\nYour team’s time: 2 minutes | | Total | good | tick",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp007",
+              "kicker": "Vendor management",
+              "heading": "Every vendor, in one place.",
+              "sub": "We keep a list of every software company you use: who to call, your account number, your support plan and when it renews.",
+              "body": "We also check who holds each admin login. If it’s a former employee or an old contractor, we move it back into your name.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn006",
+                  "tone": "neutral",
+                  "title": "Your vendors",
+                  "meta": "Kept in your client portal",
+                  "progress": "",
+                  "cols": "Vendor | Support plan | Renews | Admin login",
+                  "rows": "Microsoft 365 | Standard | Monthly | In your name {g}\nJobber | Included | Monthly | In your name {g}\nQuickBooks | Included | Monthly | In your name {g}\nBooking app | Email only | Mar 3 | Former staff {a}\nAntivirus | Business | Jan 15 | In your name {g}",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "st008",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co009",
+                  "heading": "",
+                  "body": "Want to know if you’re paying too much for any of them?",
+                  "primaryLabel": "Licences and cost control ›",
+                  "primaryHref": "/licences-cost-control",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip vt-strip--link fade-in slide-up animate-view"
+                }
+              ]
+            },
+            {
+              "_type": "vt_panel",
+              "_version": 1,
+              "_key": "vp012",
+              "kicker": "Response times",
+              "heading": "Know when you’ll hear back.",
+              "sub": "Every request gets a reply on a set schedule. Need faster help? Faster response is included in the Growth package.",
+              "body": "",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "pair",
+              "panels": [
+                {
+                  "_key": "pn010",
+                  "tone": "neutral",
+                  "title": "Included with Managed software",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Next business day | Call, email or open a ticket during business hours, and we’ll reply by the next business day.",
+                  "foot": ""
+                },
+                {
+                  "_key": "pn011",
+                  "tone": "good",
+                  "title": "Faster response, included in Growth",
+                  "meta": "",
+                  "progress": "",
+                  "cols": "",
+                  "rows": "Within one business hour | A reply within one business hour, with a named person who knows your setup.",
+                  "foot": ""
+                }
+              ]
+            },
+            {
+              "_type": "vitops_section",
+              "_version": 1,
+              "_key": "ps013",
+              "width": "spotlight",
+              "heading": "",
+              "level": "2",
+              "layout": "stack",
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co014",
+                  "heading": "Included with Managed software",
+                  "body": "$4 per licence per month, no minimum. Faster response, a reply within one business hour with a named person, is included in the Growth package.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p021",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk016",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk019",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp015",
+                      "text": "See every request, time to fix and vendor tickets in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp017",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk016"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp018",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp020",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk019"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -9759,7 +9736,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
@@ -9870,52 +9847,29 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "ai-26-sec7",
-              "width": "spotlight",
-              "heading": "We start with the task.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "ai-26-cards4",
-                  "columns": "2",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "ai-26-c2",
-                      "title": "Good fit for AI",
-                      "body": "",
-                      "checklist": "Typing up meeting notes: 3 hours a week\nEntering supplier bills: 4 hours a week\nWriting first drafts of quotes: 5 hours a week\nSorting the shared inbox: 2 hours a week"
-                    },
-                    {
-                      "_key": "ai-26-c3",
-                      "title": "Keep a person",
-                      "body": "",
-                      "checklist": "Calling back an upset customer: 1 hour a week\nPricing a custom job: 3 hours a week"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "vitops_badges",
-                  "_key": "ai-26-bd5",
-                  "variant": "badge",
-                  "items": [
-                    {
-                      "_key": "ai-26-i6",
-                      "label": "Sample team of 8"
-                    }
-                  ]
-                }
-              ],
+              "_key": "vp002",
               "kicker": "Our approach",
-              "sub": "We look at where your team’s week actually goes, then pick only the tasks AI handles well. Some tasks aren’t worth it, and we’ll say so. Anything that needs judgment or a personal touch stays with a person.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "We start with the task.",
+              "sub": "We look at where your team’s week actually goes, then pick only the tasks AI handles well.",
+              "body": "Some tasks aren’t worth it, and we’ll say so. Anything that needs judgment or a personal touch stays with a person.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-left",
+              "panels": [
+                {
+                  "_key": "pn001",
+                  "tone": "neutral",
+                  "title": "Where the week goes",
+                  "meta": "Sample team of 8",
+                  "progress": "",
+                  "cols": "Task | Hours a week | AI fit",
+                  "rows": "Typing up meeting notes | 3 | Good fit {g}\nEntering supplier bills | 4 | Good fit {g}\nWriting first drafts of quotes | 5 | Good fit {g}\nSorting the shared inbox | 2 | Good fit {g}\nCalling back an upset customer | 1 | Keep a person {a}\nPricing a custom job | 3 | Keep a person {a}",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -9929,42 +9883,48 @@
                   "_type": "vitops_cards",
                   "_key": "ai-26-cards14",
                   "columns": "3",
-                  "variant": "default",
+                  "variant": "panel",
                   "level": "3",
                   "tone": "",
                   "cards": [
                     {
                       "_key": "ai-26-c8",
                       "title": "Meeting notes",
-                      "body": "Someone types notes during the call, then cleans them up after. With AI, a summary and action items land in your inbox when the call ends."
+                      "body": "",
+                      "checklist": "Someone types notes during the call, then cleans them up after.\nWith AI, a summary and action items land in your inbox when the call ends."
                     },
                     {
                       "_key": "ai-26-c9",
                       "title": "Email and quote drafts",
-                      "body": "Every quote starts from a blank page. With AI, you get a first draft from your own templates. A person edits and sends it."
+                      "body": "",
+                      "checklist": "Every quote starts from a blank page.\nWith AI, you get a first draft from your own templates. A person edits and sends it."
                     },
                     {
                       "_key": "ai-26-c10",
                       "title": "Bills and forms",
-                      "body": "Amounts and dates are typed in by hand. With AI, it reads them and fills in the right app, waiting for your OK."
+                      "body": "",
+                      "checklist": "Amounts and dates are typed in by hand.\nWith AI, it reads them and fills in the right app, waiting for your OK."
                     },
                     {
                       "_key": "ai-26-c11",
                       "title": "The shared inbox",
-                      "body": "Everyone reads everything to find what’s theirs. With AI, emails are tagged and sent to the right person."
+                      "body": "",
+                      "checklist": "Everyone reads everything to find what’s theirs.\nWith AI, emails are tagged and sent to the right person."
                     },
                     {
                       "_key": "ai-26-c12",
                       "title": "Finding answers in your files",
-                      "body": "“Where’s our vacation policy?” means 10 minutes of searching. With AI, you ask in plain words and get the answer, with a link to the file."
+                      "body": "",
+                      "checklist": "“Where’s our vacation policy?” means 10 minutes of searching.\nWith AI, you ask in plain words and get the answer, with a link to the file."
                     },
                     {
                       "_key": "ai-26-c13",
                       "title": "English and French",
-                      "body": "Translations wait for the one bilingual person on the team. With AI, you get a first-pass translation in seconds, checked by a person."
+                      "body": "",
+                      "checklist": "Translations wait for the one bilingual person on the team.\nWith AI, you get a first-pass translation in seconds, checked by a person."
                     }
                   ],
-                  "className": "fade-in slide-up animate-view"
+                  "className": "vt-uc fade-in slide-up animate-view"
                 },
                 {
                   "_type": "vitops_actionLink",
@@ -9980,35 +9940,29 @@
               "stack": "rhythm"
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_panel",
               "_version": 1,
-              "_key": "ai-26-sec19",
-              "width": "spotlight",
-              "heading": "Permissions come before AI.",
-              "level": "2",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "ai-26-cards18",
-                  "columns": "1",
-                  "variant": "panel",
-                  "level": "3",
-                  "tone": "",
-                  "cards": [
-                    {
-                      "_key": "ai-26-c17",
-                      "title": "Before AI is turned on",
-                      "body": "",
-                      "checklist": "Permissions cleaned up. People only see their own files\nApproved AI tools chosen for the team\nClient information kept out of public AI tools\nA one-page AI use policy, in plain words\nA person approves anything that matters"
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                }
-              ],
+              "_key": "vp004",
               "kicker": "Safety",
-              "sub": "AI tools see whatever the person using them can see. If a salary file is shared too widely, AI can find it in seconds. So we fix who can see what before we turn anything on. We also give your team approved tools. Nobody pastes client details into a free AI account.",
-              "layout": "stack",
-              "stack": "rhythm"
+              "heading": "Permissions come before AI.",
+              "sub": "AI tools see whatever the person using them can see. If a salary file is shared too widely, AI can find it in seconds. So we fix who can see what before we turn anything on.",
+              "body": "We also give your team approved tools. Nobody pastes client details into a free AI account.",
+              "stats": "",
+              "items": "",
+              "caption": "",
+              "layout": "text-right",
+              "panels": [
+                {
+                  "_key": "pn003",
+                  "tone": "neutral",
+                  "title": "Before AI is turned on",
+                  "meta": "5 of 5 done",
+                  "progress": "100",
+                  "cols": "",
+                  "rows": "Permissions cleaned up. People only see their own files | | | | tick\nApproved AI tools chosen for the team | | | | tick\nClient information kept out of public AI tools | | | | tick\nA one-page AI use policy, in plain words | | | | tick\nA person approves anything that matters | | | | tick",
+                  "foot": ""
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -10048,19 +10002,69 @@
             {
               "_type": "vitops_section",
               "_version": 1,
-              "_key": "ai-26-sec24",
+              "_key": "ps005",
               "width": "spotlight",
               "heading": "",
               "level": "2",
-              "body": [],
-              "kicker": "Pricing",
-              "sub": "$4 per licence per month. AI tool licences are at the vendor’s price, and custom AI steps are quoted up front. See AI tasks running and the time saved in your Business Health Dashboard, included when your monthly plan totals over $400.",
-              "cta_label": "Estimate your cost",
-              "cta_href": "/estimate",
-              "secondary_label": "Business Health Dashboard",
-              "secondary_href": "/dashboard",
               "layout": "stack",
-              "stack": "rhythm"
+              "stack": "rhythm",
+              "anchor": "pstrip",
+              "body": [
+                {
+                  "_type": "vitops_callout",
+                  "_key": "co006",
+                  "heading": "Included with Managed software",
+                  "body": "$4 per licence per month. AI tool licences are at the vendor’s price, and custom AI steps are quoted up front.",
+                  "primaryLabel": "Estimate your cost",
+                  "primaryHref": "/estimate",
+                  "solid": false,
+                  "align": "start",
+                  "className": "vt-strip fade-in slide-up animate-view"
+                },
+                {
+                  "_type": "block",
+                  "_key": "p013",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_type": "link",
+                      "_key": "lk008",
+                      "href": "/dashboard"
+                    },
+                    {
+                      "_type": "link",
+                      "_key": "lk011",
+                      "href": "/estimate"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "sp007",
+                      "text": "See AI tasks running and the time saved in your ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp009",
+                      "text": "Business Health Dashboard",
+                      "marks": ["lk008"]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp010",
+                      "text": ", included when your monthly plan totals over $400. ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "sp012",
+                      "text": "Estimate yours ›",
+                      "marks": ["lk011"]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "_type": "vitops_section",
@@ -10081,7 +10085,7 @@
                   "align": "center",
                   "secondaryLabel": "See pricing",
                   "secondaryHref": "/pricing",
-                  "className": "fade-in slide-up animate-view",
+                  "className": "vt-ctab fade-in slide-up animate-view",
                   "tone": "brand-primary",
                   "color": "pine-400"
                 }
