@@ -387,6 +387,54 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "vt_figure",
+      "label": "Figure",
+      "description": "A whole page section with a code-owned illustration, chosen by kind (flows, hub). The drawing is in code; the kind, heading, text and caption are editable.",
+      "category": "Illustration",
+      "currentVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "fields": [
+            {
+              "slug": "kind",
+              "label": "Figure",
+              "type": "select",
+              "defaultValue": "flows",
+              "validation": {
+                "options": ["flows", "hub"]
+              }
+            },
+            {
+              "slug": "kicker",
+              "label": "Kicker (small line above the heading)",
+              "type": "string"
+            },
+            {
+              "slug": "heading",
+              "label": "Heading",
+              "type": "string"
+            },
+            {
+              "slug": "sub",
+              "label": "Lead-in text under the heading",
+              "type": "text"
+            },
+            {
+              "slug": "body",
+              "label": "Text beside the figure (blank line between paragraphs; *word* = accent colour)",
+              "type": "text"
+            },
+            {
+              "slug": "caption",
+              "label": "Closing line under the figure (*word* = accent colour)",
+              "type": "text"
+            }
+          ]
+        }
+      ]
     }
   ],
   "collections": [
@@ -418,7 +466,8 @@
               "vitops_section",
               "vt_compare",
               "vt_dashboard",
-              "vt_estimate"
+              "vt_estimate",
+              "vt_figure"
             ],
             "minItems": 0,
             "maxItems": 40
@@ -900,7 +949,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h26",
-              "layout": "stack",
+              "layout": "split",
               "kicker": "Business health dashboard",
               "heading": "See your whole business in one place",
               "sub": "Because we manage both, we can show your marketing and software numbers together. You’ll find them in one dashboard in your client portal, and it updates on its own.",
@@ -913,7 +962,8 @@
                   "variant": "cta"
                 }
               ],
-              "width": "spotlight"
+              "width": "spotlight",
+              "anchor": "dash"
             },
             {
               "_type": "vt_dashboard",
@@ -3492,74 +3542,24 @@
               ]
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_figure",
               "_version": 1,
-              "_key": "h144",
-              "layout": "stack",
-              "heading": "Enter it once. It shows up everywhere.",
-              "width": "spotlight",
+              "_key": "vf-flows",
+              "kind": "flows",
               "kicker": "Connected software",
+              "heading": "Enter it once. It shows up everywhere.",
               "sub": "We connect your software so information moves between your tools on its own. Nobody has to copy it from one system to another.",
-              "body": [
-                {
-                  "_type": "vitops_cards",
-                  "_key": "c139",
-                  "columns": "2",
-                  "cards": [
-                    {
-                      "_key": "i140",
-                      "title": "When you hire someone",
-                      "body": "You add them to your HR system once, with their start date and role. Then, automatically: email account created, added to team chat, set up in payroll."
-                    },
-                    {
-                      "_key": "i141",
-                      "title": "When a customer books a job",
-                      "body": "The job is booked in Jobber or your booking tool. Then, automatically: added to the schedule, invoice created, customer saved in your CRM."
-                    }
-                  ],
-                  "className": "fade-in slide-up animate-view"
-                },
-                {
-                  "_type": "block",
-                  "_key": "b142",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "sp143",
-                      "text": "No retyping, fewer mistakes, and your team gets that time back.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ]
+              "caption": "No retyping, fewer mistakes, and *your team gets that time back*."
             },
             {
-              "_type": "vitops_section",
+              "_type": "vt_figure",
               "_version": 1,
-              "_key": "h147",
-              "layout": "stack",
-              "heading": "One number for every vendor.",
-              "width": "spotlight",
+              "_key": "vf-hub",
+              "kind": "hub",
               "kicker": "When something breaks",
+              "heading": "One number for every vendor.",
               "sub": "You don’t call Microsoft, QuickBooks or your HR system. You call us. We fix most problems ourselves. If a vendor needs to step in, we contact them, explain the problem and follow up until it’s fixed.",
-              "body": [
-                {
-                  "_type": "block",
-                  "_key": "b145",
-                  "style": "normal",
-                  "markDefs": [],
-                  "children": [
-                    {
-                      "_type": "span",
-                      "_key": "sp146",
-                      "text": "One number to call, or email us or open a ticket in your client portal. We reply by the next business day, or within one business hour with Faster response. Your team doesn’t lose an afternoon figuring out whose problem it is.",
-                      "marks": []
-                    }
-                  ]
-                }
-              ]
+              "body": "One number to call, or email us or open a ticket in your client portal. We reply by the next business day, or within one business hour with Faster response. Your team doesn’t lose an afternoon figuring out whose problem it is."
             },
             {
               "_type": "vitops_section",
@@ -3621,7 +3621,7 @@
               "_type": "vitops_section",
               "_version": 1,
               "_key": "h157",
-              "layout": "stack",
+              "layout": "split",
               "heading": "All your software numbers in one place",
               "width": "spotlight",
               "kicker": "Business health dashboard",
@@ -3634,7 +3634,8 @@
                   "href": "/dashboard",
                   "variant": "cta"
                 }
-              ]
+              ],
+              "anchor": "dash"
             },
             {
               "_type": "vt_dashboard",

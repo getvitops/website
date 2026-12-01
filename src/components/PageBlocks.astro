@@ -8,6 +8,7 @@ import { blockTypeComponents } from '@getvitops/emdash/astro';
 import Compare from './blocks/Compare.astro';
 import Dashboard from './blocks/Dashboard.astro';
 import Estimate from './blocks/Estimate.astro';
+import Figure from './blocks/Figure.astro';
 import Hero from './blocks/Hero.astro';
 
 interface Props {
@@ -20,6 +21,7 @@ const components = defineBlockComponents<any>({
   vt_compare: Compare,
   vt_dashboard: Dashboard,
   vt_estimate: Estimate,
+  vt_figure: Figure,
 });
 ---
 

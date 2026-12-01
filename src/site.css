@@ -1243,3 +1243,187 @@ body {
   text-transform: none;
   color: var(--color-pine-400);
 }
+
+/* ── Figures (`Figure.astro`, block type `vt_figure`): flows and hub, copied from the Managed software mock ── */
+.vt-figure {
+  margin: 0;
+}
+.vt-figure__caption {
+  margin-block-start: var(--space-s);
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flows {
+  display: grid;
+  gap: var(--space-m);
+  margin-block-start: var(--space-l);
+}
+.vt-flows__row {
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.vt-flows__label {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-pine-400);
+}
+.vt-flows__line {
+  display: grid;
+  gap: var(--space-s);
+  align-items: center;
+}
+@container (min-width: 64rem) {
+  .vt-flows__line {
+    grid-template-columns: 16rem 9.5rem minmax(0, 1fr);
+    gap: var(--space-m);
+  }
+}
+.vt-flows__trigger {
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-pine-400);
+  border-radius: 0.75rem;
+  background: color-mix(in oklab, var(--color-pine-400) 8%, transparent);
+}
+.vt-flows__trigger b,
+.vt-flows__out b {
+  display: block;
+  font-weight: 600;
+}
+.vt-flows__trigger em,
+.vt-flows__out em {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-style: normal;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flows__arrow {
+  text-align: center;
+  color: var(--color-pine-400);
+}
+.vt-flows__arrow span {
+  display: block;
+  margin-block-start: 0.375rem;
+  font-size: var(--text-2xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flows__outs {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 48rem) {
+  .vt-flows__outs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.vt-flows__out {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: var(--space-s);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-flows__tick {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-block-start: 0.1rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.vt-figure__text em {
+  font-style: normal;
+  color: var(--color-pine-400);
+}
+.vt-figure__closing {
+  margin-block-start: var(--space-l);
+  font-size: var(--text-l);
+  line-height: 1.5;
+  max-inline-size: 48rem;
+}
+.vt-hub svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+}
+.vt-hub__line {
+  fill: none;
+  stroke: color-mix(in oklab, var(--color-pine-400) 40%, transparent);
+  stroke-width: 1.5;
+}
+.vt-hub__line--main {
+  stroke: var(--color-pine-400);
+  stroke-width: 2;
+}
+.vt-hub__node {
+  fill: var(--color-bg-neutral);
+  stroke: var(--color-border-neutral-muted);
+}
+.vt-hub__core {
+  fill: color-mix(in oklab, var(--color-pine-400) 8%, transparent);
+  stroke: var(--color-pine-400);
+}
+.vt-hub__label {
+  fill: var(--color-text-neutral);
+  font-size: 15px;
+}
+.vt-hub__label--strong {
+  font-weight: 600;
+}
+.vt-hub__core-label {
+  fill: var(--color-pine-400);
+  font-size: 18px;
+  font-weight: 600;
+}
+@container (min-width: 48rem) {
+  .vt-figure-section--split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: var(--space-xl);
+    align-items: center;
+  }
+}
+.vt-figure-section .section__head {
+  display: grid;
+  gap: var(--space-s);
+  align-content: start;
+}
+.vt-figure-section .vt-figure__text {
+  margin: 0;
+}
+
+/* ── Dashboard preview: cross-sell strip under the caption, and the section button on the right of the heading ── */
+.vt-crosssell {
+  display: flex;
+  gap: var(--space-xs);
+  align-items: baseline;
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-crosssell .vt-dot {
+  flex: none;
+}
+@container (min-width: 48rem) {
+  #dash .section__inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+}

@@ -1,0 +1,132 @@
+---
+import type { BV } from './types';
+// Code-owned illustrations (spec G6/G17): the copy and drawing live here, the `kind` picks which one.
+// Editors can change the kind and the caption, not the figure. One block type instead of one per figure;
+// new kinds are added here as pages need them. Built in HTML and inline SVG with real, selectable text.
+// See UPSTREAM.md items 8, 11 and 12 for what a generic block would need.
+//   flows: "Enter it once. It shows up everywhere." (Managed software)
+//   hub:   "One number for every vendor." (Managed software)
+import type { BlockComponentProps } from 'emdash/ui';
+
+type Props = BlockComponentProps<
+  BV<{ kind?: string; kicker?: string; heading?: string; sub?: string; body?: string; caption?: string }>
+>;
+const { value } = Astro.props;
+const kind = value.kind ?? 'flows';
+// A figure is a whole section: site-local blocks do not resolve inside a `vitops_section` body, so it carries its
+// own kicker, heading, text and caption (editable fields). `*word*` in a text field is the pillar accent.
+const accent = (text = '') => text.split(/\*([^*]+)\*/).map((part, i) => ({ part, em: i % 2 === 1 }));
+const paragraphs = (value.body ?? '').split(/\n\s*\n/).filter(Boolean);
+
+const flows = [
+  {
+    label: 'When you hire someone',
+    trigger: ['You add them to your HR system', 'Once, with their start date and role'],
+    outs: [
+      ['Email account created', 'Google, Microsoft 365 or Zoho'],
+      ['Added to team chat', 'Teams or Slack'],
+      ['Set up in payroll', 'Payworks or ADP'],
+    ],
+  },
+  {
+    label: 'When a customer books a job',
+    trigger: ['The job is booked', 'In Jobber or your booking tool'],
+    outs: [
+      ['Added to the schedule', 'Your team sees it right away'],
+      ['Invoice created', 'QuickBooks or Zoho Books'],
+      ['Customer saved', 'In your CRM'],
+    ],
+  },
+];
+
+// Hub: your team -> Vitops -> five vendors. Drawn in a fixed 580x340 box that scales as a whole.
+const vendors = ['Microsoft 365', 'QuickBooks', 'Rippling', 'Jobber', 'Zoho'];
+const vendorY = [40, 104, 170, 236, 300];
+---
+
+<section class="section region vt-figure-section" id={kind}>
+  <div class="centered">
+    <div class:list={['section__inner spotlight', kind === 'hub' && 'vt-figure-section--split']}>
+      <header class="section__head">
+        {value.kicker && <p class="section__kicker font-eyebrow">{value.kicker}</p>}
+        {value.heading && <h2 class="section__title font-title">{value.heading}</h2>}
+        {value.sub && <p class="section__sub font-lead">{value.sub}</p>}
+        {
+          kind === 'hub' &&
+            paragraphs.map((p) => (
+              <p class="vt-figure__text">
+                {accent(p).map(({ part, em }) => (em ? <em>{part}</em> : part))}
+              </p>
+            ))
+        }
+      </header>
+      {
+        kind === 'flows' && (
+          <figure class="vt-figure vt-flows fade-in slide-up animate-view">
+            {flows.map((row) => (
+              <div class="vt-flows__row">
+                <p class="vt-flows__label">{row.label}</p>
+                <div class="vt-flows__line">
+                  <div class="vt-flows__trigger">
+                    <b>{row.trigger[0]}</b>
+                    <em>{row.trigger[1]}</em>
+                  </div>
+                  <div class="vt-flows__arrow" aria-hidden="true">
+                    <svg width="56" height="14" viewBox="0 0 56 14">
+                      <path d="M0 7h50M44 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <span>Happens automatically</span>
+                  </div>
+                  <ul class="vt-flows__outs" role="list">
+                    {row.outs.map(([title, detail]) => (
+                      <li class="vt-flows__out">
+                        <span class="vt-flows__tick" aria-hidden="true">✓</span>
+                        <div>
+                          <b>{title}</b>
+                          <em>{detail}</em>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </figure>
+        )
+      }
+      {
+        kind === 'hub' && (
+          <figure class="vt-figure vt-hub fade-in slide-up animate-view">
+            <svg
+              viewBox="0 0 580 340"
+              role="img"
+              aria-label="Your team talks to Vitops, and Vitops talks to Microsoft 365, QuickBooks, Rippling, Jobber and Zoho"
+            >
+              <path class="vt-hub__line vt-hub__line--main" d="M110 170 L170 170" />
+              {vendorY.map((y) => (
+                <path class="vt-hub__line" d={`M320 170 C 380 170, 380 ${y}, 430 ${y}`} />
+              ))}
+              <rect class="vt-hub__node" x="0" y="147" width="110" height="46" rx="23" />
+              <text class="vt-hub__label vt-hub__label--strong" x="55" y="175" text-anchor="middle">Your team</text>
+              <rect class="vt-hub__core" x="170" y="128" width="150" height="84" rx="16" />
+              <text class="vt-hub__core-label" x="245" y="177" text-anchor="middle">Vitops</text>
+              {vendors.map((name, i) => (
+                <>
+                  <rect class="vt-hub__node" x="430" y={vendorY[i] - 22} width="150" height="44" rx="22" />
+                  <text class="vt-hub__label" x="505" y={vendorY[i] + 5} text-anchor="middle">{name}</text>
+                </>
+              ))}
+            </svg>
+          </figure>
+        )
+      }
+      {
+        value.caption && kind === 'flows' && (
+          <p class="vt-figure__text vt-figure__closing">
+            {accent(value.caption).map(({ part, em }) => (em ? <em>{part}</em> : part))}
+          </p>
+        )
+      }
+    </div>
+  </div>
+</section>

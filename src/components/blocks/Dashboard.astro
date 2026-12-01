@@ -29,10 +29,44 @@ const it: Tile[] = [
   { k: 'Staff using 2-step login', v: '25', of: 'of 25', d: 'Everyone protected', state: 'up' },
   { k: 'Open requests', v: '2', d: 'All systems running', state: 'up' },
 ];
-const groups = [
-  variant !== 'it' && { id: 'mk', label: 'Marketing', tiles: marketing },
-  variant !== 'marketing' && { id: 'it', label: 'Software', tiles: it },
-].filter(Boolean) as Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }>;
+// The software-only preview (Managed software page) splits its tiles into two labelled rows, as in the mock.
+const itOnly: Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }> = [
+  {
+    id: 'it',
+    label: 'Costs and licences',
+    tiles: [
+      { k: 'Software cost', v: '$1,840', d: 'per month', state: 'muted' },
+      { k: 'Licences in use', v: '22', of: 'of 25', d: '3 unused', state: 'warn' },
+      { k: 'Possible savings', v: '$96', d: 'per month', state: 'warn' },
+      { k: 'Apps managed', v: '14', d: 'All connected', state: 'up' },
+    ],
+  },
+  {
+    id: 'it',
+    label: 'Security and support',
+    tiles: [
+      { k: 'Staff using 2-step login', v: '25', of: 'of 25', d: 'Everyone protected', state: 'up' },
+      { k: 'Open requests', v: '2', d: 'All systems running', state: 'up' },
+      { k: 'New hire setup', v: '45', of: 'min', d: 'minutes on average', state: 'muted' },
+      { k: 'Last backup', v: '2', of: 'hrs', d: 'hours ago', state: 'up' },
+    ],
+  },
+];
+const groups = (
+  variant === 'it'
+    ? itOnly
+    : [
+        { id: 'mk', label: 'Marketing', tiles: marketing },
+        variant !== 'marketing' && { id: 'it', label: 'Software', tiles: it },
+      ].filter(Boolean)
+) as Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }>;
+// The other pillar's cross-sell line under the caption (single-pillar previews only).
+const crossSell =
+  variant === 'it'
+    ? { dot: 'bg-amber-300', text: 'Also use our Digital Marketing services? Your ads, leads and sales show up in the same dashboard.', href: '/digital-marketing', label: 'Explore Digital Marketing', link: 'text-amber-300' }
+    : variant === 'marketing'
+      ? { dot: 'bg-pine-400', text: 'Also use our Managed software services? Your costs, licences and security show up in the same dashboard.', href: '/managed-software', label: 'Explore Managed software', link: 'text-pine-400' }
+      : undefined;
 const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-neutral-muted' };
 ---
 
@@ -87,6 +121,17 @@ const stateClass = { up: 'text-pine-400', warn: 'text-amber-300', muted: 'text-n
           {value.caption_link_label && value.caption_link_href && (
             <a class="text-pine-400 underline" href={value.caption_link_href}>{value.caption_link_label} ›</a>
           )}
+        </p>
+      )
+    }
+    {
+      crossSell && (
+        <p class="spotlight vt-crosssell">
+          <i class={`vt-dot ${crossSell.dot}`} aria-hidden="true"></i>
+          <span>
+            {crossSell.text}{' '}
+            <a class={`${crossSell.link} underline`} href={crossSell.href}>{crossSell.label} ›</a>
+          </span>
         </p>
       )
     }
