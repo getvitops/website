@@ -1,5 +1,6 @@
 ---
 import type { BV } from './types';
+import { rootAttrs } from './attrs';
 import type { BlockComponentProps } from 'emdash/ui';
 import { resolveTone } from '@getvitops/emdash';
 
@@ -29,7 +30,7 @@ const spans = (value.heading ?? []).flatMap((b) => b.children ?? []);
 const withBreaks = (text = '') => text.split('\n');
 ---
 
-<header class="vt-hero region border-b border-neutral-muted">
+<header {...rootAttrs(value, ['vt-hero region border-b border-neutral-muted'])}>
   <div class="centered rhythm">
     <div class="spotlight rhythm">
       {value.eyebrow && <span class="font-eyebrow text-pine-400">{value.eyebrow}</span>}

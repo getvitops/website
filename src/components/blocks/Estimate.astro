@@ -1,5 +1,6 @@
 ---
 import type { BV } from './types';
+import { rootAttrs } from './attrs';
 // Code-owned cost estimator (local, watch): the prices live here, only the caption is
 // editable. Keep the figures in step with the pricing page (seed `pricing` page).
 // Native radios, checkboxes and number inputs carry the state; the script only does the sum.
@@ -61,7 +62,7 @@ const marketing: [string, string, string, string?][] = [
 ];
 ---
 
-<div class="vt-bleed">
+<div {...rootAttrs(value, ['vt-bleed'])}>
   <div class="centered">
     <form class="spotlight vt-est rhythm" data-pricing={JSON.stringify(PRICING)} novalidate>
       {value.caption && <p class="text-neutral-muted">{value.caption}</p>}

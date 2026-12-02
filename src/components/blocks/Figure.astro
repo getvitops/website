@@ -1,5 +1,6 @@
 ---
 import type { BV } from './types';
+import { rootAttrs } from './attrs';
 // Code-owned illustrations (spec G6/G17): the copy and drawing live here, the `kind` picks which one.
 // Editors can change the kind and the caption, not the figure. One block type instead of one per figure;
 // new kinds are added here as pages need them. Built in HTML and inline SVG with real, selectable text.
@@ -16,6 +17,7 @@ type Props = BlockComponentProps<
 >;
 const { value } = Astro.props;
 const kind = value.kind ?? 'flows';
+const root = rootAttrs(value, ['section region vt-figure-section']);
 // A figure is a whole section: site-local blocks do not resolve inside a `vitops_section` body, so it carries its
 // own kicker, heading, text and caption (editable fields). `*word*` in a text field is the pillar accent.
 const accent = (text = '') => text.split(/\*([^*]+)\*/).map((part, i) => ({ part, em: i % 2 === 1 }));
@@ -97,7 +99,7 @@ const industries: Array<{ name: string; line: string; tiles: Mt[] }> = [
 ];
 ---
 
-<section class="section region vt-figure-section" id={kind}>
+<section {...root} id={root.id ?? kind}>
   <div class="centered">
     <div class:list={['section__inner spotlight', kind === 'hub' && 'vt-figure-section--split']}>
       <header class="section__head">

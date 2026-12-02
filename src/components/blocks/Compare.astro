@@ -1,5 +1,6 @@
 ---
 import type { BV } from './types';
+import { rootAttrs } from './attrs';
 // Code-owned illustration (spec Home 4): the "lost lead" story, two companies vs. one team, told as a
 // four-step timeline for the same customer. The copy is part of the figure and lives here; the block
 // keeps its `caption` field only so existing content stays valid (not shown). Name stays `vt_compare`
@@ -7,6 +8,7 @@ import type { BV } from './types';
 import type { BlockComponentProps } from 'emdash/ui';
 
 type Props = BlockComponentProps<BV<{ caption?: string }>>;
+const { value } = Astro.props;
 
 interface Step {
   text: string;
@@ -29,7 +31,7 @@ const together: Step[] = [
 ];
 ---
 
-<div class="vt-bleed fade-in slide-up animate-view">
+<div {...rootAttrs(value, ['vt-bleed fade-in slide-up animate-view'])}>
   <div class="centered">
     <div class="spotlight split flex-col @md:flex-row gap-m vt-story">
       <section class="vt-story__side vt-story__side--apart" aria-label="With two separate companies">

@@ -1,5 +1,6 @@
 ---
 import type { BV } from './types';
+import { rootAttrs } from './attrs';
 // A whole page section: text on one side and a "panel" on the other (a checklist, a before/after pair, a table, a
 // request timeline, a recommendation card...). Used by the Managed software detail pages for the mock-ups in the
 // design. Everything is editable text, so no copy lives in code. Top-level only: site-local blocks do not resolve
@@ -55,7 +56,7 @@ const cell = (c: string) => {
 };
 ---
 
-<section class:list={['section region vt-panel-section', `vt-panel-section--${layout}`]}>
+<section {...rootAttrs(value, ['section region vt-panel-section', `vt-panel-section--${layout}`])}>
   <div class="centered">
     <div class="section__inner spotlight">
       <header class="section__head">
