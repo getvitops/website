@@ -14,7 +14,7 @@ design system. Public pages render on demand and are cached at the edge; the Wor
 - Prefer framework classes (`centered`, `region`, `rhythm`, `subgrid`, `cluster`, `font-*`)
   over bespoke CSS. `vpr lint:design` enforces it. Details: `vitops-design-system` skill.
 - Public pages render on demand (no `prerender`) and set `Astro.cache.set(cacheHint)`, so Workers Cache serves them and EmDash purges the affected tags on publish: a publish is live on the next request with no build. A new public route must set the cache hint too. The contact
-  form (`src/pages/api/track.ts`) is the one on-demand route. Don't remove the Worker cron
+  form (`src/pages/api/track.ts`) is the endpoint that takes POSTs. Don't remove the Worker cron
   trigger in `wrangler.jsonc`. Hosting comes from `vitopsHosting()`; never hard-code an adapter.
 - `SETUP.html` is the onboarding checklist: tick a box only for a step you completed, never a
   human-only one.
@@ -60,7 +60,8 @@ EmDash skills are installed per project: `vp dlx skills add emdash-cms/skills --
 
 Lessons from building it that the generic rules above don't state:
 
-- **Diff your markup against the component list before writing any renderer.** Run `vp exec vitops docs components` and `vp exec vitops docs blocks`. A hand-rolled stats figure was built next to an existing `Counter`, and an upstream block (`vitops_stats`) arrived later; check first, every time.
+- **Diff your markup against the component list before choosing how to build a section.** Run `vp exec vitops docs components` and `vp exec vitops docs blocks`. A hand-rolled stats figure was built next to an existing `Counter`, and an upstream block (`vitops_stats`) arrived later; check first, every time.
+- **Bespoke sections are not new block types.** Do not add `vt_*` block types or renderers. Compose with `vitops_*` blocks; where that can't reach the mockup, use an HTML block (Tier 1 classes, `wc-*` elements, its CSS tab) or a widget area for anything shared across pages. If the CMS still can't reach it, publish the closest CMS version, write the exact gap into `DEV-HANDOFF.md` and carry on; never block an editor on a deploy. The existing `vt_*` blocks are frozen site code (see `UPSTREAM.md`).
 - **`tone` select options are static** in EmDash, so they cannot follow `vitops.json` at runtime; the toolkit's `tones/list` route fills them for the admin. A site-local block must not hard-code a site's palette names into a seed option list.
 - **Site-specific decorations stay site-local.** The line-grid backdrop was dropped for a minimal look; keep decoration light (heroes and bands, no patterns).
 - **Comparing against the design mocks:** copy the mock HTML files into `mocks/` (gitignored), then run `vp exec node scripts/compare-mocks.mjs` (add `--only=about,funding` for a subset, `--site=` for another origin). It writes `.compare/<name>.png` (mock left, live page right) and `.compare/summary.md`, which ranks pages by height ratio and counts sections, headings and icons. Read the side-by-sides for the worst pages. Copy and the grid backdrop differ on purpose, so judge structure, spacing and type, not pixels.

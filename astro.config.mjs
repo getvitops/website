@@ -32,7 +32,7 @@ export default defineConfig({
   adapter,
   // Public pages render on demand and are cached at the edge (Workers Cache). EmDash tags each
   // response from the content it read and purges those tags when an editor publishes, so a
-  // publish is visible on the next request with no build. See AGENTS.md "Rendering and freshness".
+  // publish is visible on the next request with no build. See AGENTS.md.
   cache: { provider: cacheCloudflare() },
   image: {
     layout: 'constrained',

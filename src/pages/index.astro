@@ -15,7 +15,7 @@ type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
 // EmDash merges the plugin's block components into <PortableText>.
 //
 // Rendered on demand and cached at the edge. EmDash tags the response from the content it read and
-// purges those tags on publish, so a publish is live on the next request (AGENTS.md "Rendering and freshness").
+// purges those tags on publish, so a publish is live on the next request (AGENTS.md).
 
 const { entry: page, cacheHint } = await getEmDashEntry('pages', 'home');
 if (Astro.cache?.enabled) Astro.cache.set(cacheHint);

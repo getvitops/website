@@ -162,7 +162,7 @@ content path.
 
 ## Local block registry
 
-All site-local blocks are `local (watch)`: retire each when its upstream shape ships.
+All site-local blocks are `local (frozen)`: they are bespoke site code, not upstream candidates. Add no new `vt_*` types; compose with `vitops_*` blocks, HTML blocks and widget areas instead. Retire one only when its content can be rebuilt from those.
 
 | Local block    | What it is                                         | Verdict           | Upstream shape                                                                                       |
 | -------------- | -------------------------------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------- |
