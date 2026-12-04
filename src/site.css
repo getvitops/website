@@ -2433,8 +2433,16 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 /* Item 16, "Where the line sits" (Bookkeeping, tick-outline): small mono titles, compact rows,
    pine ticks in the first card and grey bullets in the second. */
 .vt-nots.tick-outline > .card {
+  /* The subgrid gives each card 4 rows but it only has a title and a list: use 2 so no empty rows. */
+  grid-row: span 2;
   gap: 0.6rem;
-  padding: 1.25rem 1.4rem;
+  padding: 1.625rem 1.75rem;
+}
+.vt-nots.tick-outline > .card:first-child {
+  border-color: #81b9a166;
+}
+.vt-nots.tick-outline > .card:first-child .card__title {
+  color: var(--color-pine-400);
 }
 .vt-nots.tick-outline > .card .card__title {
   font-family: var(--font-mono);
@@ -2447,16 +2455,20 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .vt-nots.tick-outline .list--check {
   display: grid;
-  gap: 0.35rem;
+  align-content: start;
+  gap: 0.625rem;
 }
 .vt-nots.tick-outline .list--check .list__item {
   margin: 0;
-  padding-block: 0.2rem;
+  padding-block: 0;
   border: 0;
-  font-size: 0.875rem;
+  gap: 0;
+  font-size: 1rem;
 }
 .vt-nots.tick-outline .list--check .list__item::before {
   content: '✓';
+  inline-size: 1rem;
+  margin-inline-end: 0.375rem;
   border: 0;
   background: none;
   color: var(--color-pine-400);
@@ -3445,6 +3457,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border-inline-start: 1px solid var(--color-border-neutral-muted);
 }
 .vt-pitems span {
+  gap: 0;
   font-size: 1rem;
 }
 /* --- Stats --- */
@@ -3714,6 +3727,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 1rem;
 }
 .vt-legal__text {
+  gap: 0;
   font-size: 1rem;
   line-height: 1.65;
   color: var(--color-text-neutral-muted);
