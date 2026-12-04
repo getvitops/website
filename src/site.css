@@ -438,8 +438,9 @@
   letter-spacing: var(--display-ls, -0.035em);
 }
 
-/* Stat tiles in the mocks: the figure sits left in the family colour, the label and source line beside it. */
-.stats--tiles .stats__item {
+/* Stat tiles in the mocks: the figure sits left in the family colour, the label and source line beside it.
+   Not for `layout: inline` (handoff item 17), whose figure-beside-text grid comes from the toolkit. */
+.stats--tiles:not(.stats--inline) .stats__item {
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto;
   row-gap: 0.5rem;
@@ -1263,6 +1264,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   :is(#industries, #talk, #approach) .section__body > :not(p):not(a) {
     grid-column: 2;
     grid-row: 1 / -1;
+  }
+  /* Handoff item 7: `split_align: title` starts the right column level with the heading, not the kicker. */
+  #industries.section--align-title .section__body > :not(p):not(a) {
+    grid-row: 2 / -1;
   }
   :is(#industries, #talk, #approach) .section__body > :is(p, a) {
     grid-column: 1;
@@ -2618,6 +2623,12 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .vt-fit--amber > .card {
   border-inline-start-color: var(--color-amber-300);
+}
+/* Handoff item 31: vitops.json's steps `base` sets --steps-marker-size/--steps-line-width on every `.steps`,
+   which hides `steps--compact`'s smaller fallbacks. Give compact steps the toolkit's compact sizes back. */
+.steps.steps--compact {
+  --steps-marker-size: 1.375rem;
+  --steps-line-width: 1px;
 }
 /* "Your first funding call": the steps as a vertical checklist panel with a header and a full progress bar. */
 .steps.vt-call {
