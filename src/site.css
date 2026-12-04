@@ -307,12 +307,27 @@
   padding: 1.75rem;
   gap: 1rem;
 }
-/* Four across only: the tiles share the grid's rows, so a row gap is the space inside a tile. Where the
-   framework stacks them (under 60rem) the same gap is what separates one tile from the next, so keep it. */
-@media (width >= 60rem) {
-  .vt-portal .vt-tiles {
-    row-gap: 0;
+/* The tiles share the grid's rows, so a row gap is also the space inside each tile: keep it at 0 and,
+   where the framework stacks them (2 across under 60rem, 1 under 40rem), space the rows with a margin. */
+.vt-portal .vt-tiles {
+  row-gap: 0;
+}
+@media (max-width: 59.99rem) {
+  .vt-portal .vt-tile:nth-child(n + 3) {
+    margin-block-start: var(--space-s);
   }
+}
+@media (max-width: 39.99rem) {
+  .vt-portal .vt-tile:nth-child(n + 2) {
+    margin-block-start: var(--space-s);
+  }
+}
+/* 16px from a group heading to its tiles, and the mockup's line height in the tiles (the theme's is ~1.55). */
+.vt-portal__body h3 {
+  margin-block-end: 1rem;
+}
+.vt-portal .vt-tile > * {
+  line-height: 1.3;
 }
 .vt-portal .vt-tile {
   padding: 1.125rem 1.25rem;
