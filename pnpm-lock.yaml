@@ -189,16 +189,16 @@ importers:
         version: 1.6.0(842fcf8c41a2fed6570d5c0a50bb2c9b)
       '@getvitops/astro':
         specifier: alpha
-        version: 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)
+        version: 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)
       '@getvitops/core':
         specifier: alpha
-        version: 9.0.0-alpha.15
+        version: 9.0.0-alpha.16
       '@getvitops/emdash':
         specifier: alpha
-        version: 2.0.0-alpha.16(0ba9e584c98478cc5a5fbe5b5304e8bb)
+        version: 2.0.0-alpha.17(d4d6cc0bcca0b301cb74d832b721eb3c)
       '@getvitops/skills':
         specifier: alpha
-        version: 0.1.0-alpha.6
+        version: 0.1.0-alpha.7
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))
@@ -229,7 +229,7 @@ importers:
         version: 4.20260702.1
       '@getvitops/cli':
         specifier: alpha
-        version: 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+        version: 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
       '@iconify-json/fa7-solid':
         specifier: ^1.2.5
         version: 1.2.5
@@ -1085,8 +1085,8 @@ packages:
   '@formatjs/intl-localematcher@0.6.2':
     resolution: {integrity: sha512-XOMO2Hupl0wdd172Y06h6kLpBz6Dv+J4okPLl4LPtzbr8f66WbIoy4ev98EBuZ6ZK4h5ydTN6XneT4QVpD7cdA==}
 
-  '@getvitops/astro@9.0.0-alpha.15':
-    resolution: {integrity: sha512-5awtZnOzbg6Vg63FfyO8xKYOdDwRJdE7jAXPKHKuAv/i2JpWVTy74Md3sU4TNjO3F+aCrS++DvljSe4i3boMVw==}
+  '@getvitops/astro@9.0.0-alpha.16':
+    resolution: {integrity: sha512-4zWs2wzZ+wypI6/3/EojtCiuPouFnqcbR+bppoRo1eamIUGu7EkdlhauJm2c7tRHE13Q8eBWisG+HPxmXZe85g==}
     engines: {node: '>=24'}
     peerDependencies:
       '@astrojs/sitemap': '>=3.6'
@@ -1104,25 +1104,26 @@ packages:
       tailwindcss:
         optional: true
 
-  '@getvitops/cli@9.0.0-alpha.15':
-    resolution: {integrity: sha512-j208lRtqKbJZcTiiKqBePeV5c0a7BuyUmqXy0Jfd93hGkhpznKTj1OHNDliazVKLxEb3UxkcMOfJlqkKQyxyPw==}
+  '@getvitops/cli@9.0.0-alpha.16':
+    resolution: {integrity: sha512-PHnywNYNZTWfPdYTHKdwrEmVxLimHTbP9pRf5ERrDI6V8gQtkiMPkC/MrG6KdP1nwGgNnfftpquPYKc7JZiIPg==}
     engines: {node: '>=24'}
     hasBin: true
 
-  '@getvitops/config@9.0.0-alpha.15':
-    resolution: {integrity: sha512-YpGzsRW5hmUIVHBUd7zVhwSgMT3S2pDBUyflHWYOeSnkzapqiqkjjWQcB33mDqoXSoqN9E10t25B0B8YiarrKA==}
+  '@getvitops/config@9.0.0-alpha.16':
+    resolution: {integrity: sha512-9oV9MyvrkAR6dHUwT0yju695zE2YMFpT1Z3DmtEyj0SJrFxgCrutJwWxkT7ocVCmkmfb+64W1bB/I5+cV/vDdQ==}
     engines: {node: '>=24'}
 
-  '@getvitops/core@9.0.0-alpha.15':
-    resolution: {integrity: sha512-O2jsmxA7W0sh7Jj+taPTScbChEw0MuAxGMlX94TNQxqWw70+Q41yrj3o96OjwOung4BQ/cj4k7do2pXtUJrxvQ==}
+  '@getvitops/core@9.0.0-alpha.16':
+    resolution: {integrity: sha512-MkG5CzzroezZadmh4jySdpaVgcnaXi8huJAi+eBeiSl+CvdhpUOeDm+fS8fqIlVCyJKXkQe19bKnvJLNmKrRtA==}
     engines: {node: '>=24'}
 
-  '@getvitops/emdash@2.0.0-alpha.16':
-    resolution: {integrity: sha512-pM8xH01OSrnLC35kUN91w05A4crSruzmACdSpkkjbeX3f8U0zFwrRcW29xHg4/OtWqFfE9cCED8OroLZkR8N0g==}
+  '@getvitops/emdash@2.0.0-alpha.17':
+    resolution: {integrity: sha512-8mhnMXtAdX+ytwz4SWERh86P/sDPxpjGlU0dmsS+bfqLDX2LbGl5AaJ0MdaswzSr9/nhA6jcOYQF8eiITp0Qdg==}
     engines: {node: '>=24'}
     peerDependencies:
       '@astrojs/cloudflare': '>=14'
       '@astrojs/react': '>=7'
+      '@emdash-cms/admin': '>=1.5.0 <2'
       '@emdash-cms/cloudflare': '>=1.3.0 <2'
       '@getvitops/astro': '>=9.0.0-alpha.6'
       '@getvitops/core': '>=9.0.0-alpha.6'
@@ -1144,16 +1145,16 @@ packages:
       react-dom:
         optional: true
 
-  '@getvitops/generator@9.0.0-alpha.15':
-    resolution: {integrity: sha512-/tloKdZxMj0C9UmTukTSkfsOcW2hRf2DU4eq3VApj791m0D+VQq4f+QLz+8kPMN9vmNdEtI028MKRWhPOUcF1Q==}
+  '@getvitops/generator@9.0.0-alpha.16':
+    resolution: {integrity: sha512-Rh2zwWu/AZOLL1cofmrjpM2L5JB2LuMPw5XiiQ97VshD9kD4XxTtaawZtfPfJJsb+/ORjbiTadpw9uy1dyW0XQ==}
     engines: {node: '>=24'}
 
-  '@getvitops/skills@0.1.0-alpha.6':
-    resolution: {integrity: sha512-OBXetD0hZpIxyT4v7Dour/cKUrvNkNdIYxw7JoOfMz584xdA5weD1vcaXapFPdy7c7T9GD3/7DsvwzgaDVsSyA==}
+  '@getvitops/skills@0.1.0-alpha.7':
+    resolution: {integrity: sha512-4mjICB0zLmrpHcniHIWaz+c2eAuN9Bgp/L3MxUNkTiMPsRqKilKmHSmY37kuo9Vop80id+hZz1IUwQGGq3mhdA==}
     engines: {node: '>=24'}
 
-  '@getvitops/utils@9.0.0-alpha.15':
-    resolution: {integrity: sha512-TAGi+Rm4AUq4XIaWyLsOscwZJe64wTZgtdeZfPnD5IJeRlAi4gi//+Wz5wzSi9uOe66EYvZBrpWwf0FIL3EIYQ==}
+  '@getvitops/utils@9.0.0-alpha.16':
+    resolution: {integrity: sha512-LBv4MSndWIltZF0+9KPexI/reNPOxcG2zWxNSfPu4Nsv/DB8mxQl2DJ04hZIi+cLixx+KWuFPLMG1aNMFdxIqw==}
     engines: {node: '>=24'}
     peerDependencies:
       '@axe-core/playwright': '>=4.10.0'
@@ -1167,8 +1168,8 @@ packages:
       playwright:
         optional: true
 
-  '@getvitops/vite@9.0.0-alpha.15':
-    resolution: {integrity: sha512-URbuHnMosTIrswSSH0Q6DarZcK5VDimfl6biWn2ib+NsTVhQ5bul/AL5ZTJ2+jSwMinwh9192JjeaY4Cwe6lRw==}
+  '@getvitops/vite@9.0.0-alpha.16':
+    resolution: {integrity: sha512-MRqMoQwwWlxBSvdZz/gP/TI1bLU3yfNlVURCUCSZCGspfmjaV+onVlT3QIaU/rICwHBv5WrOBVrnGRB/1xvj7w==}
     engines: {node: '>=24'}
     peerDependencies:
       vite: '>=5'
@@ -6588,13 +6589,13 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@getvitops/astro@9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)':
+  '@getvitops/astro@9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)':
     dependencies:
-      '@getvitops/config': 9.0.0-alpha.15
-      '@getvitops/core': 9.0.0-alpha.15
-      '@getvitops/generator': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
-      '@getvitops/utils': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
-      '@getvitops/vite': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/config': 9.0.0-alpha.16
+      '@getvitops/core': 9.0.0-alpha.16
+      '@getvitops/generator': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/utils': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/vite': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
       astro: 7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)
     optionalDependencies:
       '@tailwindcss/vite': 4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))
@@ -6606,35 +6607,37 @@ snapshots:
       - playwright
       - vite
 
-  '@getvitops/cli@9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
+  '@getvitops/cli@9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
     dependencies:
-      '@getvitops/generator': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
-      '@getvitops/utils': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/generator': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/utils': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
     transitivePeerDependencies:
       - '@axe-core/playwright'
       - '@types/node'
       - lighthouse
       - playwright
 
-  '@getvitops/config@9.0.0-alpha.15':
+  '@getvitops/config@9.0.0-alpha.16':
     dependencies:
       '@zod/mini': 4.6.7(zod@4.6.7)
       zod: 4.6.7
 
-  '@getvitops/core@9.0.0-alpha.15': {}
+  '@getvitops/core@9.0.0-alpha.16': {}
 
-  '@getvitops/emdash@2.0.0-alpha.16(0ba9e584c98478cc5a5fbe5b5304e8bb)':
+  '@getvitops/emdash@2.0.0-alpha.17(d4d6cc0bcca0b301cb74d832b721eb3c)':
     dependencies:
-      '@getvitops/astro': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)
-      '@getvitops/generator': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
-      '@getvitops/utils': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@emdash-cms/admin': 1.6.0(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(echarts@6.1.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.43.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
+      '@getvitops/astro': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)(tailwindcss@4.3.5)
+      '@getvitops/generator': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/utils': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
       astro: 7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)
       emdash: 1.6.0(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity@2.0.2(@atcute/lexicons@2.1.1)(typescript@6.0.3))(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(date-fns@4.4.0)(echarts@6.1.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.43.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+      sanitize-html: 2.18.2
     optionalDependencies:
       '@astrojs/cloudflare': 14.4.9(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(astro@7.4.13(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(workerd@1.20261123.1)(wrangler@4.167.0(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.6)(vitest@5.0.5))(yaml@2.9.1)
       '@astrojs/react': 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@emdash-cms/cloudflare': 1.6.0(842fcf8c41a2fed6570d5c0a50bb2c9b)
-      '@getvitops/core': 9.0.0-alpha.15
+      '@getvitops/core': 9.0.0-alpha.16
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -6643,10 +6646,10 @@ snapshots:
       - lighthouse
       - playwright
 
-  '@getvitops/generator@9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
+  '@getvitops/generator@9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
     dependencies:
-      '@getvitops/config': 9.0.0-alpha.15
-      '@getvitops/utils': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/config': 9.0.0-alpha.16
+      '@getvitops/utils': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
       '@iconify/utils': 3.1.7
       '@zod/mini': 4.6.7(zod@4.6.7)
       lightningcss: 1.33.0
@@ -6657,11 +6660,11 @@ snapshots:
       - lighthouse
       - playwright
 
-  '@getvitops/skills@0.1.0-alpha.6': {}
+  '@getvitops/skills@0.1.0-alpha.7': {}
 
-  '@getvitops/utils@9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
+  '@getvitops/utils@9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
     dependencies:
-      '@getvitops/config': 9.0.0-alpha.15
+      '@getvitops/config': 9.0.0-alpha.16
       colorjs.io: 0.5.2
       parse5: 8.1.1
       png-to-ico: 3.0.2
@@ -6674,10 +6677,10 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@getvitops/vite@9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
+  '@getvitops/vite@9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)':
     dependencies:
-      '@getvitops/generator': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
-      '@getvitops/utils': 9.0.0-alpha.15(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/generator': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
+      '@getvitops/utils': 9.0.0-alpha.16(@axe-core/playwright@4.14.0(playwright-core@1.65.1))(@types/node@26.6.6)(lighthouse@13.6.0(supports-color@10.2.2))(playwright@1.65.1)
       vite: '@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.6)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)'
     transitivePeerDependencies:
       - '@axe-core/playwright'
