@@ -3792,3 +3792,37 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
     white-space: normal;
   }
 }
+
+/* Phone check 2026-12-03, three small fixes:
+   1. Ads table: tighter cell padding on phones, so the table fits the panel instead of running into its
+      edge (the addresses still wrap at their hyphens).
+   2. A split section with its own wide column gap (Funding "We'll tell you before you apply", 4rem) keeps
+      the normal stacked spacing on phones. */
+@media (width < 40rem) {
+  .vt-panel__table :is(th, td):not(:first-child) {
+    padding-inline: 0.5rem;
+  }
+  .vt-panel__table :is(th, td):first-child {
+    padding-inline-end: 0.5rem;
+  }
+}
+@media (width < 48rem) {
+  .section--split[style*='--section-split-gap'] .section__inner {
+    row-gap: var(--space-xl);
+  }
+}
+/* 3. A panel that mixes dot rows with and without a tag (SEO client portal: "3 Choose topics", "Live pages")
+   is a list with counts, not a time column: keep each row's dot, and put the count on the right. (A row
+   without a tag ends with its text; :has() cannot nest, so that is how it is detected.) */
+.vt-panel:has(.vt-panel__row.has-dot > .vt-panel__text:last-child)
+  .vt-panel__row.has-dot:has(> .vt-panel__tag)
+  > .vt-panel__mark {
+  display: block;
+}
+.vt-panel:has(.vt-panel__row.has-dot > .vt-panel__text:last-child)
+  .vt-panel__row.has-dot:has(> .vt-panel__tag)
+  > .vt-panel__tag {
+  order: 0;
+  margin-inline-start: auto;
+  min-inline-size: 0;
+}
