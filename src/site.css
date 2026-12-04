@@ -5,9 +5,10 @@
 :root {
   /* Mockup content width is 1200px; the framework's spotlight track defaults to 120ch. */
   --width-spotlight: 75rem;
-  /* Mockup sections use 112px of vertical padding. */
-  --region-space-min: 2.5rem;
-  --region-space-max: 4.5rem;
+  /* Mockup sections use 112px of vertical padding. DEV-HANDOFF item 8 (2.5rem/4.5rem) was withdrawn on
+     2026-12-02: the site keeps this original spacing. */
+  --region-space-min: 3.5rem;
+  --region-space-max: 7rem;
 }
 
 /* Hero glow, top right */
@@ -2215,7 +2216,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   position: absolute;
   inset-block-start: var(--space-m);
   inset-inline-end: var(--space-m);
-  max-inline-size: 7rem;
+  /* DEV-HANDOFF item 3: size to the price, and stack a second tag ("+ ad spend") under it. */
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 0.125rem;
   text-align: end;
 }
 .vt-adds > .card .tag {
@@ -2225,6 +2229,12 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-text-neutral);
   font-weight: 600;
   white-space: normal;
+}
+/* The second price tag ("+ ad spend") is smaller than the price. */
+.vt-adds > .card .tag + .tag {
+  font-size: var(--text-s);
+  font-weight: 500;
+  white-space: nowrap;
 }
 .vt-adds > .card .cta {
   justify-self: start;
@@ -2246,7 +2256,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 @media (max-width: 40rem) {
   .vt-adds > .card .cluster {
     position: static;
-    max-inline-size: none;
+    align-items: flex-start;
     text-align: start;
   }
   .vt-adds > .card .card__title {
@@ -2288,9 +2298,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border-color: var(--color-amber-300);
   color: var(--color-amber-300);
 }
-.vt-strip--link .cta {
+/* DEV-HANDOFF item 12: as specific as `.callout.vt-strip .cta` above, so the plain link wins. */
+.callout.vt-strip.vt-strip--link .cta {
   border: 0;
   background: transparent;
+  padding: 0;
   font-weight: 600;
 }
 #software .callout.vt-strip {
@@ -3002,23 +3014,26 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-weight: 600;
 }
 /* Pricing strip under service pages (spec G7): the card, then one line with a coloured dot. */
+/* DEV-HANDOFF item 14: block flow (no odd gaps around the links), 15px text, and a half-amber,
+   half-pine dot because the dashboard covers both services. */
 #pstrip .section__body > p {
-  display: flex;
-  gap: 0.6rem;
-  align-items: baseline;
+  display: block;
+  position: relative;
+  padding-inline-start: 1.15rem;
   color: var(--color-text-neutral-muted);
-  font-size: var(--text-s);
+  font-size: 0.9375rem;
+  line-height: 1.55;
 }
-#pstrip .section__body > p::before {
+#pstrip .section__body > p::before,
+[data-pillar='marketing'] #pstrip .section__body > p::before {
   content: '';
-  flex: none;
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
   inline-size: 0.5rem;
   block-size: 0.5rem;
   border-radius: 50%;
-  background: var(--color-pine-400);
-}
-[data-pillar='marketing'] #pstrip .section__body > p::before {
-  background: var(--color-amber-300);
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
 }
 .vt-panel__val {
   flex: none;
@@ -3664,4 +3679,105 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .vt-legal__text a {
   color: var(--color-pine-400);
+}
+
+/* ── DEV-HANDOFF fixes (2026-12-03) ───────────────────────────────────────────────────────────────── */
+
+/* Item 18: on marketing pages every button, link and icon is amber. Green stays for "good" values
+   (good panels, `.is-good` rows), and for links to Managed software pages. */
+/* a. Decorative bullet dots (SEO, Data privacy, Website accessibility lists). */
+[data-pillar='marketing']
+  .vt-panel:not(.vt-panel--good)
+  .vt-panel__row.has-dot:not(.is-good)
+  .vt-panel__mark {
+  background: var(--color-amber-300);
+}
+/* b. Button pills inside mock emails and posts (light panels only; dark panels keep the pine "good" pill). */
+[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag {
+  background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  color: var(--color-amber-300);
+}
+/* c. Panel stat figures ("50+ employees in Ontario"). */
+[data-pillar='marketing'] .vt-pstats b {
+  color: var(--color-amber-300);
+}
+/* d. "Estimate your cost ›" under the sample dashboard (only that link; Managed software links stay pine). */
+[data-pillar='marketing'] .font-caption a.text-pine-400[href='/estimate'] {
+  color: var(--color-amber-300);
+}
+/* e. The header's "Talk to us" button, with matching hover and focus states. */
+[data-pillar='marketing'] .masthead .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+@media (hover: hover) {
+  [data-pillar='marketing'] .masthead .cta:hover {
+    background-color: color-mix(in oklab, var(--color-amber-300) 85%, white);
+  }
+}
+[data-pillar='marketing'] .masthead .cta:focus-visible {
+  box-shadow: 0 0 0 3px var(--color-amber-300);
+}
+
+/* Item 19: a panel caption goes to the row after the list only when the section has a list. Without one,
+   rows 2–20 are empty but still add their gaps, which pushed the caption ~500px down. */
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):not(
+    :has(.vt-pitems)
+  )
+  .vt-figure__cap {
+  grid-area: auto / 1 / auto / -1;
+}
+
+/* Item 20: light (white) panels set their own dark text, so titles and notes written for the dark theme
+   stay readable. Good and bad panels keep their status colours. */
+.vt-panel--light:not(.vt-panel--good, .vt-panel--bad) .vt-panel__bar b,
+.vt-panel--light .vt-panel__text b,
+.vt-panel--light .vt-panel__foot b:not(.is-good, .is-bad, .is-warn),
+.vt-panel--light .vt-panel__foot .is-note {
+  color: #1c2330;
+}
+
+/* Item 27: the amber highlights lose to the theme's general tone rules, so match their specificity
+   (and win by coming later). */
+.vt-vs > .card.tone:last-child {
+  border-color: var(--color-amber-300);
+}
+.callout.vt-note.tone:not(.tone--solid) {
+  border-inline-start-color: var(--color-amber-300);
+}
+
+/* Item 28: the closing call-to-action text is one width (620px, centred) on every page. The toolkit's
+   `--callout-text-measure` replaces a per-page setting. */
+.callout.vt-ctab {
+  --callout-text-measure: 38.75rem;
+}
+.callout.vt-ctab .callout__text {
+  margin-inline: auto;
+}
+
+/* Item 34.2: on phones the 3-panel → arrows sat past the right edge (11px sideways scroll). Point them
+   down between the stacked panels instead. */
+@media (width < 64rem) {
+  .vt-panels[style*='--vt-panels:3'] {
+    column-gap: 0;
+  }
+  .vt-panels[style*='--vt-panels:3'] > .vt-panel:not(:last-child)::after {
+    content: '↓';
+    inset-inline-end: auto;
+    top: auto;
+    bottom: -1.6rem;
+    left: 50%;
+    translate: -50% 0;
+  }
+}
+/* Item 34.3: the Ads "Three examples" table scrolls inside its panel instead of being cut off. */
+@media (width < 40rem) {
+  .vt-panel:has(.vt-panel__table) {
+    overflow-x: auto;
+  }
+  .vt-panel__table td:first-child {
+    white-space: normal;
+  }
 }
