@@ -2430,6 +2430,16 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-text-neutral-muted);
   border-color: #ffffff40;
 }
+/* Handoff item 5: the card's `marker` ("–") shows in the circle. The G5 tick rule sets content "✓" at the same
+   specificity as the toolkit's `.list--marker` rule and comes later, so it hid the marker. Scoped to About's cards:
+   Bookkeeping's `tick-outline` keeps its ✓, and Managed software's team cards are left for item 1. */
+.vt-nots:not(.tick-outline) .list--check.list--marker .list__item::before {
+  content: var(--list-marker, '✓');
+}
+/* Handoff item 6: "Where we work" keeps a gap between its two paragraphs, as in the mockup. */
+.vt-nots > .card .card__body > p + p {
+  margin-block-start: 0.875rem;
+}
 /* Item 16, "Where the line sits" (Bookkeeping, tick-outline): small mono titles, compact rows,
    pine ticks in the first card and grey bullets in the second. */
 .vt-nots.tick-outline > .card {
