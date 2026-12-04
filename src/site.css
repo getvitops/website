@@ -268,6 +268,11 @@
   background: var(--color-pine-400);
   outline: 4px solid color-mix(in oklab, var(--color-pine-400) 20%, transparent);
 }
+/* Marketing pages: the "Updated" live dot is amber, as in the Digital marketing mockup (owner, 2026-12-04). */
+[data-pillar='marketing'] .vt-live i {
+  background: var(--color-amber-300);
+  outline-color: color-mix(in oklab, var(--color-amber-300) 20%, transparent);
+}
 .vt-dot {
   inline-size: 0.5rem;
   block-size: 0.5rem;
