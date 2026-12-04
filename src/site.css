@@ -6,8 +6,8 @@
   /* Mockup content width is 1200px; the framework's spotlight track defaults to 120ch. */
   --width-spotlight: 75rem;
   /* Mockup sections use 112px of vertical padding. */
-  --region-space-min: 3.5rem;
-  --region-space-max: 7rem;
+  --region-space-min: 2.5rem;
+  --region-space-max: 4.5rem;
 }
 
 /* Hero glow, top right */
@@ -286,6 +286,48 @@
   font-size: var(--text-s);
   font-weight: 500;
   letter-spacing: 0;
+}
+/* Sample dashboard as in the mockup (DEV-HANDOFF item 9): inline dots, 28px group padding, shorter tiles,
+   white number badges. Scoped to `.vt-portal`, so the numbered "What the dashboard shows" cards stay pine. */
+.vt-portal__bar {
+  font-size: 0.9375rem;
+}
+.vt-portal__bar .cluster,
+.vt-portal__body h3.cluster {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.vt-portal__bar > :last-child {
+  font-size: 0.8125rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-portal__body {
+  padding: 1.75rem;
+  gap: 1rem;
+}
+/* Four across only: the tiles share the grid's rows, so a row gap is the space inside a tile. Where the
+   framework stacks them (under 60rem) the same gap is what separates one tile from the next, so keep it. */
+@media (width >= 60rem) {
+  .vt-portal .vt-tiles {
+    row-gap: 0;
+  }
+}
+.vt-portal .vt-tile {
+  padding: 1.125rem 1.25rem;
+}
+.vt-portal .vt-tile > span:first-child {
+  font-size: 0.875rem;
+}
+.vt-portal .vt-tile__v {
+  font-size: 1.875rem;
+  margin: 0.375rem 0 0.25rem;
+}
+.vt-portal .vt-nb {
+  background: var(--color-text-neutral);
+  block-size: 1.375rem;
+  inline-size: 1.375rem;
+  font-size: 0.75rem;
 }
 .vt-tip {
   border: 1px solid color-mix(in oklab, var(--color-amber-300) 35%, transparent);
@@ -1396,6 +1438,12 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-size: var(--text-2xs);
   color: var(--color-text-neutral-muted);
 }
+/* The arrow stretches to leave an even gap each side (DEV-HANDOFF item 2). The theme's `svg { display: block }`
+   reset defeats the column's text-align, and the drawing is a fixed 56px. Not the dashboard's `.vt-flowd__arrow`. */
+.vt-flows__arrow:not(.vt-flowd__arrow) svg {
+  inline-size: calc(100% - 1.5rem);
+  margin-inline: auto;
+}
 .vt-flows__outs {
   display: grid;
   gap: 0.75rem;
@@ -1490,6 +1538,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .vt-figure-section .vt-figure__text {
   margin: 0;
+}
+/* The rule above zeroes the closing line's top margin too (DEV-HANDOFF item 2); put the space back. */
+.vt-figure-section .vt-figure__closing {
+  margin-block-start: var(--space-l);
 }
 
 /* ── Dashboard preview: cross-sell strip under the caption, and the section button on the right of the heading ── */
@@ -1706,6 +1758,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.25rem;
   font-size: var(--text-s);
   color: var(--color-text-neutral-muted);
+}
+/* Each feature has a 2px pine bar and 16px before the text, as in the mockup (DEV-HANDOFF item 10). */
+.vt-cp__list > li {
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--color-pine-400);
 }
 .vt-cp__win {
   margin: 0;
