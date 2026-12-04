@@ -25,7 +25,7 @@ export const SERVICE_NAMES: Record<string, string> = {
   'seo-ai-search': 'SEO and AI search optimization',
   'business-profiles': 'Google Business Profile setup and care',
   'social-media': 'Social media management',
-  'reviews-email': 'Google reviews and email campaigns',
+  'reviews-email': 'Google reviews and client follow-up',
 };
 
 export const AREA_SERVED = ['Ottawa', 'Ontario', 'Canada'];
