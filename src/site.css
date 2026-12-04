@@ -3814,6 +3814,30 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-panel--light .vt-panel__foot .is-note {
   color: #1c2330;
 }
+/* Item 20 (site-wide): a white panel re-points the dark theme's pale text tokens, and darkens its status
+   colours (pine, amber, rose) for text, so labels, tags and numbers read at WCAG AA on white. The tinted
+   backgrounds and borders stay as they are. */
+.vt-panel--light {
+  --color-text-neutral: var(--color-ink-900);
+  --color-text-neutral-bold: var(--color-ink-950);
+  --color-text-neutral-muted: var(--color-ink-700);
+  --color-text-neutral-x-muted: var(--color-ink-600);
+}
+.vt-panel--light .vt-panel__mark,
+.vt-panel--light .vt-panel__row.is-good :is(.vt-panel__tag, .vt-panel__big),
+.vt-panel--light.vt-panel--good .vt-panel__bar b {
+  color: var(--color-pine-700);
+}
+[data-pillar='marketing'] .vt-panel--light .vt-panel__mark,
+[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag,
+[data-pillar='marketing'] .vt-panel--light.vt-panel--good .vt-panel__bar b,
+.vt-panel--light .vt-panel__row.is-warn :is(.vt-panel__mark, .vt-panel__tag, .vt-panel__big) {
+  color: var(--color-amber-700);
+}
+.vt-panel--light .vt-panel__row.is-bad :is(.vt-panel__mark, .vt-panel__tag, .vt-panel__big),
+.vt-panel--light.vt-panel--bad .vt-panel__bar b {
+  color: var(--color-rose-700);
+}
 
 /* Item 27: the amber highlights lose to the theme's general tone rules, so match their specificity
    (and win by coming later). */
