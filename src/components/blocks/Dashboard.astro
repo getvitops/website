@@ -86,8 +86,8 @@ const groups = (
       ? mkOnly
       : [
         { id: 'mk', label: 'Marketing', tiles: marketing },
-        variant !== 'marketing' && { id: 'it', label: 'Software', tiles: it },
-      ].filter(Boolean)
+        { id: 'it', label: 'Software', tiles: it },
+      ]
 ) as Array<{ id: 'mk' | 'it'; label: string; tiles: Tile[] }>;
 // The other pillar's cross-sell line under the caption (single-pillar previews only).
 const crossSell =
