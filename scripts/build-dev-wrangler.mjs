@@ -52,15 +52,9 @@ cfg.name = devName;
 
 // Custom domain → dev.<domain>. Without one, the dev worker just serves from
 // its workers.dev subdomain (<name>-dev.<account>.workers.dev).
-if (Array.isArray(cfg.routes)) {
-  cfg.routes = cfg.routes.map((route) =>
-    route?.pattern ? { ...route, pattern: `dev.${route.pattern}` } : route,
-  );
-}
-
-// Dev-only custom domain. Local to this site: the prod config keeps no route until cutover, because
-// a prod route on the apex would overwrite the live vitops.ca the moment it deploys. A Workers custom
-// domain only attaches once no other worker or DNS record holds the hostname.
+// Local to this site: prod routes (vitops.ca) are dropped, so dev stays on workers.dev and no
+// dev.vitops.ca DNS record or Turnstile hostname is needed. Set DEV_DOMAIN to give dev a custom domain.
+delete cfg.routes;
 if (process.env.DEV_DOMAIN) {
   cfg.routes = [{ pattern: process.env.DEV_DOMAIN, custom_domain: true }];
 }
