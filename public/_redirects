@@ -1,6 +1,37 @@
-# Cloudflare Workers static assets redirects.
-#
-# /funding/tdp deleted 2026-09: the Technology Demonstration Program closed
-# 10 August 2026 with no replacement announced. 301 rather than 404 — the page
-# ranked for "TDP Ontario", and the hub answers the question the searcher has.
+# Cloudflare Workers static assets redirects. Old vitops.ca URLs go to their closest new page.
+# One 301 per URL, no chains. Old sections that no longer have their own pages go to the hub.
+
+# Renamed pages
+/ai-where-it-helps /ai 301
+/home / 301
+/pages/home / 301
+/pages/* /:splat 301
+/managed-it /managed-software 301
+/business-software /software-selection-setup 301
+
+# Old managed IT services section. No catch-all here: a splat rule outranked the exact rules below on
+# the Workers static assets platform, and these seven are every old page.
+/managed-it-services /managed-software 301
+/managed-it-services/bookkeeping-payroll-software /software-bookkeeping-payroll 301
+/managed-it-services/communication-software /software-communication 301
+/managed-it-services/crm-software /software-crm 301
+/managed-it-services/hris-software /software-hr 301
+/managed-it-services/invoicing-software /software-invoicing 301
+/managed-it-services/job-tracking-software /software-job-tracking 301
+/managed-it-services/productivity-software /software-productivity 301
+
+# Old per-industry pages: the new site has one industries page
+/industries/* /industries 301
+
+# Old funding program pages. /funding/tdp: the program closed 10 August 2026 with no replacement.
+/funding/dmap /funding 301
+/funding/rmpg /funding 301
+/funding/bdc-lift /funding 301
 /funding/tdp /funding 301
+/funding/* /funding 301
+
+# Old location and service landing pages
+/digital-marketing-agency-ottawa /digital-marketing 301
+/seo-services-ottawa /seo-ai-search 301
+/web-design-ottawa /websites 301
+/business-health-check /dashboard 301

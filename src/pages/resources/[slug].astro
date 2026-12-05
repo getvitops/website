@@ -1,0 +1,116 @@
+---
+// One resource (a `posts` entry): header, body in Portable Text, then a link to the service page it
+// supports. Rendered on demand and cached; EmDash purges the entry's tags on publish.
+import { decodeSlug, getEmDashEntry, getSiteSettings } from 'emdash';
+import { PortableText } from 'emdash/ui';
+import Breadcrumbs from '@getvitops/astro/components/Breadcrumbs.astro';
+import Layout from '../../layouts/Layout.astro';
+import config from '../../../vitops.json' with { type: 'json' };
+import { KIND_LABELS, TOPIC_LABELS, formatDate, isoDate, readMinutes } from '../../lib/resources';
+
+type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
+
+const slug = decodeSlug(Astro.params.slug);
+if (!slug || slug.startsWith('_')) return Astro.rewrite('/404');
+
+const { entry: post, error, cacheHint } = await getEmDashEntry('posts', slug);
+if (error) throw error;
+if (!post) return Astro.rewrite('/404');
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+
+const data = post.data as Record<string, unknown>;
+const title = String(data.title ?? '');
+const excerpt = String(data.excerpt ?? '');
+const kind = String(data.kind ?? '');
+const topic = String(data.topic ?? '');
+const relatedHref = typeof data.related_href === 'string' && data.related_href.startsWith('/') ? data.related_href : '';
+const content = data.content as PortableTextValue | undefined;
+const published = (data.publishedAt ?? data.published_at) as Date | string | undefined;
+const updated = (data.updatedAt ?? data.updated_at) as Date | string | undefined;
+const minutes = readMinutes(data.content);
+// The first byline, when an editor has credited one; otherwise the post is credited to the company.
+const byline = (data.bylines as { byline?: { displayName?: string } }[] | undefined)?.[0]?.byline?.displayName;
+
+const settings = await getSiteSettings();
+const origin = (
+  settings?.url ||
+  (config.site as { environments?: { production?: { url?: string } } }).environments?.production?.url ||
+  Astro.url.origin
+).replace(/\/$/, '');
+const url = `${origin}/resources/${slug}`;
+const org = config.organization as { name: string };
+const crumbs = [
+  { name: 'Home', url: `${origin}/` },
+  { name: 'Resources', url: `${origin}/resources` },
+  { name: title, url },
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  // Same @id as the BlogPosting EmDashHead emits, so the two merge into one node (it has no dates or author).
+  '@id': `${url}#article`,
+  url,
+  headline: title,
+  description: excerpt || undefined,
+  datePublished: isoDate(published) || undefined,
+  dateModified: isoDate(updated) || isoDate(published) || undefined,
+  mainEntityOfPage: url,
+  author: byline ? { '@type': 'Person', name: byline } : { '@type': 'Organization', name: org.name, url: origin },
+  publisher: { '@type': 'Organization', name: org.name, url: origin },
+};
+---
+
+<Layout title={title} description={excerpt} entry={post} collection="posts" pageType="article" crumbs={crumbs}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+  <article class="section region">
+    <div class="centered">
+      <div class="section__inner spotlight rhythm">
+        <Breadcrumbs
+          schema={false}
+          items={[{ label: 'Home', href: '/' }, { label: 'Resources', href: '/resources' }, { label: title }]}
+        />
+        <header class="section__head">
+          <p class="cluster">
+            {KIND_LABELS[kind] && <span class="badge">{KIND_LABELS[kind]}</span>}
+            {TOPIC_LABELS[topic] && <span class="badge">{TOPIC_LABELS[topic]}</span>}
+          </p>
+          <h1 class="section__title font-subheading">{title}</h1>
+          {excerpt && <p class="section__sub font-lead">{excerpt}</p>}
+          <p class="font-caption text-neutral-muted">
+            {byline ? `By ${byline}` : `By ${org.name}`}
+            {published && (
+              <>
+                {' · '}
+                <time datetime={isoDate(published)}>{formatDate(published)}</time>
+              </>
+            )}
+            {updated && isoDate(updated) !== isoDate(published) && (
+              <>
+                {' · Updated '}
+                <time datetime={isoDate(updated)}>{formatDate(updated)}</time>
+              </>
+            )}
+            {` · ${minutes} min read`}
+          </p>
+        </header>
+
+        <div class="vt-post rhythm" style="--heading-fs: var(--text-xl); max-inline-size: var(--width-measure, 65ch)">
+          {content && <PortableText value={content} />}
+        </div>
+
+        <aside class="callout vt-bar" aria-label="Related">
+          <p>
+            {relatedHref ? 'Want us to do this for you? ' : 'Questions about your own setup? '}
+            {relatedHref && (
+              <a class="link" href={relatedHref}>
+                See how we help
+              </a>
+            )}
+          </p>
+          <a class="cta" href="/contact#form">Talk to us</a>
+        </aside>
+        <p><a class="link" href="/resources">All resources</a></p>
+      </div>
+    </div>
+  </article>
+</Layout>

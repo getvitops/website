@@ -1,0 +1,76 @@
+---
+import type { BV } from './types';
+import { rootAttrs } from './attrs';
+// Code-owned illustration (spec Home 4): the "lost lead" story, two companies vs. one team, told as a
+// four-step timeline for the same customer. The copy is part of the figure and lives here; the block
+// keeps its `caption` field only so existing content stays valid (not shown). Name stays `vt_compare`
+// until a generic comparison block exists. See UPSTREAM.md items 8, 11 and 12.
+import type { BlockComponentProps } from 'emdash/ui';
+
+type Props = BlockComponentProps<BV<{ caption?: string }>>;
+const { value } = Astro.props;
+
+interface Step {
+  text: string;
+  who: string;
+  whoKind: 'agency' | 'nobody' | 'vitops';
+  state?: 'break' | 'lost' | 'won';
+}
+
+const apart: Step[] = [
+  { text: 'Maria clicks your ad', who: 'Marketing agency', whoKind: 'agency' },
+  { text: 'She fills in the form on your website', who: 'Marketing agency', whoKind: 'agency', state: 'break' },
+  { text: 'It lands in an inbox nobody checks', who: 'Nobody', whoKind: 'nobody' },
+  { text: 'She hires someone else', who: 'Job lost', whoKind: 'nobody', state: 'lost' },
+];
+const together: Step[] = [
+  { text: 'Maria clicks your ad', who: 'Vitops', whoKind: 'vitops' },
+  { text: 'She fills in the form on your website', who: 'Vitops', whoKind: 'vitops' },
+  { text: 'She’s added to your CRM, and your team gets an alert', who: 'Vitops', whoKind: 'vitops' },
+  { text: 'You call her back within the hour and book the job', who: 'Job won', whoKind: 'vitops', state: 'won' },
+];
+---
+
+<div {...rootAttrs(value, ['vt-bleed fade-in slide-up animate-view'])}>
+  <div class="centered">
+    <div class="spotlight split flex-col @md:flex-row gap-m vt-story">
+      <section class="vt-story__side vt-story__side--apart" aria-label="With two separate companies">
+        <h3 class="font-title">With two separate companies</h3>
+        <p class="vt-story__cust">Maria needs her deck repaired.</p>
+        <ol class="vt-story__steps" role="list">
+          {
+            apart.map((s, i) => (
+              <li class:list={['vt-story__step', s.state && `is-${s.state}`]}>
+                <span class="vt-story__n">{i + 1}</span>
+                <span class="vt-story__t">{s.text}</span>
+                <span class={`vt-story__who vt-story__who--${s.whoKind}`}>{s.who}</span>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="vt-story__verdict text-neutral-muted">
+          The agency counts a click. Your software provider never hears about it. Nobody notices the job you lost.
+        </p>
+      </section>
+      <section class="vt-story__side vt-story__side--together" aria-label="With Vitops doing both">
+        <h3 class="font-title">With Vitops doing both</h3>
+        <p class="vt-story__cust">Maria needs her deck repaired.</p>
+        <ol class="vt-story__steps" role="list">
+          {
+            together.map((s, i) => (
+              <li class:list={['vt-story__step', s.state && `is-${s.state}`]}>
+                <span class="vt-story__n">{i + 1}</span>
+                <span class="vt-story__t">{s.text}</span>
+                <span class={`vt-story__who vt-story__who--${s.whoKind}`}>{s.who}</span>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="vt-story__verdict">
+          We <a class="vt-story__link" href="/connected-software">connect your marketing to the tools your team uses</a>,
+          so every lead reaches someone and you can see which ads bring in real jobs.
+        </p>
+      </section>
+    </div>
+  </div>
+</div>

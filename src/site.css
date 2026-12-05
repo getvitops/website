@@ -1,0 +1,3947 @@
+/* Site-local CSS: only what the Vitops framework has no class for.
+   Everything here reads tokens from vitops.json; layout comes from framework
+   classes (centered / region / rhythm / subgrid / cluster). */
+
+:root {
+  /* Mockup content width is 1200px; the framework's spotlight track defaults to 120ch. */
+  --width-spotlight: 75rem;
+  /* Mockup sections use 112px of vertical padding. DEV-HANDOFF item 8 (2.5rem/4.5rem) was withdrawn on
+     2026-12-02: the site keeps this original spacing. */
+  --region-space-min: 3.5rem;
+  --region-space-max: 7rem;
+}
+
+/* Hero glow, top right */
+.vt-hero {
+  position: relative;
+  overflow: hidden;
+}
+.vt-hero::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: -14rem;
+  inset-block-start: -16rem;
+  inline-size: 51rem;
+  block-size: 51rem;
+  background: radial-gradient(
+    circle,
+    color-mix(in oklab, var(--color-pine-600) 14%, transparent) 0%,
+    transparent 62%
+  );
+  pointer-events: none;
+}
+.vt-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Spec G1: hero H1 wraps to two lines on wide screens (forced break), and the lede stays close underneath. */
+.vt-hero__title {
+  max-inline-size: 61rem;
+  margin-block: 1.4rem 1.75rem;
+}
+.vt-hero__br {
+  display: none;
+}
+@media (min-width: 48rem) {
+  .vt-hero__br {
+    display: inline;
+  }
+}
+
+.vt-lede {
+  font-size: var(--text-l);
+  line-height: 1.55;
+  max-inline-size: 50rem;
+}
+.vt-strong {
+  font-weight: 600;
+}
+
+/* Blocks that sit between full sections (stats, compare, dashboard) */
+.vt-bleed {
+  padding-block: 0 var(--space-xl);
+}
+
+/* Steps: numbered discs joined by a line */
+
+/* Callout band */
+.vt-band__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 4rem;
+  block-size: 4rem;
+  border: 1px solid var(--tone-fill);
+  border-radius: var(--br-circle);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}
+.vt-band__text {
+  flex: 1;
+  min-inline-size: 16rem;
+}
+
+/* Selectable tags (form interest options): the framework's `.tag` pattern,
+   with a visually hidden checkbox and a checked state. */
+.tag {
+  position: relative;
+}
+.tag input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.tag:has(input:checked) {
+  border-color: var(--tone-fill, var(--color-pine-400));
+  color: var(--tone-text, var(--color-pine-400));
+}
+.tag:has(input:focus-visible) {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Lost-lead story (spec Home 4): two timelines for the same customer, `Compare.astro`. Soft red marks
+   the break; pine marks the win. */
+:root {
+  --vt-red: #f08a8a;
+}
+.vt-story__side {
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  padding: var(--space-l) var(--space-xl);
+}
+.vt-story__side h3 {
+  margin-block-end: var(--space-s);
+}
+.vt-story__side--apart {
+  background: #10161f;
+}
+.vt-story__side--apart h3 {
+  color: var(--color-text-neutral-muted);
+}
+.vt-story__side--together {
+  background: var(--color-bg-neutral);
+  border-color: color-mix(in oklab, var(--color-pine-400) 40%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-pine-400) 20%, transparent);
+}
+.vt-story__cust {
+  margin-block: 0 var(--space-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-story__steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.vt-story__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.25rem 0.875rem;
+  align-items: start;
+  padding-block: 0.7rem;
+}
+.vt-story__step:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0.8125rem;
+  inset-block: 2.4rem -0.7rem;
+  inline-size: 2px;
+  background: var(--color-border-neutral-muted);
+}
+.vt-story__step.is-break::before {
+  background: none;
+  inline-size: 0;
+  border-inline-start: 2px dashed color-mix(in oklab, var(--vt-red) 60%, transparent);
+}
+.vt-story__n {
+  display: grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 50%;
+  background: var(--color-bg-neutral-muted);
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+.vt-story__t {
+  padding-block-start: 0.1875rem;
+  color: #c7cfd9;
+  line-height: 1.45;
+}
+.vt-story__who {
+  grid-column: 2;
+  justify-self: start;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  color: var(--color-text-neutral-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.vt-story__who--agency {
+  color: var(--color-amber-300);
+  border-color: color-mix(in oklab, var(--color-amber-300) 33%, transparent);
+}
+.vt-story__who--nobody {
+  color: var(--vt-red);
+  border: 1px dashed color-mix(in oklab, var(--vt-red) 53%, transparent);
+}
+.vt-story__who--vitops {
+  color: var(--color-pine-400);
+  border-color: color-mix(in oklab, var(--color-pine-400) 40%, transparent);
+}
+@media (min-width: 64rem) {
+  .vt-story__step {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+  }
+  .vt-story__who {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    margin-block-start: 0.125rem;
+  }
+}
+.vt-story__step.is-lost .vt-story__n {
+  border-color: var(--vt-red);
+  color: var(--vt-red);
+}
+.vt-story__step.is-lost .vt-story__t {
+  color: #f3a5a5;
+  font-weight: 500;
+}
+.vt-story__step.is-won .vt-story__n {
+  background: var(--color-pine-400);
+  border-color: var(--color-pine-400);
+  color: #0f151e;
+}
+.vt-story__step.is-won .vt-story__t {
+  color: var(--color-text-neutral);
+  font-weight: 500;
+}
+.vt-story__verdict {
+  margin-block: var(--space-m) 0;
+}
+.vt-story__link {
+  color: var(--color-pine-400);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--color-pine-400) 40%, transparent);
+  text-underline-offset: 3px;
+}
+
+/* Dashboard preview panel */
+.vt-portal {
+  margin: 0;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-xl);
+  background: var(--color-bg-neutral-x-muted);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+.vt-portal__bar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  padding: var(--space-s) var(--space-m);
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+  background: var(--color-bg-neutral);
+}
+.vt-portal__logo svg {
+  display: block;
+  inline-size: 1.4rem;
+  block-size: auto;
+}
+.vt-portal__body {
+  padding: var(--space-m);
+  display: grid;
+  gap: var(--space-m);
+}
+.vt-live i {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: var(--br-circle);
+  background: var(--color-pine-400);
+  outline: 4px solid color-mix(in oklab, var(--color-pine-400) 20%, transparent);
+}
+/* Marketing pages: the "Updated" live dot is amber, as in the Digital marketing mockup (owner, 2026-12-04). */
+[data-pillar='marketing'] .vt-live i {
+  background: var(--color-amber-300);
+  outline-color: color-mix(in oklab, var(--color-amber-300) 20%, transparent);
+}
+.vt-dot {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: var(--br-circle);
+  display: inline-block;
+}
+.vt-tile {
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--br-md);
+}
+.vt-tile__v {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.vt-tile__of {
+  font-size: var(--text-s);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+/* Sample dashboard as in the mockup (DEV-HANDOFF item 9): inline dots, 28px group padding, shorter tiles,
+   white number badges. Scoped to `.vt-portal`, so the numbered "What the dashboard shows" cards stay pine. */
+.vt-portal__bar {
+  font-size: 0.9375rem;
+}
+.vt-portal__bar .cluster,
+.vt-portal__body h3.cluster {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.vt-portal__bar > :last-child {
+  font-size: 0.8125rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-portal__body {
+  padding: 1.75rem;
+  gap: 1rem;
+}
+/* The tiles share the grid's rows, so a row gap is also the space inside each tile: keep it at 0 and,
+   where the framework stacks them (2 across under 60rem, 1 under 40rem), space the rows with a margin. */
+.vt-portal .vt-tiles {
+  row-gap: 0;
+}
+@media (max-width: 59.99rem) {
+  .vt-portal .vt-tile:nth-child(n + 3) {
+    margin-block-start: var(--space-s);
+  }
+}
+@media (max-width: 39.99rem) {
+  .vt-portal .vt-tile:nth-child(n + 2) {
+    margin-block-start: var(--space-s);
+  }
+}
+/* 16px from a group heading to its tiles, and the mockup's line height in the tiles (the theme's is ~1.55). */
+.vt-portal__body h3 {
+  margin-block-end: 1rem;
+}
+.vt-portal .vt-tile > * {
+  line-height: 1.3;
+}
+.vt-portal .vt-tile {
+  padding: 1.125rem 1.25rem;
+}
+.vt-portal .vt-tile > span:first-child {
+  font-size: 0.875rem;
+}
+.vt-portal .vt-tile__v {
+  font-size: 1.875rem;
+  margin: 0.375rem 0 0.25rem;
+}
+.vt-portal .vt-nb {
+  background: var(--color-text-neutral);
+  block-size: 1.375rem;
+  inline-size: 1.375rem;
+  font-size: 0.75rem;
+}
+.vt-tip {
+  border: 1px solid color-mix(in oklab, var(--color-amber-300) 35%, transparent);
+  background: color-mix(in oklab, var(--color-amber-300) 8%, transparent);
+  border-radius: var(--br-md);
+  padding: var(--space-s) var(--space-m);
+  font-size: var(--text-s);
+}
+.vt-tip strong {
+  display: block;
+}
+
+.vt-doors {
+  margin-block-start: var(--space-xl);
+}
+
+/* Inside a card the mockups use the small "lead" size: the documented hook on `.card__title`. */
+.card {
+  --card-title-size: var(--text-l);
+}
+
+/* Steps are plain columns, not cards */
+.vt-band__row {
+  align-items: center;
+  gap: var(--space-l);
+}
+
+/* ── Brand ────────────────────────────────────────────────────────────── */
+.vt-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: inherit;
+  text-decoration: none;
+}
+.vt-brand__mark svg {
+  display: block;
+  inline-size: 1.9rem;
+  block-size: auto;
+}
+
+/* ── Tone helpers ─────────────────────────────────────────────────────────
+   `resolveTone()` (@getvitops/emdash) sets --tone-bg / -fg / -border / -solid / -on-solid on the element;
+   these classes read them. (They used to read --tone-fill / -on / -text / -edge / -wash, which the
+   toolkit no longer emits, so the hero cards lost their coloured top edge, eyebrow and solid button.) */
+.vt-tone-fill {
+  background: var(--tone-solid);
+  color: var(--tone-on-solid);
+}
+.vt-tone-text {
+  color: var(--tone-solid);
+}
+.vt-tone-edge {
+  border-color: var(--tone-border);
+}
+.vt-tone-top {
+  border-block-start: 4px solid var(--tone-solid);
+}
+.vt-tone-wash {
+  background: var(--tone-bg);
+  border-color: var(--tone-border);
+}
+.vt-tone-btn {
+  --bg-btn: var(--tone-solid);
+  background-color: var(--tone-solid);
+  color: var(--tone-on-solid);
+}
+.btn.vt-tone-btn:hover {
+  background-color: color-mix(in oklab, var(--tone-solid) 85%, white);
+}
+
+/* ── Tone ──────────────────────────────────────────────────────────────────────────────
+   The framework tints from the role's `muted` step, which is brown on a dark page for amber.
+   The mockups use the role's solid at a low alpha over the page; `colors.tint` in vitops.json emits it. */
+/* A call-to-action band keeps neutral text and a faint role-coloured edge; the role colour is
+   carried by the wash and the button. */
+.callout.tone:not(.tone--solid) {
+  --_fg: inherit;
+  border-color: color-mix(in oklab, var(--tone-solid, currentColor) 25%, transparent);
+}
+.callout__actions {
+  align-items: center;
+}
+
+/* ── Steps ─────────────────────────────────────────────────────────────────────────────
+   Card geometry and marker are the `steps` pattern in vitops.json; `steps--cards` and
+   `steps--animated` are built in. Only the title size stays local. */
+.steps {
+  --steps-title-size: var(--text-l);
+}
+
+/* ── vitops_section ───────────────────────────────────────────────────────────────────
+   The gap between a section's body children. alpha.4 spaces head and body (`--section-gap`, or the
+   rhythm scale under `stack: rhythm`) but not the children inside `.section__body`. */
+.section {
+  --section-body-gap: calc(var(--rhythm-base) * var(--rhythm-block, 2));
+}
+/* A level-1 `vitops_section` heading is `.font-title`, which beats the bare `h1` display role, so a page
+   opener rendered at title size. Restore the display role for it. UPSTREAM.md. */
+.section h1.section__title {
+  font-size: var(--display-fs, var(--text-5xl));
+  font-weight: var(--display-fw, 600);
+  line-height: var(--display-lh, 1.02);
+  letter-spacing: var(--display-ls, -0.035em);
+}
+
+/* Stat tiles in the mocks: the figure sits left in the family colour, the label and source line beside it.
+   Not for `layout: inline` (handoff item 17), whose figure-beside-text grid comes from the toolkit. */
+.stats--tiles:not(.stats--inline) .stats__item {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
+  row-gap: 0.5rem;
+}
+.stats--tiles .stats__figure {
+  --stats-figure-size: var(--text-3xl);
+}
+/* Below a wide viewport the tiles stack one per row, so a card never squeezes its text beside the figure. */
+@media (max-width: 80rem) {
+  .stats--tiles {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.vt-stats-pine .stats__figure {
+  color: var(--color-pine-400);
+}
+.vt-stats-amber .stats__figure {
+  color: var(--color-amber-300);
+}
+
+/* Stat tiles: the source line (the tile's `delta`) is a small attribution on its own line at the
+   bottom of the card. The tile has no markup for a citation, so `delta` carries it. UPSTREAM.md (9a). */
+.stats--tiles .stats__item {
+  gap: 0.5rem;
+}
+.stats--tiles .stats__delta {
+  font-size: var(--text-s);
+  line-height: 1.4;
+  color: var(--color-text-neutral-muted, inherit);
+  margin-block-start: var(--space-xs);
+}
+
+/* ── Cost estimator (vt_estimate) ─────────────────────────────────────────────────────
+   Two columns from `lg`: inputs left, a sticky total right. Rows use the framework flex utilities. */
+/* The estimator's four panels are unlike one another (inputs, inputs, inputs, a result), so they are not a
+   `.subgrid` set; the `.card` tokens without the class keep the design lint from reading them as one. */
+.vt-est__panel {
+  border-radius: var(--br-card, var(--br-card-group));
+  padding: var(--p-card, 1.5rem);
+  background: var(--bg-card, var(--color-bg-surface));
+  border: var(--b-card, var(--b-card-group));
+  box-shadow: var(--ds-card, var(--ds-card-group));
+}
+.vt-est__grid {
+  display: grid;
+  gap: var(--space-m);
+  align-items: start;
+}
+@media (min-width: 64rem) {
+  .vt-est__grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+  .vt-est__out {
+    position: sticky;
+    inset-block-start: calc(var(--header-offset, 0px) + var(--space-m));
+  }
+}
+.vt-est__row input[type='number'] {
+  inline-size: 6rem;
+  padding: var(--space-2xs) var(--space-xs);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-m, 0.5rem);
+  background: var(--color-bg-neutral-x-muted);
+  color: inherit;
+}
+.vt-est [hidden] {
+  display: none;
+}
+
+/* ── Fixes from the mockup comparison (upstream candidates, see UPSTREAM.md) ── */
+
+/* Footer: the upstream `.sitefooter__inner.centered` owns the page track and the legal links sit on
+   the copyright row. Design only here: link columns in one grid, muted links. */
+.sitefooter__link {
+  text-decoration: none;
+  color: var(--color-text-neutral-muted);
+}
+.sitefooter__link:hover {
+  color: inherit;
+  text-decoration: underline;
+}
+/* Spec G13: footer type, spacing and grid as in the mockup. */
+.sitefooter {
+  padding-block: 56px 48px;
+  border-block-start-color: rgba(255, 255, 255, 0.15);
+}
+.sitefooter__nav {
+  display: grid;
+  --footer-cols: 2;
+  gap: 32px 24px;
+  grid-template-columns: repeat(var(--footer-cols), minmax(0, 1fr));
+}
+.sitefooter__brand {
+  grid-column: 1 / -1;
+  max-inline-size: none;
+}
+.sitefooter__brand p {
+  max-inline-size: 300px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.sitefooter__brand .text-neutral-muted {
+  margin-block-start: 16px;
+}
+.sitefooter__brand p:last-child {
+  margin-block-start: 14px;
+  font-weight: 400;
+}
+.sitefooter .vt-brand {
+  font-size: 22px;
+  font-weight: 600;
+}
+.sitefooter__heading {
+  margin: 0 0 14px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-text-neutral);
+}
+.sitefooter__list--column {
+  gap: 6px;
+}
+.sitefooter__link,
+.sitefooter__address {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-neutral-muted);
+}
+.sitefooter__link {
+  display: inline-block;
+  padding: 0;
+}
+.sitefooter__address {
+  font-style: normal;
+  margin-block-end: 6px;
+}
+.sitefooter__link:hover {
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+.sitefooter__link:focus-visible {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: 2px;
+}
+.sitefooter__base {
+  margin-block-start: 48px;
+  padding-block-start: 24px;
+  border-block-start: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  color: var(--color-text-neutral-muted);
+}
+.sitefooter__base .sitefooter__link {
+  font-size: 14px;
+}
+@media (min-width: 48rem) {
+  .sitefooter__brand {
+    grid-column: auto;
+  }
+  .sitefooter__nav {
+    column-gap: 40px;
+    row-gap: 40px;
+  }
+}
+@media (min-width: 64rem) {
+  .sitefooter__nav {
+    grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* 34. Key partners as an even grid of bordered tiles: 2 columns, then 3, 4 and 6 as the page widens
+   (12 partners make 2x6, 3x4, 4x3, 6x2). Each tile is one row band, so a plain grid is the right call
+   (not `.subgrid`); the column count is a variable so the design lint sees no fixed repeat(). */
+.logos-block .logos {
+  --logos-gap: var(--space-xs);
+  --logos-cols: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--logos-cols), minmax(0, 1fr));
+  inline-size: 100%;
+}
+@media (min-width: 30rem) {
+  .logos-block .logos {
+    --logos-cols: 3;
+  }
+}
+@media (min-width: 48rem) {
+  .logos-block .logos {
+    --logos-cols: 4;
+  }
+}
+@media (min-width: 64rem) {
+  .logos-block .logos {
+    --logos-cols: 6;
+  }
+}
+.logos-block .logos__item {
+  align-self: stretch;
+  padding: var(--space-xs) var(--space-s);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-m, 0.5rem);
+  background: var(--color-bg-neutral-x-muted);
+}
+.logos-block .logos__name {
+  --heading-fs: var(--text-s);
+  font-weight: 500;
+}
+
+/* 35. A themed contact form reads as a card (the tint alone paints a padding-less band).
+   Upstream card look (alpha.15) needs `.tone--tint` or `.tone--solid`; these forms use `tone: neutral`, which paints neither. UPSTREAM.md 34. */
+.form-block.tone {
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-l, 0.75rem);
+}
+
+/* 36. The default `.cluster` gap is a fixed 0.5rem, which puts a link flush against its button. Use a fluid one.
+   Vertical centring is not the cluster's job: add `items-center` where a row mixes heights (UPSTREAM.md). */
+.cluster {
+  --cluster-gap: var(--space-s) var(--space-xl);
+}
+
+/* ── Mock parity: section type and links ───────────────────────────────────────────────
+   The mocks set a section heading at the `heading` role (about 3rem), and its lead as a regular-weight,
+   muted paragraph. `vitops_section` uses the smaller `title` role for the heading and the bold `lead`
+   role for the sub. Level-1 headings are restored above. */
+.section h2.section__title {
+  font-size: var(--heading-fs, var(--text-3xl));
+  line-height: var(--heading-lh, 1.08);
+  letter-spacing: var(--heading-ls, -0.03em);
+}
+.section__sub.font-lead {
+  font-size: calc(var(--text-m) * 1.1);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.6;
+  max-inline-size: 42rem;
+  color: var(--color-text-neutral-muted, inherit);
+}
+/* The marketing pages carry amber accents (set as --accent-color on the section); their primary button follows. */
+.section[style*='--accent-color: var(--color-amber'] .cta {
+  background-color: var(--color-amber-300);
+  color: var(--color-amber-300-on, #0f151e);
+}
+/* Links the mocks show in the brand colour, bold, with no underline until hover. */
+a.link {
+  color: var(--color-text-brand-primary, var(--color-pine-400));
+  font-weight: 600;
+  text-decoration: none;
+}
+a.link:hover {
+  text-decoration: underline;
+}
+
+/* ── Service rows ──────────────────────────────────────────────────────────────────────
+   A one-column `vitops_cards` with `className: vt-rows` and a `href` per card: title, description and
+   link on one line, a rule between rows. Composed from the cards block; no site-specific block. */
+.vt-rows {
+  gap: 0;
+}
+.vt-rows > .card {
+  display: grid;
+  grid-template-rows: none;
+  grid-row: auto;
+  grid-template-columns: 2.5rem 14rem minmax(0, 1fr) 15rem;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.25rem;
+  padding-inline: 0;
+  border: 0;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+}
+.vt-rows > .card:first-child {
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+}
+.vt-rows > .card > * {
+  margin: 0;
+}
+.vt-rows > .card p {
+  color: var(--color-text-neutral-muted, inherit);
+}
+.vt-rows > .card > a {
+  justify-self: end;
+  text-align: end;
+}
+@media (max-width: 48rem) {
+  .vt-rows > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vt-rows > .card > a {
+    justify-self: start;
+    text-align: start;
+  }
+}
+/* Spec G5: an icon sits in a 40px rounded tile (service rows here, category cards below). The icon files are
+   the mockup's inline SVGs, copied to public/icons/ with the pillar stroke colour. */
+.vt-rows > .card > img,
+.vt-cats > .card > img {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0.375rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  box-sizing: border-box;
+}
+
+/* Category cards (Managed software): icon tile, title, a description with the tool names on the line below,
+   then an Explore link. The body keeps its blank line (pre-line); `::first-line` styles the description. */
+.vt-cats > .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  padding: var(--space-m);
+}
+.vt-cats > .card .card__title {
+  margin: 0;
+  font-size: var(--text-m);
+  font-weight: 600;
+}
+.vt-cats > .card p {
+  margin: 0;
+  white-space: pre-line;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-cats > .card p::first-line {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+}
+.vt-cats > .card .link {
+  margin-block-start: auto;
+  color: var(--color-pine-400);
+  font-weight: 500;
+  text-decoration: none;
+}
+.vt-cats > .card:last-child {
+  border: 0;
+  background: transparent;
+  justify-content: center;
+}
+.vt-cats > .card:last-child p {
+  font-size: var(--text-s);
+}
+
+/* Four steps as two-by-two cards (the mocks), from `steps--cards` plus `vt-steps-2up` on the block. */
+.steps.vt-steps-2up {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.steps.vt-steps-2up > .steps__item {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-inline-size: 18rem;
+}
+.steps.vt-steps-2up .steps__item::after {
+  display: none;
+}
+
+/* ── Sub-navigation bar ────────────────────────────────────────────────────────────────
+   A `vitops_widgetArea` at the top of a page whose widget is one paragraph: the page name in bold, then
+   links; the last link sits at the far end. Edited under Widgets in the admin. */
+.vt-subnav {
+  --vt-subnav-dot: var(--color-pine-400);
+  font-size: var(--text-s);
+}
+.section:has(.vt-subnav) {
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-subnav--amber {
+  --vt-subnav-dot: var(--color-amber-300);
+}
+.vt-subnav p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.75rem;
+  margin: 0;
+}
+.vt-subnav strong::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--vt-subnav-dot);
+}
+.vt-subnav a {
+  color: var(--color-text-neutral-muted, inherit);
+  text-decoration: none;
+}
+.vt-subnav a:hover {
+  color: inherit;
+}
+.vt-subnav a:last-child {
+  margin-inline-start: auto;
+  color: var(--vt-subnav-dot);
+  font-weight: 600;
+}
+
+/* ── Pricing cards ─────────────────────────────────────────────────────────────────────
+   The mocks left-align a plan (name, price, button), show the price larger, and mark the featured plan
+   with a brand-coloured edge rather than by scaling it. */
+.pricing-card .pricing-card__header,
+.pricing-card .pricing-card__price,
+.pricing-card .pricing-card__cta {
+  text-align: start;
+}
+.pricing-card .pricing-card__price {
+  font-size: var(--text-3xl);
+}
+.pricing-card.pricing-card--featured {
+  scale: 1;
+  border-color: var(--color-pine-400);
+}
+/* The framework grid has no gap, and `.rhythm :where(ul, ol) > li + li` pushes every card after the first down
+   by its list margin, so the second card sat lower than the first. */
+.pricing-grid {
+  column-gap: var(--space-l);
+  row-gap: 0;
+}
+.pricing-grid > .pricing-card {
+  margin-block-start: 0;
+}
+
+/* ── Mock parity: quiet neutral cards and estimator group titles ───────────────────────
+   A card on a neutral tone paints a bright edge; the mocks use the faint line. Estimator group
+   legends use the `heading` role, which is too large for a fieldset title. */
+.card.tone:not(.tone--tint):not(.tone--solid) {
+  border-color: var(--color-border-neutral-muted);
+}
+fieldset > legend.font-heading {
+  font-size: var(--text-l);
+  font-weight: 600;
+}
+
+/* ── Mock parity: tool rows, link bars and open FAQ ────────────────────────────────────
+   All three compose existing blocks with a class; none is a site-specific block.
+   `vt-tools`: a one-column `vitops_cards` whose cards have a title and a checklist. Title left, the
+   tools as small outlined tags on one row. */
+.vt-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.vt-tools > .card {
+  display: grid;
+  grid-template-rows: none;
+  grid-row: auto;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding-block: 0.75rem;
+}
+.vt-tools > .card > * {
+  margin: 0;
+}
+/* Item 16: a 15px label on one line, and the last row (AI) labelled in pine. */
+.vt-tools > .card .card__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.vt-tools > .card:last-child .card__title {
+  color: var(--color-pine-400);
+}
+.vt-tools .list.list--divided {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.vt-tools .list.list--divided > .list__item {
+  inline-size: auto;
+  margin: 0; /* item 16: the list rhythm gave every tag after the first a top margin, so the row stepped */
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  border-block-width: 1px;
+  font-size: 0.75rem;
+  color: var(--color-text-neutral-muted, inherit);
+}
+.vt-tools .list.list--divided > .list__item::before,
+.vt-tools .list.list--divided > .list__item::after {
+  display: none;
+}
+@media (max-width: 48rem) {
+  .vt-tools > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* `vt-bar`: a `vitops_callout` with no heading, used as a one-line link bar: text left, link right. */
+.callout.vt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 1.25rem;
+  text-align: start;
+}
+.vt-bar .callout__body,
+.vt-bar .callout__text {
+  margin: 0;
+}
+.vt-bar .callout__actions {
+  margin: 0;
+}
+.vt-bar .cta {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--color-pine-400);
+  font-weight: 600;
+}
+
+/* `vt-faq`: a drop-down per question (`<details>`), two to a row on desktop, one on tablet and phone (spec G16).
+   All closed by default; the whole summary row is the click target; a pine + turns into a - when open. */
+.accordion.vt-faq {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.accordion.vt-faq > details {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-inline-size: 18rem;
+  padding: 0;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: var(--br-m, 0.5rem);
+  background: var(--color-bg-neutral-x-muted);
+}
+.accordion.vt-faq summary {
+  display: flex;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--space-s);
+  min-block-size: 3rem;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.accordion.vt-faq summary::-webkit-details-marker {
+  display: none;
+}
+.accordion.vt-faq summary:hover {
+  color: var(--color-pine-400);
+}
+.accordion.vt-faq summary:focus-visible {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: -2px;
+  border-radius: var(--br-m, 0.5rem);
+}
+.accordion.vt-faq .details-icon {
+  display: none;
+}
+.accordion.vt-faq summary::after {
+  content: '+';
+  flex: none;
+  color: var(--color-pine-400);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.accordion.vt-faq details[open] > summary::after {
+  content: '\2212';
+}
+.accordion.vt-faq details[open] > :not(summary) {
+  padding-inline: 1.25rem;
+  color: var(--color-text-neutral-muted);
+  animation: vt-faq-open 0.2s ease-out;
+}
+.accordion.vt-faq details[open] > :last-child {
+  padding-block-end: 1.25rem;
+}
+@keyframes vt-faq-open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .accordion.vt-faq details[open] > :not(summary) {
+    animation: none;
+  }
+}
+
+/* `vt-rows--wide`: rows whose title is a sentence, so the title takes the space and the link sits at the end. */
+.vt-rows.vt-rows--wide > .card {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+@media (max-width: 48rem) {
+  .vt-rows.vt-rows--wide > .card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* `vt-notes`: cards as short notes, a pine rule on the left and no panel. */
+.vt-notes > .card {
+  padding-block: 0.25rem;
+  padding-inline: 1rem;
+  border: 0;
+  border-inline-start: 2px solid var(--color-pine-400);
+  border-radius: 0;
+  background: transparent;
+}
+
+/* The form's success and error notices are always in the markup and hidden until the URL fragment names one.
+   A hidden sibling still counts for `.rhythm > * + *`, so the form below them took a top margin and the block
+   started with a blank band. With no notice showing, the form sits at the top. UPSTREAM.md 57. */
+.form-block:not(:has(.form-notice--target:target)) > form {
+  margin-block-start: 0;
+}
+
+/* Multi-select groups (checkbox lists in a fieldset) read as a row of outlined tags, as in the
+   mocks. The native checkbox stays in the DOM and keeps focus, so keyboard use is unchanged. */
+fieldset.form-group:has(> .custom-check) {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-xs);
+}
+fieldset.form-group:has(> .custom-check) > legend {
+  flex: 1 0 100%;
+}
+fieldset.form-group > .custom-check {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  cursor: pointer;
+}
+fieldset.form-group > .custom-check > .custom-check__box {
+  display: none;
+}
+fieldset.form-group > .custom-check:has(input:checked) {
+  border-color: var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+fieldset.form-group > .custom-check:has(input:focus-visible) {
+  outline: 2px solid var(--color-pine-400);
+  outline-offset: 2px;
+}
+
+/* ── Resources ─────────────────────────────────────────────────────────────────────────
+   The index hides non-matching cards with `hidden`; a card sets its own display, which beats the
+   browser's `[hidden]` rule (UPSTREAM item 58), so state it here. */
+.vt-resources > [hidden] {
+  display: none;
+}
+/* Lists in a post body: the reset removes markers, and Portable Text emits bare ul and ol. */
+.vt-post :is(ul, ol) {
+  padding-inline-start: 1.25rem;
+}
+.vt-post ul {
+  list-style: disc;
+}
+.vt-post ol {
+  list-style: decimal;
+}
+
+/* ── Spec G5: ticks, copied from the mockups ───────────────────────────────────────────
+   Every `.list--check` tick is a filled 20px circle with a ✓ (the framework draws a bare tick).
+   Colour comes from custom properties so a card or page can switch pillar without new markup:
+   `--tick-bg` (default pine), `--tick-fg`, `--tick-border`, `--tick-size`.
+   Variants (set on the list or any ancestor): `.tick-amber`, `.tick-lg` (22px, 12px glyph),
+   `.tick-split` (half amber, half pine), `.tick-outline` (not done yet), `.tick-faded` ("them" columns).
+   UPSTREAM candidate: a `tick` option on the checklist. */
+.list.list--check .list__item::before {
+  content: '✓';
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: var(--tick-size, 1.25rem);
+  block-size: var(--tick-size, 1.25rem);
+  margin-inline-end: 0.35rem;
+  margin-block-start: 0.1rem;
+  align-self: flex-start;
+  transform: none;
+  border: 1px solid var(--tick-border, var(--tick-bg, var(--color-pine-400)));
+  border-radius: 50%;
+  background: var(--tick-bg, var(--color-pine-400));
+  color: var(--tick-fg, #0f151e);
+  font-size: var(--tick-glyph, 0.7rem);
+  font-weight: 700;
+  line-height: 1;
+}
+.list.list--check .list__item {
+  align-items: flex-start;
+}
+.tick-amber {
+  --tick-bg: var(--color-amber-300);
+}
+.tick-lg {
+  --tick-size: 1.375rem;
+  --tick-glyph: 0.75rem;
+}
+.tick-split {
+  --tick-border: transparent;
+}
+.tick-split .list--check .list__item::before {
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
+}
+.tick-outline {
+  --tick-bg: transparent;
+  --tick-fg: var(--color-pine-400);
+  --tick-border: var(--color-pine-400);
+}
+.tick-faded {
+  --tick-bg: transparent;
+  --tick-fg: var(--color-text-neutral-muted);
+  --tick-border: #ffffff40;
+}
+
+/* ── Spec Home 3: the two pillars are one panel split by a divider ─────────────────────────
+   `vitops_cards` (variant panel, two cards) with the class `vt-pillars` in its className. The card tone
+   only picks the pillar colour (ticks, label dot, outline button); text stays neutral. */
+.vt-pillars {
+  gap: 0;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.vt-pillars > .card.tone {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-text-neutral);
+  padding: var(--space-xl) var(--space-l);
+  --tick-bg: var(--tone-solid);
+}
+.vt-pillars > .card.tone + .card.tone {
+  border-inline-start: 1px solid var(--color-border-neutral-muted);
+}
+.vt-pillars > .card > p:not(.subgrid-card__footer) {
+  color: var(--color-text-neutral-muted);
+}
+.vt-pillars .cluster {
+  order: -1;
+}
+.vt-pillars .tag {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tone-solid);
+}
+.vt-pillars .tag::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--tone-solid);
+}
+.vt-pillars .cta,
+.vt-pillars .cta:hover {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--tone-solid);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--tone-solid);
+  text-decoration: none;
+}
+.vt-pillars .cta:hover {
+  background: color-mix(in oklab, var(--tone-solid) 12%, transparent);
+}
+.vt-pillars > .card.tone {
+  row-gap: var(--space-s);
+}
+.vt-pillars .cta::after {
+  content: ' ›';
+}
+@media (max-width: 47.99rem) {
+  .vt-pillars > .card.tone + .card.tone {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--color-border-neutral-muted);
+  }
+}
+
+/* ── Spec G2: kicker labels are coloured by pillar (software pine, marketing amber); headings stay white ── */
+.section__kicker {
+  color: var(--color-pine-400);
+}
+[data-pillar='marketing'] .section__kicker {
+  color: var(--color-amber-300);
+}
+
+/* ── Spec G4: only the step circles and numbers take the pillar colour; titles and text stay neutral ── */
+.steps .steps__title {
+  color: var(--color-text-neutral);
+}
+.steps .steps__text {
+  color: var(--color-text-neutral-muted);
+}
+
+/* ── Spec G12: industry chips are larger, outlined badges (Home, Digital marketing, About); the link sits
+   under the heading in the section's `sub`, so it follows the pillar colour. */
+.vt-ichips .badge {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  background: transparent;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+}
+/* The link under the heading sits in the left column: the body dissolves so its link and chips become grid
+   cells of the split section. */
+@container (min-width: 48rem) {
+  /* Sections with text on the left and one big element on the right (a list of chips, a form, a panel): the body
+     dissolves, so its paragraphs and links stack in the left column under the heading, and the one other
+     element fills the right column. The last row is flexible so the left column stays tight under the heading. */
+  :is(#industries, #talk, #approach) .section__inner {
+    grid-template-rows: auto auto auto auto 1fr;
+    row-gap: var(--space-s);
+  }
+  :is(#industries, #talk, #approach) .section__body {
+    display: contents;
+  }
+  :is(#industries, #talk, #approach) .section__body > :not(p):not(a) {
+    grid-column: 2;
+    grid-row: 1 / -1;
+  }
+  /* Handoff item 7: `split_align: title` starts the right column level with the heading, not the kicker. */
+  #industries.section--align-title .section__body > :not(p):not(a) {
+    grid-row: 2 / -1;
+  }
+  :is(#industries, #talk, #approach) .section__body > :is(p, a) {
+    grid-column: 1;
+    align-self: start;
+  }
+}
+@container (min-width: 60rem) {
+  .vt-fund:not(.callout--center) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+}
+@media (max-width: 47.99rem) {
+  .vt-fund::before {
+    inline-size: 3rem;
+    block-size: 3rem;
+  }
+}
+
+/* ── Spec G10: the submit button fills the form in the pillar colour (amber on marketing pages) ── */
+.form-block button.cta {
+  inline-size: 100%;
+  background: var(--color-pine-400);
+  border-color: var(--color-pine-400);
+  color: #0f151e;
+}
+[data-pillar='marketing'] .form-block button.cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+}
+
+/* Spec G10: form option tags carry a hairline border, like the mockup chips. */
+.form-block .tag {
+  border: 1px solid var(--color-border-neutral-muted);
+}
+
+/* TODO: replace with the toolkit's Logo component when it ships (see TODO.md).
+   ── Supported vendors (Home): `vitops_cards` with `vt-vendors`. Each card is a logo tile with the vendor's
+   name underneath. 2 columns, then 3, 4 and 6 as the page widens (12 vendors make 2x6, 3x4, 4x3, 6x2). ── */
+.vt-vendors {
+  --vendor-cols: 2;
+  grid-template-columns: repeat(var(--vendor-cols), minmax(0, 1fr));
+  gap: var(--space-xs);
+}
+@media (min-width: 30rem) {
+  .vt-vendors {
+    --vendor-cols: 3;
+  }
+}
+@media (min-width: 48rem) {
+  .vt-vendors {
+    --vendor-cols: 4;
+  }
+}
+@media (min-width: 64rem) {
+  .vt-vendors {
+    --vendor-cols: 6;
+  }
+}
+#vendors .section__body > p {
+  text-align: center;
+}
+.vt-vendors > .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-m) var(--space-s);
+  text-align: center;
+  background: var(--color-bg-neutral-muted);
+  border: 1px solid var(--color-border-neutral-muted);
+}
+.vt-vendors > .card img {
+  block-size: 2.25rem;
+  inline-size: auto;
+  max-inline-size: 70%;
+  object-fit: contain;
+}
+.vt-vendors > .card .card__title {
+  margin: 0;
+  font-size: var(--text-s);
+  font-weight: 500;
+  color: var(--color-text-neutral-muted);
+}
+
+/* ── Managed software 2: "The order we work in" shows a mono "Step 1" label above each title, not a number disc ── */
+.steps.vt-steps-2up .steps__item {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-xs);
+}
+.steps.vt-steps-2up .steps__body {
+  grid-column: 1;
+}
+.steps.vt-steps-2up .steps__item::before {
+  content: 'Step ' counter(step);
+  display: block;
+  inline-size: auto;
+  block-size: auto;
+  border: 0;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: var(--color-pine-400);
+}
+
+/* ── Figures (`Figure.astro`, block type `vt_figure`): flows and hub, copied from the Managed software mock ── */
+.vt-figure {
+  margin: 0;
+}
+.vt-figure__caption {
+  margin-block-start: var(--space-s);
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flows {
+  display: grid;
+  gap: var(--space-m);
+  margin-block-start: var(--space-l);
+}
+.vt-flows__row {
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.vt-flows__label {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-pine-400);
+}
+.vt-flows__line {
+  display: grid;
+  gap: var(--space-s);
+  align-items: center;
+}
+@container (min-width: 64rem) {
+  .vt-flows__line {
+    grid-template-columns: 16rem 9.5rem minmax(0, 1fr);
+    gap: var(--space-m);
+  }
+}
+.vt-flows__trigger {
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-pine-400);
+  border-radius: 0.75rem;
+  background: color-mix(in oklab, var(--color-pine-400) 8%, transparent);
+}
+.vt-flows__trigger b,
+.vt-flows__out b {
+  display: block;
+  font-weight: 600;
+}
+.vt-flows__trigger em,
+.vt-flows__out em {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-style: normal;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flows__arrow {
+  text-align: center;
+  color: var(--color-pine-400);
+}
+.vt-flows__arrow span {
+  display: block;
+  margin-block-start: 0.375rem;
+  font-size: var(--text-2xs);
+  color: var(--color-text-neutral-muted);
+}
+/* The arrow stretches to leave an even gap each side (DEV-HANDOFF item 2). The theme's `svg { display: block }`
+   reset defeats the column's text-align, and the drawing is a fixed 56px. Not the dashboard's `.vt-flowd__arrow`. */
+.vt-flows__arrow:not(.vt-flowd__arrow) svg {
+  inline-size: calc(100% - 1.5rem);
+  margin-inline: auto;
+}
+.vt-flows__outs {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 48rem) {
+  .vt-flows__outs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.vt-flows__out {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: var(--space-s);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-flows__tick {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-block-start: 0.1rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.vt-figure__text em {
+  font-style: normal;
+  color: var(--color-pine-400);
+}
+.vt-figure__closing {
+  margin-block-start: var(--space-l);
+  font-size: var(--text-l);
+  line-height: 1.5;
+  max-inline-size: 48rem;
+}
+.vt-hub svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+}
+.vt-hub__line {
+  fill: none;
+  stroke: color-mix(in oklab, var(--color-pine-400) 40%, transparent);
+  stroke-width: 1.5;
+}
+.vt-hub__line--main {
+  stroke: var(--color-pine-400);
+  stroke-width: 2;
+}
+.vt-hub__node {
+  fill: var(--color-bg-neutral);
+  stroke: var(--color-border-neutral-muted);
+}
+.vt-hub__core {
+  fill: color-mix(in oklab, var(--color-pine-400) 8%, transparent);
+  stroke: var(--color-pine-400);
+}
+.vt-hub__label {
+  fill: var(--color-text-neutral);
+  font-size: 15px;
+}
+.vt-hub__label--strong {
+  font-weight: 600;
+}
+.vt-hub__core-label {
+  fill: var(--color-pine-400);
+  font-size: 18px;
+  font-weight: 600;
+}
+@container (min-width: 48rem) {
+  .vt-figure-section--split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: var(--space-xl);
+    align-items: center;
+  }
+}
+.vt-figure-section .section__head {
+  display: grid;
+  gap: var(--space-s);
+  align-content: start;
+}
+.vt-figure-section .vt-figure__text {
+  margin: 0;
+}
+/* The rule above zeroes the closing line's top margin too (DEV-HANDOFF item 2); put the space back. */
+.vt-figure-section .vt-figure__closing {
+  margin-block-start: var(--space-l);
+}
+
+/* ── Dashboard preview: cross-sell strip under the caption, and the section button on the right of the heading ── */
+.vt-crosssell {
+  display: flex;
+  gap: var(--space-xs);
+  align-items: baseline;
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-crosssell .vt-dot {
+  flex: none;
+}
+@container (min-width: 48rem) {
+  #dash .section__inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+}
+
+/* ── Digital marketing ─────────────────────────────────────────────────────────────────────────────── */
+/* Links in the service rows and category cards follow the pillar colour. */
+[data-pillar='marketing'] .vt-rows .link,
+[data-pillar='marketing'] .vt-cats .link {
+  color: var(--color-amber-300);
+}
+/* "Customers check you out in more than one place": six steps in a row, each with a tag under its title. */
+.steps.vt-journey .steps__text {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-amber-300) 12%, transparent);
+  color: var(--color-amber-300);
+  font-size: var(--text-xs);
+}
+#journey .section__body > p em,
+[data-pillar='marketing'] .vt-figure__text em {
+  font-style: normal;
+  color: var(--color-amber-300);
+}
+/* "What we check first": a bordered panel with large amber ticks and a rule between rows. */
+.vt-chk > .card {
+  padding: var(--space-m) var(--space-l);
+}
+.vt-chk .list--check .list__item {
+  padding-block: 0.9rem;
+}
+/* Industries link as an outline button in the pillar colour (Digital marketing, About). */
+[data-pillar='marketing'] #industries .section__body > a {
+  justify-self: start;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--color-amber-300);
+  border-radius: 0.5rem;
+  color: var(--color-amber-300);
+  text-decoration: none;
+}
+/* The dashboard section's button is amber on marketing pages. */
+[data-pillar='marketing'] #dash .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+
+/* Prose links take the pillar colour (the framework uses the pine UI accent everywhere). */
+[data-pillar='marketing'] .section__body > p a:not(.cta):not(.btn) {
+  color: var(--color-amber-300);
+}
+
+/* ── Business Health Dashboard ─────────────────────────────────────────────────────────────────────── */
+/* Numbered markers in the hero preview (1, 2, 3), matched by the legend below. */
+.vt-nb,
+.vt-legend > .card::before {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-inline-start: 0.4rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font: 600 0.7rem/1 var(--font-body, inherit);
+  font-style: normal;
+  letter-spacing: 0;
+}
+/* Icon tiles on plain 3-up cards (the icon is the card `image`). */
+.vt-icards > .card > img {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  box-sizing: border-box;
+}
+/* Legend: three columns with a top rule and a numbered circle, no boxes. */
+.vt-legend {
+  counter-reset: lg;
+}
+.vt-legend > .card {
+  counter-increment: lg;
+  border: 0;
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+.vt-legend > .card::before {
+  content: counter(lg);
+  margin: 0 0 0.75rem;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  font-size: 0.8rem;
+}
+/* "How it works" figure: tool rows, an arrow, and a bordered dashboard box. */
+.vt-flowd {
+  display: grid;
+  gap: var(--space-m);
+  align-items: center;
+  margin-block-start: var(--space-l);
+}
+@container (min-width: 48rem) {
+  .vt-flowd {
+    grid-template-columns: minmax(0, 1fr) 7rem minmax(0, 1fr);
+  }
+}
+.vt-flowd__srcs {
+  display: grid;
+  gap: 0.625rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.vt-flowd__src {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-s);
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  background: var(--color-bg-neutral-muted);
+  font-size: var(--text-s);
+}
+.vt-flowd__src span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+.vt-flowd__src em {
+  font-style: normal;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flowd__box {
+  display: grid;
+  gap: 0.5rem;
+  padding: var(--space-m);
+  border: 1px solid var(--color-pine-400);
+  border-radius: 1rem;
+  background: color-mix(in oklab, var(--color-pine-400) 6%, transparent);
+}
+.vt-flowd__box span {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-flowd__mini {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block-start: 0.5rem;
+}
+.vt-flowd__mini i {
+  flex: 1 1 28%;
+  block-size: 2.25rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-block-start: 2px solid var(--color-amber-300);
+  border-radius: 0.375rem;
+}
+.vt-flowd__mini i:nth-child(-n + 3) {
+  border-block-start-color: var(--color-pine-400);
+}
+/* Client portal: six features in a compact list, beside a mock of the portal. */
+.vt-cp {
+  display: grid;
+  gap: var(--space-l);
+  align-items: start;
+  margin-block-start: var(--space-l);
+}
+@container (min-width: 64rem) {
+  .vt-cp {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+.vt-cp__list {
+  display: grid;
+  gap: var(--space-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 40rem) {
+  .vt-cp__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.vt-cp__list b {
+  display: block;
+  font-weight: 600;
+}
+.vt-cp__list span {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+/* Each feature has a 2px pine bar and 16px before the text, as in the mockup (DEV-HANDOFF item 10). */
+.vt-cp__list > li {
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--color-pine-400);
+}
+.vt-cp__win {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  font-size: var(--text-xs);
+}
+.vt-cp__bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.9rem;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--color-text-neutral);
+  font-weight: 600;
+}
+.vt-cp__logo i {
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  border-radius: 3px;
+  background: var(--color-pine-400);
+}
+.vt-cp__body {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+}
+.vt-cp__nav {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.75rem 0.5rem;
+  list-style: none;
+  border-inline-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-cp__nav li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.375rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__nav .is-on {
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+  color: var(--color-text-neutral);
+}
+.vt-cp__nav em {
+  font-style: normal;
+  padding-inline: 0.35rem;
+  border-radius: 999px;
+  background: var(--color-amber-300);
+  color: #0f151e;
+  font-size: 0.65rem;
+}
+.vt-cp__nav em.is-g {
+  background: var(--color-pine-400);
+}
+.vt-cp__main {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem;
+}
+.vt-cp__h {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__h--2 {
+  margin-block-start: 0.5rem;
+}
+.vt-cp__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.5rem;
+}
+.vt-cp__row i {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+.vt-cp__row i.is-mk {
+  background: var(--color-amber-300);
+}
+.vt-cp__row b {
+  display: block;
+  font-weight: 500;
+}
+.vt-cp__row span {
+  color: var(--color-text-neutral-muted);
+}
+.vt-cp__ok {
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.375rem;
+  background: var(--color-pine-400);
+  color: #0f151e !important;
+  font-weight: 600;
+}
+/* Industry cards with mini metric tiles. */
+.vt-inds {
+  display: grid;
+  gap: var(--space-m);
+  margin: var(--space-l) 0 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 40rem) {
+  .vt-inds {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
+.vt-inds__card {
+  display: grid;
+  gap: 0.625rem;
+  align-content: start;
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.vt-inds__card h3 {
+  margin: 0;
+  font-size: var(--text-l);
+}
+.vt-inds__card p {
+  margin: 0;
+  color: var(--color-text-neutral-muted);
+}
+.vt-mtile {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-mtile span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-mtile b {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.vt-mtile em {
+  font-style: normal;
+  font-size: var(--text-xs);
+}
+.vt-mtile .is-up {
+  color: var(--color-pine-400);
+}
+.vt-mtile .is-warn {
+  color: var(--color-amber-300);
+}
+.vt-figure__cap {
+  margin-block-start: var(--space-s);
+}
+/* "Built by Justin Lang": a card with a round avatar, the name and bio, and the link at the end. */
+#who .section__inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-m) var(--space-l);
+  padding: var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+#who .section__inner::before {
+  content: 'JL';
+  display: grid;
+  place-items: center;
+  inline-size: 3.5rem;
+  block-size: 3.5rem;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--color-pine-400) 20%, transparent);
+  border: 1px solid var(--color-pine-400);
+  color: var(--color-pine-400);
+  font-weight: 600;
+}
+#who .section__title {
+  font-size: var(--text-xl);
+}
+@media (max-width: 48rem) {
+  #who .section__inner {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  #who .section__body {
+    grid-column: 1 / -1;
+  }
+}
+/* "Included with your plan": cards with a coloured dot before the title, then a full-width strip. */
+.vt-get > .card .card__title::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+.vt-get > .card:nth-child(2) .card__title::before {
+  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+}
+.vt-get > .card:nth-child(3) .card__title::before {
+  background: var(--color-amber-300);
+}
+#get .section__body {
+  display: grid;
+  column-gap: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+#get .section__body > wc-cards {
+  grid-column: 1 / -1;
+  margin-block-end: var(--space-m);
+}
+#get .section__body > p {
+  margin: 0;
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-end: 0;
+  border-radius: 0.75rem 0 0 0.75rem;
+  background: var(--color-bg-neutral);
+}
+#get .section__body > p a {
+  color: var(--color-pine-400);
+}
+#get .section__body > a {
+  display: grid;
+  align-content: center;
+  padding-inline: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-start: 0;
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: var(--color-bg-neutral);
+  color: var(--color-pine-400);
+  text-decoration: none;
+}
+@media (max-width: 48rem) {
+  .vt-flowd__arrow svg {
+    transform: rotate(90deg);
+    margin-block: 1rem;
+  }
+}
+
+/* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
+/* Industry cards: two dot bullets (pine = software, amber = marketing), a mono tools line, a Learn more link. */
+.vt-ind > .card .list--check .list__item {
+  border: 0;
+  padding-block: 0.125rem;
+  font-size: var(--text-s);
+}
+.vt-ind > .card .list--check .list__item::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-block-start: 0.5rem;
+  margin-inline-end: 0.5rem;
+  border: 0;
+  background: var(--color-pine-400);
+}
+.vt-ind > .card .list--check .list__item:nth-child(2)::before {
+  background: var(--color-amber-300);
+}
+.vt-ind > .card .list--check .list__item:nth-child(3) {
+  margin-block-start: 0.5rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-ind > .card .list--check .list__item:nth-child(3)::before {
+  display: none;
+}
+.vt-ind > .card .link {
+  margin-block-start: auto;
+  color: var(--color-pine-400);
+  font-weight: 500;
+  text-decoration: none;
+}
+/* "What our clients have in common": left-border items, not boxes. */
+.vt-fit > .card {
+  border: 0;
+  border-inline-start: 2px solid var(--color-border-neutral-muted);
+  border-radius: 0;
+  background: transparent;
+  padding-block: 0.25rem;
+}
+/* "Not on the list?" as a callout with a pine left border. */
+#fit .section__body > p {
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-start: 3px solid var(--color-pine-400);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral-muted);
+}
+#fit .section__body > p strong {
+  display: block;
+  color: var(--color-text-neutral);
+}
+/* Final call-to-action band (spec G8): no card or border, a soft glow behind it. */
+.callout.vt-ctab {
+  border: 0;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in oklab, var(--color-pine-400) 10%, transparent),
+    transparent 70%
+  );
+  box-shadow: none;
+  padding-block: var(--space-xl);
+}
+[data-pillar='marketing'] .callout.vt-ctab {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in oklab, var(--color-amber-300) 10%, transparent),
+    transparent 70%
+  );
+}
+/* The panel's CTA is a text link here ("Learn more ›"), not a button. */
+.vt-ind > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-pine-400);
+  font-weight: 500;
+  font-size: var(--text-s);
+}
+
+/* ── Pricing ───────────────────────────────────────────────────────────────────────────────────────── */
+/* Jump links under the hero: one paragraph of links shown as outline pills with a coloured dot. */
+#top .section__body > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+#top .section__body > p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+#top .section__body > p a::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+#top .section__body > p a:nth-child(2)::before {
+  background: var(--color-amber-300);
+}
+#top .section__body > p a:nth-child(3)::before {
+  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+}
+#top .section__body > p a:nth-child(4)::before {
+  background: var(--color-text-neutral-muted);
+}
+/* Licence plan: the plan card on the left, the estimator card on the right. */
+#software .section__body {
+  display: grid;
+  gap: var(--space-m) var(--space-l);
+  align-items: start;
+}
+@media (min-width: 64rem) {
+  #software .section__body {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+  #software .section__body > .callout {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  #software .section__body > .pricing-grid {
+    grid-column: 1;
+  }
+}
+/* Plan cards: filled ticks on every feature, amber on the marketing plans. */
+.vt-plan .pricing-card__feature {
+  position: relative;
+  padding-inline-start: 1.75rem;
+}
+.vt-plan .pricing-card__feature::before {
+  content: '✓';
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.15em;
+  display: grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--tick-bg, var(--color-pine-400));
+  color: #0f151e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.vt-plan--amber {
+  --tick-bg: var(--color-amber-300);
+}
+.vt-plan--amber .pricing-card--featured {
+  border-color: var(--color-amber-300);
+}
+.vt-plan--amber .pricing-card--featured .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+.vt-plan--amber .pricing-card__note {
+  justify-self: start;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-amber-300);
+  color: #0f151e;
+}
+/* Packages: Growth's first four features are marketing (amber ticks), the rest software. */
+.vt-pk .pricing-card:nth-child(2) .pricing-card__feature:nth-child(-n + 4)::before {
+  background: var(--color-amber-300);
+}
+/* Marketing add-on cards: the price (the card's one tag) sits top right, beside the title. */
+.vt-adds > .card {
+  position: relative;
+}
+.vt-adds > .card .card__title {
+  padding-inline-end: 6rem;
+}
+.vt-adds > .card .cluster {
+  position: absolute;
+  inset-block-start: var(--space-m);
+  inset-inline-end: var(--space-m);
+  /* DEV-HANDOFF item 3: size to the price, and stack a second tag ("+ ad spend") under it. */
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 0.125rem;
+  text-align: end;
+}
+.vt-adds > .card .tag {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-neutral);
+  font-weight: 600;
+  white-space: normal;
+}
+/* The second price tag ("+ ad spend") is smaller than the price. */
+.vt-adds > .card .tag + .tag {
+  font-size: var(--text-s);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.vt-adds > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-amber-300);
+  font-weight: 500;
+  font-size: var(--text-s);
+}
+.vt-adds > .card:last-child {
+  border-style: dashed;
+  background: transparent;
+}
+.vt-adds > .card:last-child .cta,
+.vt-adds > .card:last-child .tag {
+  color: var(--color-pine-400);
+}
+@media (max-width: 40rem) {
+  .vt-adds > .card .cluster {
+    position: static;
+    align-items: flex-start;
+    text-align: start;
+  }
+  .vt-adds > .card .card__title {
+    padding-inline-end: 0;
+  }
+}
+/* Pricing strip (spec G7): a bordered row, the text on the left and an outline button on the right. */
+.callout.vt-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-l);
+  text-align: start;
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral);
+}
+.callout.vt-strip .callout__body {
+  flex: 1 1 20rem;
+}
+.callout.vt-strip .callout__title {
+  font-size: var(--text-m);
+}
+.callout.vt-strip .callout__text {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+.callout.vt-strip .cta {
+  background: transparent;
+  border: 1px solid var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+[data-pillar='marketing'] .callout.vt-strip .cta,
+#marketing .callout.vt-strip .cta,
+.vt-strip--link .cta {
+  border-color: var(--color-amber-300);
+  color: var(--color-amber-300);
+}
+/* DEV-HANDOFF item 12: as specific as `.callout.vt-strip .cta` above, so the plain link wins. */
+.callout.vt-strip.vt-strip--link .cta {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-weight: 600;
+}
+#software .callout.vt-strip {
+  display: grid;
+  align-content: start;
+}
+/* "Projects and advice": the hourly rate large at the end of the row. */
+#oneoff .section__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-l);
+}
+#oneoff .section__inner > * {
+  grid-column: 1;
+}
+#oneoff .section__inner::after {
+  content: '$80 /hour';
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--color-amber-300);
+}
+@media (max-width: 40rem) {
+  #oneoff .section__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#marketing > .centered .section__kicker,
+#marketing .section__head .section__kicker {
+  color: var(--color-amber-300);
+}
+#oneoff .section__inner {
+  row-gap: var(--space-s);
+}
+
+/* ── About ─────────────────────────────────────────────────────────────────────────────────────────── */
+/* "What this means for you:" before the pills, on one line. */
+.vt-means::before {
+  content: 'What this means for you:';
+  margin-inline-end: 0.5rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+}
+.vt-means {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+/* Team cards: a round initials avatar on top, credentials as small tags. */
+.vt-team > .card::before {
+  justify-self: start;
+  min-inline-size: 3rem;
+  min-block-size: 3rem;
+  display: grid;
+  place-items: center;
+  inline-size: 3rem;
+  block-size: 3rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+  color: #0f151e;
+  font-weight: 600;
+}
+.vt-team > .card:nth-child(1)::before {
+  content: 'AG';
+}
+.vt-team > .card:nth-child(2)::before {
+  content: 'JL';
+}
+/* "A better way to run things": heading left, the paragraph right as a pull quote. */
+@container (min-width: 48rem) {
+  #why .section__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: var(--space-xl);
+    align-items: start;
+  }
+}
+#why .section__body > p {
+  margin: 0;
+  padding-inline-start: var(--space-l);
+  border-inline-start: 2px solid var(--color-pine-400);
+  font-size: 1.375rem;
+  line-height: 1.5;
+  color: var(--color-text-neutral);
+}
+/* "What we promise": four columns separated by a top rule, no boxes. */
+.vt-vals > .card {
+  border: 0;
+  border-block-start: 2px solid var(--color-pine-400);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+/* Industries link as an outline button where the chips block asks for it (About). */
+.section:has(.vt-ichips--btn) .section__body > a {
+  justify-self: start;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--color-pine-400);
+  border-radius: 0.5rem;
+  color: var(--color-pine-400);
+  text-decoration: none;
+}
+/* "What we don't do": muted hollow circle bullets. */
+.vt-nots .list--check .list__item::before {
+  background: transparent;
+  color: var(--color-text-neutral-muted);
+  border-color: #ffffff40;
+}
+/* Handoff item 5: the card's `marker` ("–") shows in the circle. The G5 tick rule sets content "✓" at the same
+   specificity as the toolkit's `.list--marker` rule and comes later, so it hid the marker. Scoped to About's cards:
+   Bookkeeping's `tick-outline` keeps its ✓, and Managed software's team cards are left for item 1. */
+.vt-nots:not(.tick-outline) .list--check.list--marker .list__item::before {
+  content: var(--list-marker, '✓');
+}
+/* Handoff item 6: "Where we work" keeps a gap between its two paragraphs, as in the mockup. */
+.vt-nots > .card .card__body > p + p {
+  margin-block-start: 0.875rem;
+}
+/* Item 16, "Where the line sits" (Bookkeeping, tick-outline): small mono titles, compact rows,
+   pine ticks in the first card and grey bullets in the second. */
+.vt-nots.tick-outline > .card {
+  /* The subgrid gives each card 4 rows but it only has a title and a list: use 2 so no empty rows. */
+  grid-row: span 2;
+  gap: 0.6rem;
+  padding: 1.625rem 1.75rem;
+}
+.vt-nots.tick-outline > .card:first-child {
+  border-color: #81b9a166;
+}
+.vt-nots.tick-outline > .card:first-child .card__title {
+  color: var(--color-pine-400);
+}
+.vt-nots.tick-outline > .card .card__title {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-nots.tick-outline .list--check {
+  display: grid;
+  align-content: start;
+  gap: 0.625rem;
+}
+.vt-nots.tick-outline .list--check .list__item {
+  margin: 0;
+  padding-block: 0;
+  border: 0;
+  gap: 0;
+  font-size: 1rem;
+}
+.vt-nots.tick-outline .list--check .list__item::before {
+  content: '✓';
+  inline-size: 1rem;
+  margin-inline-end: 0.375rem;
+  border: 0;
+  background: none;
+  color: var(--color-pine-400);
+}
+.vt-nots.tick-outline > .card:nth-child(2) .list--check .list__item::before {
+  content: '•';
+  color: var(--color-text-neutral-muted);
+}
+
+/* ── Contact ───────────────────────────────────────────────────────────────────────────────────────── */
+/* Four ways to reach us: icon tile, mono label, the value larger, then a muted line. */
+.vt-ways > .card {
+  gap: 0.25rem;
+}
+.vt-ways > .card .card__title {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-ways > .card p {
+  white-space: pre-line;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-ways > .card p::first-line {
+  font-size: var(--text-l);
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-ways > .card p a {
+  color: inherit;
+  text-decoration: none;
+}
+/* "Already a client?" as a strip with the portal link at the end. */
+#ways .section__body > p {
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+}
+#ways .section__body > p a {
+  float: inline-end;
+  color: var(--color-pine-400);
+  font-weight: 600;
+  text-decoration: none;
+}
+/* "Not ready to talk yet?" box under the intro (left column of the contact form). */
+#talk .section__body > p:has(> strong:only-child) {
+  margin-block-start: var(--space-m);
+  font-size: var(--text-m);
+}
+#talk .section__body > p:has(a[href='#form']),
+#talk .section__body > p:has(a[href='/funding']) {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+#talk .section__body > p a[href='#form'],
+#talk .section__body > p a[href='/funding'] {
+  float: inline-end;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ── Estimate and Funding ──────────────────────────────────────────────────────────────────────────── */
+:is(#etop) .section__body > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+#etop .section__body > p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+#etop .section__body > p a::before {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-pine-400);
+}
+#fhero .section__body > p {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+/* Program cards: region label and status badge across the top, the amount large and green. */
+.vt-prog > .card {
+  position: relative;
+  padding-block-start: 3.25rem;
+}
+.vt-prog > .card .cluster {
+  position: absolute;
+  inset: var(--space-m) var(--space-m) auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+.vt-prog > .card .tag {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-prog > .card .tag:last-child {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-pine-400) 30%, transparent);
+  color: var(--color-pine-400);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.vt-prog > .card:last-child .tag:last-child {
+  background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  color: var(--color-amber-300);
+}
+.vt-prog > .card .card__title {
+  font-size: var(--text-xl);
+}
+.vt-prog > .card p {
+  white-space: pre-line;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-prog > .card p::first-line {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--color-pine-400);
+}
+.vt-prog > .card .list__item {
+  font-size: var(--text-xs);
+}
+.vt-prog > .card .list--check .list__item::before {
+  inline-size: 0.35rem;
+  block-size: 0.35rem;
+  margin-block-start: 0.5rem;
+  background: var(--color-text-neutral-muted);
+  border: 0;
+  font-size: 0;
+}
+.vt-prog > .card .cta {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-pine-400);
+  font-size: var(--text-s);
+}
+/* The closed programs note: a compact card with a red label. */
+.callout.vt-closed {
+  text-align: start;
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.875rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral);
+}
+.callout.vt-closed .callout__title {
+  font-size: var(--text-s);
+  color: #ff8a80;
+}
+.callout.vt-closed .callout__text {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+/* "Start with what you're trying to do": a bordered row per situation, an arrow, and the program in green. */
+.vt-fitrows > .card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  justify-content: space-between;
+  padding: var(--space-s) var(--space-m);
+  border-radius: 0.75rem;
+}
+.vt-fitrows > .card .card__title {
+  margin: 0;
+  font-size: var(--text-m);
+  font-weight: 500;
+}
+.vt-fitrows > .card .link {
+  margin-inline-start: auto;
+  color: var(--color-pine-400);
+  font-weight: 600;
+  text-decoration: none;
+}
+.vt-fitrows > .card .link::before {
+  content: '→';
+  margin-inline-end: 1rem;
+  color: var(--color-text-neutral-muted);
+  font-weight: 400;
+}
+.vt-fit--amber > .card {
+  border-inline-start-color: var(--color-amber-300);
+}
+/* Handoff item 31: vitops.json's steps `base` sets --steps-marker-size/--steps-line-width on every `.steps`,
+   which hides `steps--compact`'s smaller fallbacks. Give compact steps the toolkit's compact sizes back. */
+.steps.steps--compact {
+  --steps-marker-size: 1.375rem;
+  --steps-line-width: 1px;
+}
+/* "Your first funding call": the steps as a vertical checklist panel with a header and a full progress bar. */
+.steps.vt-call {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+}
+.steps.vt-call::before {
+  content: 'Your first funding call  ·  About 30 minutes';
+  order: -2;
+  font-weight: 600;
+}
+.steps.vt-call::after {
+  content: '';
+  order: -1;
+  block-size: 0.25rem;
+  border-radius: 999px;
+  background: var(--color-pine-400);
+}
+.steps.vt-call > .steps__item::after {
+  display: none;
+}
+.steps.vt-call .steps__title {
+  font-size: var(--text-s);
+  font-weight: 500;
+}
+.steps.vt-call .steps__text {
+  display: none;
+}
+.steps.vt-call > .steps__item {
+  display: flex;
+  flex-direction: row;
+  align-items: safe center;
+  gap: 0.75rem;
+}
+
+/* Spec G15: in the burger drawer the three services are always shown under "Services", with no caret and no
+   tap to open. Same container query as the upstream drawer rules, so desktop keeps its dropdown. */
+@container style(--_sitenav-wide: 0) {
+  .sitenav__item--branch {
+    grid-template-rows: auto 1fr;
+  }
+  .sitenav__item--branch > .sitenav__disclosure {
+    display: none;
+  }
+}
+
+/* ── Text and panel sections (`Panel.astro`, block type `vt_panel`) ────────────────────────────────── */
+.vt-panel-section .section__inner {
+  display: grid;
+  gap: var(--space-l);
+  align-items: start;
+}
+@media (min-width: 64rem) {
+  .vt-panel-section--text-left .section__inner,
+  .vt-panel-section--text-right .section__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: var(--space-xl);
+  }
+  .vt-panel-section--text-right .section__head {
+    order: 2;
+  }
+  .vt-panel-section--pair .vt-panels {
+    grid-template-columns: repeat(var(--vt-panels, 2), minmax(0, 1fr));
+  }
+}
+.vt-panels {
+  display: grid;
+  gap: var(--space-m);
+}
+.vt-panel {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 1rem;
+  background: var(--color-bg-neutral);
+  font-size: var(--text-s);
+}
+.vt-panel--good {
+  border-color: color-mix(in oklab, var(--color-pine-400) 55%, transparent);
+}
+.vt-panel__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.85rem 1.1rem;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-panel__bar b {
+  font-weight: 600;
+}
+.vt-panel__bar span {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-xs);
+}
+.vt-panel--bad .vt-panel__bar b {
+  color: #ff8a80;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.vt-panel--good .vt-panel__bar b {
+  color: var(--color-pine-400);
+}
+.vt-panel__progress {
+  block-size: 0.25rem;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-panel__progress i {
+  display: block;
+  block-size: 100%;
+  background: var(--color-pine-400);
+}
+.vt-panel__rows {
+  display: grid;
+  margin: 0;
+  padding: 0.35rem 1.1rem;
+  list-style: none;
+}
+.vt-panel__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-block: 0.7rem;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-panel__row:last-child {
+  border-block-end: 0;
+}
+.vt-panel__text {
+  flex: 1;
+  min-inline-size: 0;
+}
+.vt-panel__text b {
+  display: block;
+  font-weight: 500;
+}
+.vt-panel__text em,
+.vt-panel__row > span:not([class]) {
+  display: block;
+  font-style: normal;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-inline-size: 1.4rem;
+  block-size: 1.4rem;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-pine-400) 16%, transparent);
+  border: 1px solid var(--color-pine-400);
+  color: var(--color-pine-400);
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 700;
+}
+.vt-panel__row.has-dot .vt-panel__mark {
+  min-inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-block-start: 0.5rem;
+  border: 0;
+  background: var(--color-pine-400);
+}
+.vt-panel__row.has-date .vt-panel__mark {
+  padding-inline: 0.5rem;
+  border-radius: 0.4rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.vt-panel__row.is-bad .vt-panel__mark {
+  background: color-mix(in oklab, #ff8a80 16%, transparent);
+  border-color: #ff8a80;
+  color: #ff8a80;
+}
+.vt-panel__row.is-warn .vt-panel__mark {
+  background: color-mix(in oklab, var(--color-amber-300) 16%, transparent);
+  border-color: var(--color-amber-300);
+  color: var(--color-amber-300);
+}
+.vt-panel__big {
+  flex: none;
+  min-inline-size: 3.5rem;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.vt-panel__row.is-bad .vt-panel__big {
+  color: #ff8a80;
+}
+.vt-panel__row.is-warn .vt-panel__big {
+  color: var(--color-amber-300);
+}
+.vt-panel__row.is-good .vt-panel__big {
+  color: var(--color-pine-400);
+}
+.vt-panel__tag {
+  flex: none;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__row.is-good .vt-panel__tag {
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-pine-400) 30%, transparent);
+  color: var(--color-pine-400);
+}
+.vt-panel__row.is-warn .vt-panel__tag {
+  background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  color: var(--color-amber-300);
+}
+.vt-panel__row.is-bad .vt-panel__tag {
+  background: color-mix(in oklab, #ff8a80 14%, transparent);
+  border-color: color-mix(in oklab, #ff8a80 30%, transparent);
+  color: #ff8a80;
+}
+.vt-panel__group {
+  padding-block: 0.6rem 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-block: 0.7rem;
+}
+.vt-panel__chips span {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__foot {
+  display: flex;
+  flex-wrap: wrap;
+  border-block-start: 1px solid var(--color-border-neutral-muted);
+  background: var(--color-bg-neutral-muted);
+}
+.vt-panel__foot p {
+  flex: 1 1 8rem;
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0.75rem 1.1rem;
+}
+.vt-panel__foot span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__foot b {
+  font-size: var(--text-m);
+  font-weight: 600;
+}
+.vt-panel__foot .is-good {
+  color: var(--color-pine-400);
+}
+.vt-panel__foot .is-bad {
+  color: #ff8a80;
+}
+.vt-panel__foot .is-warn {
+  color: var(--color-amber-300);
+}
+.vt-panel__scroll {
+  overflow-x: auto;
+}
+.vt-panel__table {
+  inline-size: 100%;
+  border-collapse: collapse;
+}
+.vt-panel__table th,
+.vt-panel__table td {
+  padding: 0.7rem 1.1rem;
+  text-align: start;
+  white-space: nowrap;
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-panel__table th {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__table tr:last-child td {
+  border-block-end: 0;
+}
+.vt-panel__table .is-top td {
+  background: color-mix(in oklab, var(--color-pine-400) 8%, transparent);
+}
+.vt-panel__table .is-good {
+  color: var(--color-pine-400);
+}
+.vt-panel__table .is-warn {
+  color: var(--color-amber-300);
+}
+.vt-panel__table .is-bad {
+  color: #ff8a80;
+}
+.vt-pstats {
+  display: grid;
+  gap: var(--space-s);
+  margin: var(--space-m) 0 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 40rem) {
+  .vt-pstats {
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  }
+}
+.vt-pstats li {
+  display: grid;
+  gap: 0.25rem;
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+}
+.vt-pstats b {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--color-pine-400);
+}
+.vt-pstats span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-pitems {
+  display: grid;
+  gap: var(--space-m);
+  margin: var(--space-m) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.vt-pitems li {
+  display: grid;
+  gap: 0.25rem;
+  padding-inline-start: var(--space-m);
+  border-inline-start: 2px solid var(--color-pine-400);
+}
+[data-pillar='marketing'] .vt-pitems li {
+  border-inline-start-color: var(--color-amber-300);
+}
+.vt-pitems b {
+  font-weight: 600;
+}
+.vt-pitems span {
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-pstats li {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: var(--space-m);
+}
+.vt-pstats cite {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-style: normal;
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+.vt-panel__tag--lead {
+  margin-block-start: 0.1rem;
+}
+.vt-panel__foot .is-note {
+  font-size: var(--text-s);
+  font-weight: 400;
+  color: var(--color-text-neutral);
+}
+.vt-panel__row.has-tag.is-warn .vt-panel__tag,
+.vt-panel__row.has-tag.is-good .vt-panel__tag {
+  min-inline-size: 3.5rem;
+  text-align: center;
+}
+.vt-panel__row.has-tag .vt-panel__text b {
+  font-weight: 600;
+}
+/* Pricing strip under service pages (spec G7): the card, then one line with a coloured dot. */
+/* DEV-HANDOFF item 14: block flow (no odd gaps around the links), 15px text, and a half-amber,
+   half-pine dot because the dashboard covers both services. */
+#pstrip .section__body > p {
+  display: block;
+  position: relative;
+  padding-inline-start: 1.15rem;
+  color: var(--color-text-neutral-muted);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+#pstrip .section__body > p::before,
+[data-pillar='marketing'] #pstrip .section__body > p::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
+}
+.vt-panel__val {
+  flex: none;
+  font-weight: 600;
+  min-inline-size: 3.5rem;
+  text-align: end;
+}
+/* AI "Small jobs that add up": each card shows the before (muted, grey rule) and the after (pine rule). */
+.vt-uc > .card .list--check .list__item {
+  border: 0;
+  padding-block: 0.4rem;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 2px solid var(--color-border-neutral-muted);
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-uc > .card .list--check .list__item::before {
+  display: none;
+}
+.vt-uc > .card .list--check .list__item:nth-child(2) {
+  border-inline-start-color: var(--color-pine-400);
+  color: var(--color-text-neutral);
+}
+/* Marketing panels: amber ticks, a light "white card" tone for mock emails and posts, score rings, calendars. */
+[data-pillar='marketing'] .vt-panel__mark {
+  background: color-mix(in oklab, var(--color-amber-300) 16%, transparent);
+  border-color: var(--color-amber-300);
+  color: var(--color-amber-300);
+}
+[data-pillar='marketing'] .vt-panel__progress i,
+[data-pillar='marketing'] .vt-panel--good .vt-panel__bar b {
+  background: var(--color-amber-300);
+}
+[data-pillar='marketing'] .vt-panel--good .vt-panel__bar b {
+  background: none;
+  color: var(--color-amber-300);
+}
+[data-pillar='marketing'] .vt-panel--good {
+  border-color: color-mix(in oklab, var(--color-amber-300) 55%, transparent);
+}
+[data-pillar='marketing'] .vt-panel__row.is-good .vt-panel__tag {
+  background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
+}
+.vt-panel--light {
+  background: #fff;
+  color: #1c2330;
+  border-color: #fff;
+}
+.vt-panel--light .vt-panel__bar,
+.vt-panel--light .vt-panel__row,
+.vt-panel--light .vt-panel__foot {
+  border-color: #e5e8ee;
+  background: transparent;
+}
+.vt-panel--light .vt-panel__text em,
+.vt-panel--light .vt-panel__bar span,
+.vt-panel--light .vt-panel__foot span {
+  color: #5b6577;
+}
+.vt-panel__ring {
+  display: inline-grid;
+  justify-items: center;
+  gap: 0.35rem;
+  padding: 0.75rem;
+}
+.vt-panel__rows:has(.vt-panel__ring) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding-block: 1rem;
+}
+.vt-panel__ring svg {
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  transform: rotate(-90deg);
+}
+.vt-panel__ring text {
+  transform: rotate(90deg);
+  transform-origin: 22px 22px;
+  fill: var(--color-text-neutral);
+  font-size: 12px;
+  font-weight: 600;
+}
+.vt-ring__bg {
+  fill: none;
+  stroke: var(--color-border-neutral-muted);
+  stroke-width: 3;
+}
+.vt-ring__fg {
+  fill: none;
+  stroke: var(--color-pine-400);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.vt-panel__ring span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__cal {
+  display: grid;
+  gap: 0.5rem;
+  padding-block: 0.75rem;
+}
+.vt-panel__cal span {
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__cal div {
+  --cal-cols: 7;
+  display: grid;
+  grid-template-columns: repeat(var(--cal-cols), 1fr);
+  gap: 0.25rem;
+}
+.vt-panel__cal i {
+  display: block;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.25rem;
+}
+.vt-panel__cal.is-bad i.on {
+  background: #ff8a80;
+  border-color: #ff8a80;
+}
+.vt-panel__cal.is-good i.on,
+.vt-panel__cal.is-warn i.on {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+}
+.vt-panel__cta {
+  margin-block-start: var(--space-s);
+}
+[data-pillar='marketing'] .vt-panel__cta .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+/* Amber top border and amber ticks on marketing cards (Websites: Keep or start fresh, Hosting and care, Analytics). */
+.vt-ap > .card {
+  border-block-start: 4px solid var(--color-amber-300);
+  --tick-bg: var(--color-amber-300);
+}
+.vt-ap > .card > img {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 0.625rem;
+  box-sizing: border-box;
+}
+/* Compact plan cards (Websites): name, big price on the first line of the body, a short description. */
+.vt-mplans > .card p {
+  white-space: pre-line;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral-muted);
+}
+.vt-mplans > .card p::first-line {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-mplans > .card:first-child {
+  border-color: var(--color-amber-300);
+}
+/* Ads: "agencies paid on ad spend" (muted, grey bullets) beside Vitops (amber border, amber ticks). */
+.vt-vs > .card.tone {
+  background: transparent;
+  color: var(--color-text-neutral);
+}
+.vt-vs > .card:first-child {
+  opacity: 0.85;
+  --tick-bg: transparent;
+  --tick-fg: var(--color-text-neutral-muted);
+  --tick-border: #ffffff40;
+}
+.vt-vs > .card:last-child {
+  border-color: var(--color-amber-300);
+  --tick-bg: var(--color-amber-300);
+}
+/* A compact note with an amber left border (a callout without buttons). */
+.callout.vt-note {
+  text-align: start;
+  padding: var(--space-m) var(--space-l);
+  border: 1px solid var(--color-border-neutral-muted);
+  border-inline-start: 3px solid var(--color-amber-300);
+  border-radius: 0.75rem;
+  background: var(--color-bg-neutral);
+  color: var(--color-text-neutral);
+}
+.callout.vt-note .callout__title {
+  font-size: var(--text-m);
+}
+.callout.vt-note .callout__text {
+  color: var(--color-text-neutral-muted);
+  font-size: var(--text-s);
+}
+/* "More from the same budget": a triangle above each title (up, down, up). */
+.vt-up > .card::before {
+  content: '▲';
+  color: var(--color-pine-400);
+  font-size: var(--text-s);
+}
+.vt-up > .card:nth-child(2)::before {
+  content: '▼';
+}
+/* "What we do": four short items in a row, each with an amber tick. */
+.vt-wedo > .card {
+  background: transparent;
+  border-color: var(--color-border-neutral-muted);
+}
+/* Business profiles: platform cards with two "where it shows" chips; eight field chips with amber ticks. */
+.vt-plats > .card .tag {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  background: transparent;
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+/* Item 16: tags sized to their words, not stretched to fill the card. */
+.vt-plats > .card .cluster {
+  align-items: start;
+  align-content: start;
+  gap: 0.4rem;
+}
+.vt-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.vt-fields > .card {
+  flex: 1 1 14rem;
+  display: flex;
+  align-items: safe center;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+}
+.vt-fields > .card::before {
+  content: '✓';
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--color-amber-300);
+  color: #0f151e;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.vt-fields > .card .card__title {
+  margin: 0;
+  font-size: var(--text-s);
+  font-weight: 500;
+}
+/* Software category pages: the AI row in the tools list is highlighted in green. */
+.vt-tools > .card:last-child {
+  border-color: var(--color-pine-400);
+}
+
+/* Panels redesign (DEV-HANDOFF items 11 and 13): shortlist table, big-number rows, text-beside-panel alignment,
+   stats layout, pair-panel statuses, step panels, "A → B" chips and the link bar. Keep this after every other
+   `.vt-panel*` rule: it overrides them at equal specificity. */
+/* --- Pair panels ("Doing it yourself" + "CRM shortlist") --- */
+.vt-panel--bad .vt-panel__bar {
+  background: color-mix(in oklab, #ff8a80 7%, transparent);
+}
+.vt-panel--good .vt-panel__bar {
+  background: color-mix(in oklab, var(--color-pine-400) 7%, transparent);
+}
+.vt-panel__chips span {
+  border-radius: 0.375rem 0.375rem 0 0;
+  background: var(--color-bg-neutral-muted);
+}
+.vt-panel__row.has-big {
+  align-items: baseline;
+  gap: 0.875rem;
+  padding-block: 0.7rem;
+}
+.vt-panel__row.has-big .vt-panel__big {
+  font-size: 1.375rem;
+  min-inline-size: 4.5rem;
+}
+.vt-panel__row.has-big > span:not([class]) {
+  font-size: 0.9375rem;
+}
+.vt-panel__table {
+  font-size: 0.875rem;
+}
+.vt-panel__table th,
+.vt-panel__table td {
+  white-space: normal;
+  padding: 0.65rem 0.75rem;
+  vertical-align: middle;
+}
+.vt-panel__table th:first-child,
+.vt-panel__table td:first-child {
+  padding-inline-start: 1.1rem;
+}
+.vt-panel__table td:first-child {
+  font-weight: 500;
+  white-space: nowrap;
+}
+/* --- Text-beside-panel sections: card restyle --- */
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+  .vt-panel--good
+  .vt-panel__bar {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 0.4rem;
+  padding: 1.1rem 1.35rem;
+  background: transparent;
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+  .vt-panel--good
+  .vt-panel__bar
+  span {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-pine-400);
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+  .vt-panel--good
+  .vt-panel__bar
+  b {
+  font-size: 1.1875rem;
+  line-height: 1.3;
+  color: var(--color-text-neutral);
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right) .vt-panel__rows {
+  padding-inline: 1.35rem;
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right) .vt-panel__row {
+  padding-block: 0.9rem;
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+  .vt-panel__text
+  b {
+  font-size: 0.9375rem;
+}
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+  .vt-panel__text
+  em {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-block-start: 0.2rem;
+}
+.vt-panel__foot p {
+  padding: 0.9rem 1.35rem;
+}
+.vt-panel__foot p + p {
+  border-inline-start: 1px solid var(--color-border-neutral-muted);
+}
+.vt-pitems span {
+  gap: 0;
+  font-size: 1rem;
+}
+/* --- Stats --- */
+.vt-panel-section .vt-pstats {
+  grid-template-columns: minmax(0, 1fr);
+}
+.vt-pstats li {
+  align-items: center;
+}
+.vt-pstats span {
+  font-size: 0.9375rem;
+  color: var(--color-text-neutral);
+}
+.vt-pstats cite {
+  font-size: 0.75rem;
+  color: var(--color-text-neutral-muted);
+}
+@media (width >= 64rem) {
+  /* Text beside panel (no stats): panel top lines up with the first list item */
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):has(
+      .vt-pitems
+    ):not(:has(.vt-pstats))
+    .section__inner {
+    row-gap: 0;
+    align-items: start;
+  }
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):has(
+      .vt-pitems
+    ):not(:has(.vt-pstats))
+    .section__head {
+    display: contents;
+  }
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):has(
+      .vt-pitems
+    ):not(:has(.vt-pstats))
+    .section__head
+    > * {
+    margin-block-end: 0.75rem;
+  }
+  .vt-panel-section--text-left:has(.vt-pitems):not(:has(.vt-pstats)) .section__head > * {
+    grid-column: 1;
+  }
+  .vt-panel-section--text-right:has(.vt-pitems):not(:has(.vt-pstats)) .section__head > * {
+    grid-column: 2;
+  }
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):has(
+      .vt-pitems
+    ):not(:has(.vt-pstats))
+    .section__head
+    > :last-child {
+    grid-row: 20;
+    margin-block: var(--space-s) 0;
+  }
+  .vt-panel-section--text-left:has(.vt-pitems):not(:has(.vt-pstats)) .vt-panels {
+    grid-column: 2;
+    grid-row: 20;
+    margin-block-start: var(--space-s);
+  }
+  .vt-panel-section--text-right:has(.vt-pitems):not(:has(.vt-pstats)) .vt-panels {
+    grid-column: 1;
+    grid-row: 20;
+    margin-block-start: var(--space-s);
+  }
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):not(
+      :has(.vt-pitems)
+    ):not(:has(.vt-pstats))
+    .vt-panels {
+    margin-block-start: 2rem;
+  }
+  /* Panel with stats: heading and text full width, then panel | stats */
+  .vt-panel-section:has(.vt-pstats) .section__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    row-gap: 0;
+    column-gap: var(--space-xl);
+    align-items: start;
+  }
+  .vt-panel-section:has(.vt-pstats) .section__head {
+    display: contents;
+  }
+  .vt-panel-section:has(.vt-pstats) .section__head > * {
+    grid-column: 1/-1;
+    max-inline-size: 48rem;
+    margin-block-end: 0.75rem;
+  }
+  .vt-panel-section:has(.vt-pstats) .section__head > .vt-pstats {
+    grid-column: 2;
+    grid-row: 20;
+    margin: var(--space-m) 0 0;
+    max-inline-size: none;
+  }
+  .vt-panel-section:has(.vt-pstats) .vt-panels {
+    grid-column: 1;
+    grid-row: 20;
+    margin-block-start: var(--space-m);
+  }
+  .vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right)
+    .vt-figure__cap {
+    grid-column: 1/-1;
+    grid-row: 21;
+  }
+}
+/* --- Pair panels: statuses as plain coloured text, enquiry line as a dashed box --- */
+.vt-panel-section--pair .vt-panel__row > .vt-panel__tag {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-size: 0.875rem;
+  white-space: normal;
+  text-align: end;
+}
+.vt-panel-section--pair .vt-panel__row.is-muted > .vt-panel__tag {
+  color: var(--color-text-neutral);
+}
+.vt-panel-section--pair .vt-panel__group {
+  border: 1px dashed var(--color-border-neutral-muted);
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.8rem;
+  margin-block: 0.6rem 0.2rem;
+  font: 400 0.875rem/1.4 var(--font-sans);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-text-neutral-muted);
+}
+/* --- Rows with a mark and a time: time in a mono column on the left --- */
+.vt-panel__row:is(.has-dot, .has-tick, .has-x):has(> .vt-panel__tag) {
+  align-items: center;
+}
+.vt-panel__row:is(.has-dot, .has-tick, .has-x):has(> .vt-panel__tag) > .vt-panel__tag {
+  order: -2;
+  border: 0;
+  background: none;
+  padding: 0;
+  min-inline-size: 4.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-neutral-muted);
+}
+.vt-panel__row.has-dot:has(> .vt-panel__tag) > .vt-panel__mark {
+  display: none;
+}
+/* --- Step panels (3 in a row): numbered circle, no bar, arrows between --- */
+.vt-panels[style*='--vt-panels:3'] {
+  column-gap: 2.5rem;
+}
+.vt-panels[style*='--vt-panels:3'] > .vt-panel {
+  position: relative;
+  overflow: visible;
+}
+.vt-panels[style*='--vt-panels:3'] > .vt-panel:not(:last-child)::after {
+  content: '\2192';
+  position: absolute;
+  inset-inline-end: -1.75rem;
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--color-text-neutral-muted);
+}
+.vt-panels[style*='--vt-panels:3'] .vt-panel__bar {
+  border: 0;
+  background: none;
+  padding: 1.25rem 1.25rem 0.25rem;
+}
+.vt-panels[style*='--vt-panels:3'] .vt-panel__bar b {
+  display: block;
+  font-size: 1.0625rem;
+  color: var(--color-text-neutral);
+}
+.vt-panel__num {
+  display: grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border: 1.5px solid var(--color-pine-400);
+  border-radius: 50%;
+  color: var(--color-pine-400);
+  font: 500 0.8rem/1 var(--font-sans);
+  font-style: normal;
+  margin-block-end: 0.75rem;
+}
+/* --- "A → B" rows: two boxed chips with an arrow (needs markup, see handoff) --- */
+.vt-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: center;
+  flex: 1;
+  min-inline-size: 0;
+}
+.vt-flow span {
+  background: var(--color-bg-neutral-muted);
+  border-radius: 0.4rem;
+  padding: 0.45rem 0.6rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+.vt-flow i {
+  font-style: normal;
+  color: var(--color-text-neutral-muted);
+}
+/* --- "A · Built by Vitops · B" bar: chips joined by a labelled line (needs markup) --- */
+.vt-link-bar {
+  display: grid !important;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.6rem;
+  align-items: center;
+  inline-size: 100%;
+}
+.vt-link-bar > span {
+  border: 1px solid var(--color-border-neutral-muted);
+  background: var(--color-bg-neutral-muted);
+  border-radius: 0.6rem;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.875rem;
+  color: var(--color-text-neutral);
+}
+.vt-link-bar > em {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.5rem;
+  font: 400 0.65rem/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-pine-400);
+  font-style: normal;
+  white-space: nowrap;
+}
+.vt-link-bar > em::before,
+.vt-link-bar > em::after {
+  content: '';
+  block-size: 1px;
+  background: var(--color-pine-400);
+}
+/* ── Legal pages (privacy, cookies, terms) ─────────────────────────────────────────────────────────── */
+.vt-legal-hero {
+  border-block-end: 1px solid var(--color-border-neutral-muted);
+}
+.vt-legal-hero h1 {
+  font-size: 3rem;
+}
+.vt-legal-hero__updated {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-neutral-muted);
+}
+.vt-legal-hero__switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+.vt-legal-hero__switch a {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-border-neutral-muted);
+  border-radius: 999px;
+  font-size: var(--text-s);
+  color: var(--color-text-neutral);
+  text-decoration: none;
+}
+.vt-legal-hero__switch a[aria-current='page'] {
+  border-color: var(--color-pine-400);
+  color: var(--color-pine-400);
+}
+.vt-legal__text > * {
+  max-inline-size: 45rem;
+}
+.vt-legal__text > * + * {
+  margin-block-start: 1rem;
+}
+.vt-legal__text {
+  gap: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-text-neutral-muted);
+}
+.vt-legal__text h2 {
+  margin-block: 2.5rem 0.75rem;
+  font-size: 1.625rem;
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-legal__text h3 {
+  margin-block: 1.5rem 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-text-neutral);
+}
+.vt-legal__text ul {
+  list-style: disc;
+  padding-inline-start: 1.25rem;
+  margin-block: 0.5rem 1rem;
+}
+.vt-legal__text ol {
+  list-style: decimal;
+  padding-inline-start: 1.25rem;
+}
+.vt-legal__text a {
+  color: var(--color-pine-400);
+}
+
+/* ── DEV-HANDOFF fixes (2026-12-03) ───────────────────────────────────────────────────────────────── */
+
+/* Item 18: on marketing pages every button, link and icon is amber. Green stays for "good" values
+   (good panels, `.is-good` rows), and for links to Managed software pages. */
+/* a. Decorative bullet dots (SEO, Data privacy, Website accessibility lists). */
+[data-pillar='marketing']
+  .vt-panel:not(.vt-panel--good)
+  .vt-panel__row.has-dot:not(.is-good)
+  .vt-panel__mark {
+  background: var(--color-amber-300);
+}
+/* b. Button pills inside mock emails and posts (light panels only; dark panels keep the pine "good" pill). */
+[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag {
+  background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
+  border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+  color: var(--color-amber-300);
+}
+/* c. Panel stat figures ("50+ employees in Ontario"). */
+[data-pillar='marketing'] .vt-pstats b {
+  color: var(--color-amber-300);
+}
+/* d. "Estimate your cost ›" under the sample dashboard (only that link; Managed software links stay pine). */
+[data-pillar='marketing'] .font-caption a.text-pine-400[href='/estimate'] {
+  color: var(--color-amber-300);
+}
+/* e. The header's "Talk to us" button, with matching hover and focus states. */
+[data-pillar='marketing'] .masthead .cta {
+  background: var(--color-amber-300);
+  border-color: var(--color-amber-300);
+  color: #0f151e;
+}
+@media (hover: hover) {
+  [data-pillar='marketing'] .masthead .cta:hover {
+    background-color: color-mix(in oklab, var(--color-amber-300) 85%, white);
+  }
+}
+[data-pillar='marketing'] .masthead .cta:focus-visible {
+  box-shadow: 0 0 0 3px var(--color-amber-300);
+}
+
+/* Item 19: a panel caption goes to the row after the list only when the section has a list. Without one,
+   rows 2–20 are empty but still add their gaps, which pushed the caption ~500px down. */
+.vt-panel-section:is(.vt-panel-section--text-left, .vt-panel-section--text-right):not(
+    :has(.vt-pitems)
+  )
+  .vt-figure__cap {
+  grid-area: auto / 1 / auto / -1;
+}
+
+/* Item 20: light (white) panels set their own dark text, so titles and notes written for the dark theme
+   stay readable. Good and bad panels keep their status colours. */
+.vt-panel--light:not(.vt-panel--good, .vt-panel--bad) .vt-panel__bar b,
+.vt-panel--light .vt-panel__text b,
+.vt-panel--light .vt-panel__foot b:not(.is-good, .is-bad, .is-warn),
+.vt-panel--light .vt-panel__foot .is-note {
+  color: #1c2330;
+}
+/* Item 20 (site-wide): a white panel re-points the dark theme's pale text tokens, and darkens its status
+   colours (pine, amber, rose) for text, so labels, tags and numbers read at WCAG AA on white. The tinted
+   backgrounds and borders stay as they are. */
+.vt-panel--light {
+  --color-text-neutral: var(--color-ink-900);
+  --color-text-neutral-bold: var(--color-ink-950);
+  --color-text-neutral-muted: var(--color-ink-700);
+  --color-text-neutral-x-muted: var(--color-ink-600);
+}
+.vt-panel--light .vt-panel__mark,
+.vt-panel--light .vt-panel__row.is-good :is(.vt-panel__tag, .vt-panel__big),
+.vt-panel--light.vt-panel--good .vt-panel__bar b {
+  color: var(--color-pine-700);
+}
+[data-pillar='marketing'] .vt-panel--light .vt-panel__mark,
+[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag,
+[data-pillar='marketing'] .vt-panel--light.vt-panel--good .vt-panel__bar b,
+.vt-panel--light .vt-panel__row.is-warn :is(.vt-panel__mark, .vt-panel__tag, .vt-panel__big) {
+  color: var(--color-amber-700);
+}
+.vt-panel--light .vt-panel__row.is-bad :is(.vt-panel__mark, .vt-panel__tag, .vt-panel__big),
+.vt-panel--light.vt-panel--bad .vt-panel__bar b {
+  color: var(--color-rose-700);
+}
+
+/* Item 27: the amber highlights lose to the theme's general tone rules, so match their specificity
+   (and win by coming later). */
+.vt-vs > .card.tone:last-child {
+  border-color: var(--color-amber-300);
+}
+.callout.vt-note.tone:not(.tone--solid) {
+  border-inline-start-color: var(--color-amber-300);
+}
+
+/* Item 28: the closing call-to-action text is one width (620px, centred) on every page. The toolkit's
+   `--callout-text-measure` replaces a per-page setting. */
+.callout.vt-ctab {
+  --callout-text-measure: 38.75rem;
+}
+.callout.vt-ctab .callout__text {
+  margin-inline: auto;
+}
+
+/* Item 34.2: on phones the 3-panel → arrows sat past the right edge (11px sideways scroll). Point them
+   down between the stacked panels instead. */
+@media (width < 64rem) {
+  .vt-panels[style*='--vt-panels:3'] {
+    column-gap: 0;
+  }
+  .vt-panels[style*='--vt-panels:3'] > .vt-panel:not(:last-child)::after {
+    content: '↓';
+    inset-inline-end: auto;
+    top: auto;
+    bottom: -1.6rem;
+    left: 50%;
+    translate: -50% 0;
+  }
+}
+/* Item 34.3: the Ads "Three examples" table scrolls inside its panel instead of being cut off. */
+@media (width < 40rem) {
+  .vt-panel:has(.vt-panel__table) {
+    overflow-x: auto;
+  }
+  .vt-panel__table td:first-child {
+    white-space: normal;
+  }
+}
+
+/* Phone check 2026-12-03, three small fixes:
+   1. Ads table: tighter cell padding on phones, so the table fits the panel instead of running into its
+      edge (the addresses still wrap at their hyphens).
+   2. A split section with its own wide column gap (Funding "We'll tell you before you apply", 4rem) keeps
+      the normal stacked spacing on phones. */
+@media (width < 40rem) {
+  .vt-panel__table :is(th, td):not(:first-child) {
+    padding-inline: 0.5rem;
+  }
+  .vt-panel__table :is(th, td):first-child {
+    padding-inline-end: 0.5rem;
+  }
+}
+@media (width < 48rem) {
+  .section--split[style*='--section-split-gap'] .section__inner {
+    row-gap: var(--space-xl);
+  }
+}
+/* 3. A panel that mixes dot rows with and without a tag (SEO client portal: "3 Choose topics", "Live pages")
+   is a list with counts, not a time column: keep each row's dot, and put the count on the right. (A row
+   without a tag ends with its text; :has() cannot nest, so that is how it is detected.) */
+.vt-panel:has(.vt-panel__row.has-dot > .vt-panel__text:last-child)
+  .vt-panel__row.has-dot:has(> .vt-panel__tag)
+  > .vt-panel__mark {
+  display: block;
+}
+.vt-panel:has(.vt-panel__row.has-dot > .vt-panel__text:last-child)
+  .vt-panel__row.has-dot:has(> .vt-panel__tag)
+  > .vt-panel__tag {
+  order: 0;
+  margin-inline-start: auto;
+  min-inline-size: 0;
+}

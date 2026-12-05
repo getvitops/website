@@ -1,0 +1,182 @@
+---
+import VitopsHead from '@getvitops/astro/Head.astro';
+import Analytics from '@getvitops/astro/Analytics.astro';
+import Ads from '@getvitops/astro/Ads.astro';
+import Tracking from '@getvitops/astro/Tracking.astro';
+import CookieConsent from '@getvitops/astro/CookieConsent.astro';
+import { resolveOrganizationName } from '@getvitops/astro/routes';
+import SiteNav from '@getvitops/astro/components/SiteNav.astro';
+import Masthead from '@getvitops/astro/components/Masthead.astro';
+import { resolveNavOptions } from '@getvitops/astro/components/masthead.ts';
+import { loadNavMenus } from '@getvitops/astro/components/sitenav.ts';
+import { VitopsMegaPanel, VitopsWidgetArea } from '@getvitops/emdash/astro';
+import { getMenu, getSeoMeta, getSiteSettings } from 'emdash';
+import { createPublicPageContext } from 'emdash/page';
+import { EmDashHead } from 'emdash/ui';
+import LocalBusiness from '@getvitops/astro/schemas/LocalBusiness.astro';
+import Breadcrumb from '@getvitops/astro/schemas/Breadcrumb.astro';
+import Service from '@getvitops/astro/schemas/Service.astro';
+import config from '../../vitops.json' with { type: 'json' };
+import { AREA_SERVED, LOCAL_BUSINESS_PATHS, OPENING_HOURS, SERVICE_NAMES, e164 } from '../lib/structured-data';
+import SiteFooter from '../components/SiteFooter.astro';
+import logo from '../assets/vitops-mark.svg?raw';
+// Design-system CSS, layout-scoped (vitops css.inject: false): only pages
+// rendered through this layout get it — keeps it out of /_emdash/admin, while
+// EmDash previews (rendered through this layout) keep it.
+import '../styles/tailwind.css';
+// Site-local CSS: only what the framework has no class for (see the file header).
+import '../site.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  /** A `pages` entry: its SEO panel (title, description, image, canonical, noindex) feeds the head. */
+  entry?: Parameters<typeof getSeoMeta>[0];
+  /** The collection `entry` belongs to (default `pages`). */
+  collection?: string;
+  /** `article` for a post: sets og:type. */
+  pageType?: 'website' | 'article';
+  /** Breadcrumb trail for the JSON-LD, when the path alone does not give it (a post under /resources). */
+  crumbs?: { name: string; url: string }[];
+}
+
+const { title, description, image, entry, collection = 'pages', pageType = 'website', crumbs: givenCrumbs } = Astro.props;
+const settings = await getSiteSettings();
+// Pillar colour (spec G2): marketing pages use amber accents, everything else pine. CSS reads `data-pillar`.
+const MARKETING = new Set([
+  'digital-marketing',
+  'websites',
+  'ads',
+  'seo-ai-search',
+  'business-profiles',
+  'social-media',
+  'reviews-email',
+  'data-privacy',
+  'website-accessibility',
+]);
+const pillar = MARKETING.has(Astro.url.pathname.replace(/^\/|\/$/g, '')) ? 'marketing' : 'software';
+// getSiteSettings().title is the editable, client-facing display name (set in
+// the EmDash admin) — it wins whenever it's set. resolveOrganizationName(config)
+// is the fallback rather than a second hardcoded string, so a fresh scaffold
+// shows organization.name (from vitops.json) before anyone's touched the admin.
+const siteTitle = settings?.title || resolveOrganizationName(config) || 'My EmDash Site';
+// `build.format: 'file'` makes the pathname `/ads.html` (and `/index.html`); the public URL is `/ads`.
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '') || '/';
+// Canonicals always point at production; the dev worker is noindex (site.environments.dev.robots).
+const origin = (
+  settings?.url ||
+  (config.site as { environments?: { production?: { url?: string } } }).environments?.production?.url ||
+  Astro.url.origin
+).replace(/\/$/, '');
+const separator = settings?.seo?.titleSeparator ?? ' | ';
+const seo = entry
+  ? getSeoMeta(entry, {
+      siteTitle,
+      siteUrl: origin,
+      titleSeparator: separator,
+      path,
+    })
+  : undefined;
+const fullTitle = seo?.title || (title ? `${title}${separator}${siteTitle}` : siteTitle);
+const siteDescription = settings?.tagline || (config.site as { seo?: { defaultDescription?: string } }).seo?.defaultDescription || '';
+
+// Header nav from the EmDash `primary` menu (nested items become dropdowns; an
+// item's titleAttr is its description). Footer menus are read by SiteFooter.
+const nav = await loadNavMenus(getMenu);
+
+// Structured data (JSON-LD). Organization facts come from `organization` in vitops.json.
+const org = config.organization as {
+  name: string; email?: string; phone?: string; logo?: string;
+  address?: { streetAddress?: string; addressLocality?: string; addressRegion?: string; postalCode?: string; addressCountry?: string };
+};
+const pageDescription = seo?.description || description || siteDescription;
+const autoCrumbs = path === '/' ? [] : [
+  { name: 'Home', url: `${origin}/` },
+  { name: title || siteTitle, url: `${origin}${path}` },
+];
+const crumbs = givenCrumbs ?? autoCrumbs;
+const serviceName = SERVICE_NAMES[path.replace(/^\//, '')];
+
+const pageCtx = createPublicPageContext({
+  Astro,
+  kind: 'custom',
+  pageType,
+  title: fullTitle,
+  pageTitle: seo?.ogTitle ?? title ?? siteTitle,
+  description: seo?.description || description || siteDescription,
+  canonical: seo?.canonical || `${origin}${path === '/' ? '/' : path}`,
+  // Pages with no share image of their own use the site default (public/og-default.png, 1200x630).
+  image: seo?.ogImage ?? image ?? `${origin}/og-default.png`,
+  siteName: siteTitle,
+  ...(entry ? { content: { collection, id: (entry.data as Record<string, unknown>).id as string, slug: (entry.data as Record<string, unknown>).slug as string } } : {}),
+});
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <EmDashHead page={pageCtx} />
+    {LOCAL_BUSINESS_PATHS.has(path) && (
+      <LocalBusiness
+        type="ProfessionalService"
+        name={org.name}
+        description={siteDescription}
+        url={origin}
+        telephone={e164(org.phone)}
+        email={org.email}
+        image={org.logo ? `${origin}${org.logo}` : undefined}
+        address={org.address}
+        openingHoursSpecification={OPENING_HOURS}
+        areaServed={AREA_SERVED}
+      />
+    )}
+    {crumbs.length > 0 && <Breadcrumb items={crumbs} />}
+    {serviceName && (
+      <Service
+        name={serviceName}
+        description={pageDescription}
+        url={`${origin}${path}`}
+        provider={{ name: org.name, url: origin }}
+        areaServed={AREA_SERVED}
+      />
+    )}
+    <slot name="head" />
+    <!-- Favicon/PWA links + the vitops web-component runtime. The runtime
+         progressively enhances the @getvitops/emdash editor blocks
+         (wc-carousel, wc-image-compare, ...) wherever Portable Text renders. -->
+    <VitopsHead />
+    <!-- Providers and pixels come from `site.analytics`, `site.ads` and `site.tracking` in vitops.json;
+         each renders inert until the consent gate allows its category (Plausible is cookieless). -->
+    <Analytics />
+    <Ads />
+    <Tracking />
+  </head>
+  <body class="bg-neutral-muted text-neutral" data-pillar={pillar}>
+    <VitopsWidgetArea name="announcement" class="centered" />
+    <!-- Look and nav behaviour come from `site.chrome` in vitops.json. -->
+    <Masthead config={config}>
+      <a slot="brand" class="vt-brand" href="/" aria-label={`${siteTitle} home`}>
+        <span class="vt-brand__mark" set:html={logo} aria-hidden="true" />
+        <span>{siteTitle.toLowerCase()}</span>
+      </a>
+      {/* Client portal link, held back until the portal is ready to advertise:
+      <a slot="actions" class="btn" href="https://portal.vitops.ca">Client portal</a> */}
+      <a slot="actions" class="cta" href="/contact">Talk to us</a>
+      <SiteNav {...nav} {...resolveNavOptions(config)} megaPanel={VitopsMegaPanel} />
+    </Masthead>
+
+    <!-- Blocks own their own region/centered wrappers (full-bleed sections), so
+         <main> adds none. Pages that render plain Portable Text wrap it themselves. -->
+    <main>
+      <slot />
+    </main>
+
+    <VitopsWidgetArea name="pre-footer" class="centered" />
+    <SiteFooter siteTitle={siteTitle} tagline={settings?.tagline} />
+    <CookieConsent policyUrl="/cookies" />
+  </body>
+</html>
