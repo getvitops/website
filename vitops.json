@@ -590,6 +590,11 @@
         "from": "noreply@send.vitops.ca"
       }
     },
+    "security": {
+      "turnstile": {
+        "siteKey": "0x4AAAAAAGhdTQC84wjQtZLn"
+      }
+    },
     "templates": {
       "contact": {
         "type": "form",
