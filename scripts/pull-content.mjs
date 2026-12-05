@@ -26,6 +26,16 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, rmSync } from 'node:fs';
 
+// This site renders public pages on demand (no `prerender`, see AGENTS.md), so the build never bakes
+// content into HTML and has nothing to pull. Pulling anyway breaks once production has media rows:
+// the dump inserts `media` before `media_folders` exists and the local replay fails, which blocked
+// the first populated prod deploy. Flip this back only if a route ever prerenders again.
+const ON_DEMAND_SITE = true;
+if (ON_DEMAND_SITE) {
+  console.log('pull-content: on-demand site, nothing to prerender — skipping.');
+  process.exit(0);
+}
+
 if (process.env.SKIP_PULL_CONTENT) {
   console.log('pull-content: SKIP_PULL_CONTENT set — prerendering from the local/seed database.');
   process.exit(0);
