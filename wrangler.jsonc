@@ -14,7 +14,7 @@
   // and OVERWRITES it, the moment an existing live site at that domain goes
   // dark. The dev deploy (scripts/build-dev-wrangler.mjs) automatically serves
   // the dev worker from dev.<domain> when this is set.
-  // "routes": [{ "pattern": "example.com", "custom_domain": true }],
+  "routes": [{ "pattern": "vitops.ca", "custom_domain": true }],
   // The R2 bucket is provisioned by wrangler on the first deploy. The D1 database is created
   // up front (`wrangler d1 create vitops-ca-v2`) because the prod deploy's migrate step needs its id.
   // EmDash runs its migrations + applies seed/seed.json on first boot.
