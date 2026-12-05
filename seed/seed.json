@@ -1772,18 +1772,11 @@
                 {
                   "_type": "span",
                   "_key": "terms-of-service-1-0",
-                  "text": "Last updated: 2026-11-26",
+                  "text": "Last updated: 2026-12-05",
                   "marks": []
                 }
               ],
               "style": "normal"
-            },
-            {
-              "_type": "vitops_banner",
-              "_key": "terms-of-service-2",
-              "message": "Generated from this site's configuration. It is a starting point, not legal advice — have it reviewed before you publish it, and make sure it matches what your site actually does.",
-              "tone": "warning",
-              "dismissible": false
             },
             {
               "_type": "block",
@@ -2204,18 +2197,11 @@
                 {
                   "_type": "span",
                   "_key": "privacy-policy-1-0",
-                  "text": "Last updated: 2026-11-26",
+                  "text": "Last updated: 2026-12-05",
                   "marks": []
                 }
               ],
               "style": "normal"
-            },
-            {
-              "_type": "vitops_banner",
-              "_key": "privacy-policy-2",
-              "message": "Generated from this site's configuration. It is a starting point, not legal advice — have it reviewed before you publish it, and make sure it matches what your site actually does.",
-              "tone": "warning",
-              "dismissible": false
             },
             {
               "_type": "block",
@@ -2683,7 +2669,7 @@
                 {
                   "_type": "span",
                   "_key": "privacy-policy-18-1-0",
-                  "text": "better understand how visitors use our Site",
+                  "text": "protect our Site and its forms from automated abuse",
                   "marks": []
                 }
               ],
@@ -2699,6 +2685,22 @@
                 {
                   "_type": "span",
                   "_key": "privacy-policy-18-2-0",
+                  "text": "better understand how visitors use our Site",
+                  "marks": []
+                }
+              ],
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "privacy-policy-18-3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "privacy-policy-18-3-0",
                   "text": "improve our Site to better meet your needs",
                   "marks": []
                 }
@@ -2854,6 +2856,22 @@
                   "_type": "span",
                   "_key": "privacy-policy-23-2-0",
                   "text": "attribute an enquiry to the advertisement that brought you here, for up to 90 days",
+                  "marks": []
+                }
+              ],
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "privacy-policy-23-3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "privacy-policy-23-3-0",
+                  "text": "distinguish visitors from automated traffic",
                   "marks": []
                 }
               ],
@@ -3067,7 +3085,7 @@
                 {
                   "_type": "span",
                   "_key": "privacy-policy-30-1-0",
-                  "text": "Zoho Bigin, for CRM (privacy policy: https://www.zoho.com/privacy.html)",
+                  "text": "Cloudflare Turnstile, for bot protection on forms (privacy policy: https://www.cloudflare.com/privacypolicy/)",
                   "marks": []
                 }
               ],
@@ -3083,6 +3101,22 @@
                 {
                   "_type": "span",
                   "_key": "privacy-policy-30-2-0",
+                  "text": "Zoho Bigin, for CRM (privacy policy: https://www.zoho.com/privacy.html)",
+                  "marks": []
+                }
+              ],
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "privacy-policy-30-3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "privacy-policy-30-3-0",
                   "text": "Cloudflare, for website hosting and content delivery (privacy policy: https://www.cloudflare.com/privacypolicy/)",
                   "marks": []
                 }
@@ -14683,18 +14717,11 @@
                 {
                   "_type": "span",
                   "_key": "cookie-notice-1-0",
-                  "text": "Last updated: 2026-11-26",
+                  "text": "Last updated: 2026-12-05",
                   "marks": []
                 }
               ],
               "style": "normal"
-            },
-            {
-              "_type": "vitops_banner",
-              "_key": "cookie-notice-2",
-              "message": "Generated from this site's configuration. It is a starting point, not legal advice — have it reviewed before you publish it, and make sure it matches what your site actually does.",
-              "tone": "warning",
-              "dismissible": false
             },
             {
               "_type": "block",
@@ -14802,6 +14829,22 @@
             },
             {
               "_type": "block",
+              "_key": "cookie-notice-7-3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-7-3-0",
+                  "text": "distinguish visitors from automated traffic",
+                  "marks": []
+                }
+              ],
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
               "_key": "cookie-notice-8",
               "markDefs": [],
               "children": [
@@ -14894,17 +14937,37 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-11",
+              "_key": "cookie-notice-11-0",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-11-0",
-                  "text": "Beyond the cookies strictly necessary to serve and secure the Site, no third party sets cookies through this Site. The third party services we use on this Site — Plausible Analytics, Zoho Bigin and Cloudflare — do not set cookies of their own.",
+                  "_key": "cookie-notice-11-0-0",
+                  "text": "Cloudflare Turnstile",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-11-0-1",
+                  "text": " (bot protection on forms) — ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-11-0-2",
+                  "text": "cf_clearance",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-11-0-3",
+                  "text": ". Privacy policy: https://www.cloudflare.com/privacypolicy/",
                   "marks": []
                 }
               ],
-              "style": "normal"
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1
             },
             {
               "_type": "block",
@@ -14914,6 +14977,20 @@
                 {
                   "_type": "span",
                   "_key": "cookie-notice-12-0",
+                  "text": "We also use Plausible Analytics, Zoho Bigin and Cloudflare, which do not set cookies of their own.",
+                  "marks": []
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_type": "block",
+              "_key": "cookie-notice-13",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-13-0",
                   "text": "Cookies We Set Ourselves",
                   "marks": []
                 }
@@ -14922,18 +14999,18 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-13-0",
+              "_key": "cookie-notice-14-0",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-13-0-0",
+                  "_key": "cookie-notice-14-0-0",
                   "text": "_ac",
                   "marks": ["code"]
                 },
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-13-0-1",
+                  "_key": "cookie-notice-14-0-1",
                   "text": " — records the advertisement or campaign you arrived from, so an enquiry can be attributed to it. Kept for 90 days.",
                   "marks": []
                 }
@@ -14944,12 +15021,12 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-14",
+              "_key": "cookie-notice-15",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-14-0",
+                  "_key": "cookie-notice-15-0",
                   "text": "Your Choices",
                   "marks": []
                 }
@@ -14958,12 +15035,12 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-15-0",
+              "_key": "cookie-notice-16-0",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-15-0-0",
+                  "_key": "cookie-notice-16-0-0",
                   "text": "You may configure your browser to refuse cookies, though parts of our Site may not function as intended.",
                   "marks": []
                 }
@@ -14974,12 +15051,12 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-15-1",
+              "_key": "cookie-notice-16-1",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
-                  "_key": "cookie-notice-15-1-0",
+                  "_key": "cookie-notice-16-1-0",
                   "text": "You may also withdraw your consent to non-essential cookies at any time using the consent controls on our Site.",
                   "marks": []
                 }
@@ -14990,31 +15067,17 @@
             },
             {
               "_type": "block",
-              "_key": "cookie-notice-16",
-              "markDefs": [],
-              "children": [
-                {
-                  "_type": "span",
-                  "_key": "cookie-notice-16-0",
-                  "text": "Most browsers let you see which cookies are stored, delete them individually or in bulk, and block them entirely. Blocking all cookies will stop parts of the Site from working as intended.",
-                  "marks": []
-                }
-              ],
-              "style": "normal"
-            },
-            {
-              "_type": "block",
               "_key": "cookie-notice-17",
               "markDefs": [],
               "children": [
                 {
                   "_type": "span",
                   "_key": "cookie-notice-17-0",
-                  "text": "Contact",
+                  "text": "Most browsers let you see which cookies are stored, delete them individually or in bulk, and block them entirely. Blocking all cookies will stop parts of the Site from working as intended.",
                   "marks": []
                 }
               ],
-              "style": "h2"
+              "style": "normal"
             },
             {
               "_type": "block",
@@ -15024,6 +15087,20 @@
                 {
                   "_type": "span",
                   "_key": "cookie-notice-18-0",
+                  "text": "Contact",
+                  "marks": []
+                }
+              ],
+              "style": "h2"
+            },
+            {
+              "_type": "block",
+              "_key": "cookie-notice-19",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "cookie-notice-19-0",
                   "text": "If you have questions about our use of cookies, please contact us at hi@vitops.ca.",
                   "marks": []
                 }
@@ -15049,18 +15126,11 @@
                 {
                   "_type": "span",
                   "_key": "accessibility-statement-1-0",
-                  "text": "Last updated: November 26, 2026",
+                  "text": "Last updated: December 5, 2026",
                   "marks": []
                 }
               ],
               "style": "normal"
-            },
-            {
-              "_type": "vitops_banner",
-              "_key": "accessibility-statement-2",
-              "message": "Generated from this site's configuration. It is a starting point, not legal advice — have it reviewed before you publish it, and make sure it matches what your site actually does.",
-              "tone": "warning",
-              "dismissible": false
             },
             {
               "_type": "block",
@@ -15406,7 +15476,7 @@
                 {
                   "_type": "span",
                   "_key": "accessibility-statement-26-0",
-                  "text": "This statement was last updated on November 26, 2026. We review this statement whenever the website changes in a big way.",
+                  "text": "This statement was last updated on December 5, 2026. We review this statement whenever the website changes in a big way.",
                   "marks": []
                 }
               ],

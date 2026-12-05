@@ -794,17 +794,17 @@
       "privacyPolicy": {
         "enabled": true,
         "url": "https://vitops.ca/privacy",
-        "lastUpdated": "2026-11-26"
+        "lastUpdated": "2026-12-05"
       },
       "termsOfService": {
         "enabled": true,
         "url": "https://vitops.ca/terms",
-        "lastUpdated": "2026-11-26"
+        "lastUpdated": "2026-12-05"
       },
       "accessibilityStatement": {
         "enabled": true,
         "url": "https://vitops.ca/accessibility",
-        "lastUpdated": "2026-11-26",
+        "lastUpdated": "2026-12-05",
         "law": "aoda"
       }
     },
