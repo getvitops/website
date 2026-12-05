@@ -584,7 +584,16 @@
       "defaultDescription": "Marketing and software management for small businesses in Ottawa and across Ontario."
     },
     "notifications": {
-      "email": "hi@vitops.ca"
+      "email": {
+        "provider": "cloudflare",
+        "to": "hi@vitops.ca",
+        "from": "noreply@send.vitops.ca"
+      }
+    },
+    "security": {
+      "turnstile": {
+        "siteKey": "0x4AAAAAAGhdTQC84wjQtZLn"
+      }
     },
     "templates": {
       "contact": {
