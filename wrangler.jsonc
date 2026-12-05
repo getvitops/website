@@ -15,13 +15,15 @@
   // dark. The dev deploy (scripts/build-dev-wrangler.mjs) automatically serves
   // the dev worker from dev.<domain> when this is set.
   // "routes": [{ "pattern": "example.com", "custom_domain": true }],
-  // No database_id / bucket ids needed up front: wrangler provisions the D1
-  // database and R2 bucket on the first `pnpm deploy` if they don't exist.
+  // The R2 bucket is provisioned by wrangler on the first deploy. The D1 database is created
+  // up front (`wrangler d1 create vitops-ca-v2`) because the prod deploy's migrate step needs its id.
   // EmDash runs its migrations + applies seed/seed.json on first boot.
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "vitops-ca-v2",
+      // Production database. The prod deploy runs `emdash migrate`, which needs the real id.
+      "database_id": "2c0eaa69-f353-4330-b7a1-d72461084d8d",
     },
   ],
   "r2_buckets": [
