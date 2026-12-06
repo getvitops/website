@@ -22,7 +22,7 @@ const PRICING = {
       'For businesses ready to grow: Essentials website, Business profiles, review requests and 10 managed licences.',
   },
   perLicence: 4,
-  plusUpgrade: 80,
+  plusUpgrade: 110,
   faster: 10,
   itSetup: 200,
   webSetup: 500,
@@ -50,7 +50,7 @@ const packages = [
 const web = [
   ['0', 'None', ''],
   ['39', 'Essentials ($39)', 'Essentials (included)'],
-  ['119', 'Plus ($119)', 'Plus (+$80)'],
+  ['149', 'Plus ($149)', 'Plus (+$110)'],
 ];
 const marketing: [string, string, string, string?][] = [
   ['seo', 'SEO and AI search', '$600'],
@@ -247,7 +247,7 @@ const marketing: [string, string, string, string?][] = [
         monthly += web;
         setup += P.webSetup;
         lines.push(['Website plan', web]);
-      } else if (growth && web === 119) {
+      } else if (growth && web === 149) {
         monthly += P.plusUpgrade;
         lines.push(['Plus website upgrade', P.plusUpgrade]);
       }

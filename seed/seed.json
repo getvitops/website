@@ -5199,10 +5199,10 @@
                     {
                       "_key": "i947",
                       "name": "Plus",
-                      "price": "$119",
+                      "price": "$149",
                       "period": "/month",
                       "yearly": "$99 a month paid yearly",
-                      "features": "Everything in Essentials\nMonthly A/B testing to improve your results\nServer-side conversion tracking, so Google and Meta ads get accurate results\nA monthly leads report\nA monthly strategy call\nA new landing page every 3 months\n6 edits a month, done faster",
+                      "features": "Everything in Essentials\nMonthly A/B testing to improve your results\nServer-side conversion tracking, so Google and Meta ads get accurate results\nA monthly leads report and strategy call\nA new landing page every 3 months\n6 edits a month, done faster",
                       "ctaLabel": "Get started",
                       "ctaHref": "/contact#form"
                     }
@@ -5280,7 +5280,7 @@
                   "_type": "vitops_callout",
                   "_key": "co-upg",
                   "heading": "Plus website upgrade: $80 /mo more",
-                  "body": "Growth only. Upgrade the website from Essentials ($39) to Plus ($119) for A/B testing, lead reports and a monthly strategy call.",
+                  "body": "Growth only. Upgrade the website from Essentials ($39) to Plus ($149) for A/B testing, lead reports and a monthly strategy call.",
                   "primaryLabel": "See website plans ›",
                   "primaryHref": "/websites",
                   "solid": false,
@@ -8789,7 +8789,7 @@
                     {
                       "_key": "i009",
                       "title": "Plus",
-                      "body": "$119 /month\n\nEverything in Essentials, plus A/B testing, server-side conversion tracking, a monthly leads report and strategy call, and 6 edits a month."
+                      "body": "$149 /month\n\nEverything in Essentials, plus A/B testing, server-side conversion tracking, a monthly leads report and strategy call, and 6 edits a month."
                     }
                   ]
                 },
