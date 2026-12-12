@@ -12,7 +12,7 @@ if (error) throw error;
 if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 
 const cards = posts.map((post) => {
-  const data = post.data as Record<string, unknown>;
+  const data = post.data as unknown as Record<string, unknown>;
   return {
     href: `/resources/${post.id}`,
     title: String(data.title ?? ''),

@@ -56,6 +56,8 @@ const {
   canonical,
   contentLang,
 } = Astro.props;
+// Stage (or any non-production build) is never indexed, whatever EmDash's Staging setting says.
+const noindexEnv = import.meta.env.VITOPS_SITE_ENV !== 'production';
 // The page language: Astro's current locale (i18n routing, from site.locales), else the default.
 const lang = Astro.currentLocale ?? config.site?.defaultLocale ?? 'en';
 const settings = await getSiteSettings();
@@ -79,7 +81,7 @@ const pillar = MARKETING.has(Astro.url.pathname.replace(/^\/|\/$/g, '')) ? 'mark
 const siteTitle = settings?.title || resolveOrganizationName(config) || 'My EmDash Site';
 // `build.format: 'file'` makes the pathname `/ads.html` (and `/index.html`); the public URL is `/ads`.
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '') || '/';
-// Canonicals always point at production; the dev worker is noindex (site.environments.dev.robots).
+// Canonicals always point at production; a stage build is noindex (noindexEnv below).
 const origin = (
   settings?.url ||
   (config.site as { environments?: { production?: { url?: string } } }).environments?.production?.url ||
@@ -136,6 +138,7 @@ const pageCtx = createPublicPageContext({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <EmDashHead page={pageCtx} />
+    {noindexEnv && <meta name="robots" content="noindex, nofollow" />}
     {LOCAL_BUSINESS_PATHS.has(path) && (
       <LocalBusiness
         type="ProfessionalService"

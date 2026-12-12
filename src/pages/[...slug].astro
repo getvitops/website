@@ -30,9 +30,7 @@ const legal = page ? null : await resolveLegalDoc(config, rawSlug ?? '');
 if (legal) setPageCache(Astro, { tags: [LEGAL_TAG] });
 if (!page && !legal) return Astro.rewrite('/404');
 const canonical =
-  fallbackLocale && page
-    ? `${config.site.environments.production.url}/${slug || ''}`.replace(/\/$/, '')
-    : undefined;
+  fallbackLocale && page ? `${config.site.environments.production.url}/${slug}` : undefined;
 
 // `page.data` is typed `unknown` until `.emdash/types.ts` is generated from a
 // running site (`pnpm dev`, then `emdash types`), so a fresh scaffold would fail

@@ -39,6 +39,9 @@ export default defineConfig({
   // publish is visible on the next request with no build. See AGENTS.md.
   cache,
   routeRules,
+  // The build's environment, for Layout.astro: anything but production is noindex in code, because
+  // a stage sync copies production's `site:staging = false` setting over stage's.
+  vite: { define: { 'import.meta.env.VITOPS_SITE_ENV': JSON.stringify(siteEnv) } },
   // English at /, French under /fr (site.locales). Stated here because EmDash reads `i18n` in its
   // own setup hook, before vitops() could derive it.
   i18n: i18nFromConfig(config),

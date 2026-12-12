@@ -54,8 +54,8 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
 
 French: `site.locales.fr` is on. The legal documents are generated in French (`/fr/confidentialite`,
 …), and the `<html lang>` follows the URL. There are no French marketing pages yet. A `/fr/<page>`
-with no translation answers 404 until a French entry is published (create the translation in the
-admin). The language switcher is not in the header yet: add `LanguageSwitcher` from
+with no translation serves the English text, marked `lang="en"`, with its canonical on the English URL,
+until a French translation is published (create it in the admin). The language switcher is not in the header yet: add `LanguageSwitcher` from
 `@getvitops/astro` once there are French pages to switch to. The generated French legal pages use
 `<LegalPage>`, not the site's own legal hero.
 
