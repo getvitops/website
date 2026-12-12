@@ -46,6 +46,11 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
   is enabled. Then fill `conversionActionId` and add the `VITOPS_GOOGLE_ADS_CLIENT_ID`,
   `_CLIENT_SECRET` and `_REFRESH_TOKEN` Worker secrets (the refresh token needs the `datamanager`
   scope). Run `vp exec vitops ads setup` for the platform-side steps.
+- **Privacy policy (blocks the prod merge):** the lead log stores form submissions for 2 years, and the
+  English `/privacy` entry must say so. The updated text is in `seed/seed.json`. Apply it with
+  `vp exec node scripts/apply-seed-pages.mjs --url=https://stage.vitops.ca --token=<stage token> --slugs=privacy`,
+  check it on stage, then run the same command with the prod URL and token **after** the code deploy. The
+  generated French policy already says this.
 - **After the PR to `main` lands:**
   - Make `main` the default branch.
   - Delete the `dev` branch, the `DEV_D1_ID` / `VITOPS_DEV_D1_ID` secrets, and the
