@@ -5,7 +5,9 @@
       "default": {
         "$schema": "./node_modules/@getvitops/generator/schema.json",
         "colors": {
-          "tint": { "mix": "8%" },
+          "tint": {
+            "mix": "8%"
+          },
           "palette": {
             "pine": {
               "seed": "#81b9a1"
@@ -475,14 +477,18 @@
     "locales": {
       "en": {
         "name": "English"
+      },
+      "fr": {
+        "name": "Français",
+        "basePath": "/fr"
       }
     },
     "environments": {
       "production": {
         "url": "https://vitops.ca"
       },
-      "dev": {
-        "url": "https://vitops-ca-v2-dev.getvitops.workers.dev",
+      "stage": {
+        "url": "https://stage.vitops.ca",
         "robots": "noindex,nofollow"
       }
     },
@@ -588,7 +594,8 @@
         "provider": "cloudflare",
         "to": "hi@vitops.ca",
         "from": "noreply@send.vitops.ca"
-      }
+      },
+      "persist": {}
     },
     "security": {
       "turnstile": {
@@ -762,7 +769,8 @@
           "email": "",
           "form": ""
         },
-        "enabled": false
+        "enabled": false,
+        "reporting": "server"
       }
     },
     "crm": {
@@ -816,7 +824,8 @@
       "canonical": "https://vitops.ca"
     },
     "deployment": {
-      "platform": "cloudflare"
+      "platform": "cloudflare",
+      "branch": "main"
     }
   }
 }

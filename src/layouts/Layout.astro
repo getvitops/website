@@ -39,9 +39,25 @@ interface Props {
   pageType?: 'website' | 'article';
   /** Breadcrumb trail for the JSON-LD, when the path alone does not give it (a post under /resources). */
   crumbs?: { name: string; url: string }[];
+  /** The page's canonical URL when it is not this one (a French URL showing the English text). */
+  canonical?: string;
+  /** The language of the page's text when it differs from the page's own (an untranslated page). */
+  contentLang?: string;
 }
 
-const { title, description, image, entry, collection = 'pages', pageType = 'website', crumbs: givenCrumbs } = Astro.props;
+const {
+  title,
+  description,
+  image,
+  entry,
+  collection = 'pages',
+  pageType = 'website',
+  crumbs: givenCrumbs,
+  canonical,
+  contentLang,
+} = Astro.props;
+// The page language: Astro's current locale (i18n routing, from site.locales), else the default.
+const lang = Astro.currentLocale ?? config.site?.defaultLocale ?? 'en';
 const settings = await getSiteSettings();
 // Pillar colour (spec G2): marketing pages use amber accents, everything else pine. CSS reads `data-pillar`.
 const MARKETING = new Set([
@@ -105,7 +121,7 @@ const pageCtx = createPublicPageContext({
   title: fullTitle,
   pageTitle: seo?.ogTitle ?? title ?? siteTitle,
   description: seo?.description || description || siteDescription,
-  canonical: seo?.canonical || `${origin}${path === '/' ? '/' : path}`,
+  canonical: canonical || seo?.canonical || `${origin}${path === '/' ? '/' : path}`,
   // Pages with no share image of their own use the site default (public/og-default.png, 1200x630).
   image: seo?.ogImage ?? image ?? `${origin}/og-default.png`,
   siteName: siteTitle,
@@ -114,7 +130,7 @@ const pageCtx = createPublicPageContext({
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -171,7 +187,7 @@ const pageCtx = createPublicPageContext({
 
     <!-- Blocks own their own region/centered wrappers (full-bleed sections), so
          <main> adds none. Pages that render plain Portable Text wrap it themselves. -->
-    <main>
+    <main lang={contentLang}>
       <slot />
     </main>
 

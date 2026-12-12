@@ -54,3 +54,6 @@ mockups-responsive/
 .compare/
 .compare-all/
 .compare-local/
+
+# Database snapshots (vitops emdash db snapshot): contain user and lead data
+.snapshots/

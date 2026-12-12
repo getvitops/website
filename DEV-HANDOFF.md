@@ -30,6 +30,35 @@ A widget area edit is also live on cached pages only after the toolkit change th
 `vitops_widgetArea` pages with the area's cache hint. Until then, an edit to a shared widget may not
 show until each page is republished.
 
+## Prod-first and the alpha.17 upgrade (2026-12-12)
+
+The site is now prod-first, with a stage worker at https://stage.vitops.ca that is pulled from
+production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can do:
+
+- **Stage admin:** turn on Settings → General → Staging (so EmDash serves noindex and `Disallow: /`).
+- **Sync secrets:** mint an API token in each admin and store `EMDASH_TOKEN_STAGE` and `EMDASH_TOKEN_PROD`
+  as repo secrets. Then delete `skip-schema: true` from `sync-stage.yml`.
+- **Optional:** add `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` so a sync copies media as well. The first
+  copy was done by hand.
+- **Stage worker secrets:** the Turnstile secret and the CRM tokens are per worker. Run
+  `vp exec vitops setup turnstile` and `vp exec vitops crm connect`, which write to every worker.
+- **Server-side Google Ads** (`site.ads.google.reporting: "server"`): it does nothing until Google Ads
+  is enabled. Then fill `conversionActionId` and add the `VITOPS_GOOGLE_ADS_CLIENT_ID`,
+  `_CLIENT_SECRET` and `_REFRESH_TOKEN` Worker secrets (the refresh token needs the `datamanager`
+  scope). Run `vp exec vitops ads setup` for the platform-side steps.
+- **After the PR to `main` lands:**
+  - Make `main` the default branch.
+  - Delete the `dev` branch, the `DEV_D1_ID` / `VITOPS_DEV_D1_ID` secrets, and the
+    `vitops-ca-v2-dev` worker and its D1 database.
+  - Check that prod's `/robots.txt` allows indexing.
+
+French: `site.locales.fr` is on. The legal documents are generated in French (`/fr/confidentialite`,
+…), and the `<html lang>` follows the URL. There are no French marketing pages yet. A `/fr/<page>`
+with no translation answers 404 until a French entry is published (create the translation in the
+admin). The language switcher is not in the header yet: add `LanguageSwitcher` from
+`@getvitops/astro` once there are French pages to switch to. The generated French legal pages use
+`<LegalPage>`, not the site's own legal hero.
+
 ## Also for the developer (once, before the items below)
 
 1. Add `src/components/blocks/attrs.ts` (done in this repo) and deploy the renderers that use it. Each

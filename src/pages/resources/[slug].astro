@@ -1,7 +1,8 @@
 ---
 // One resource (a `posts` entry): header, body in Portable Text, then a link to the service page it
 // supports. Rendered on demand and cached; EmDash purges the entry's tags on publish.
-import { decodeSlug, getEmDashEntry, getSiteSettings } from 'emdash';
+import { decodeSlug, getSiteSettings } from 'emdash';
+import { loadEntryPage } from '@getvitops/emdash/astro';
 import { PortableText } from 'emdash/ui';
 import Breadcrumbs from '@getvitops/astro/components/Breadcrumbs.astro';
 import Layout from '../../layouts/Layout.astro';
@@ -13,10 +14,10 @@ type PortableTextValue = Parameters<typeof PortableText>[0]['value'];
 const slug = decodeSlug(Astro.params.slug);
 if (!slug || slug.startsWith('_')) return Astro.rewrite('/404');
 
-const { entry: post, error, cacheHint } = await getEmDashEntry('posts', slug);
-if (error) throw error;
-if (!post) return Astro.rewrite('/404');
-if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+// Sets the cache hint before the not-found check, so publishing a missing post purges its 404.
+const loaded = await loadEntryPage(Astro, 'posts', slug);
+if (loaded.response) return loaded.response;
+const { entry: post } = loaded;
 
 const data = post.data as Record<string, unknown>;
 const title = String(data.title ?? '');
