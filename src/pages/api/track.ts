@@ -173,6 +173,8 @@ function metaCredentials() {
 
 export const POST: APIRoute = async ({ request, locals }) => {
   const context = toNotifyContext(site);
+  const environments = site.site.environments as Record<string, { url?: string }> | undefined;
+  const envUrl = environments?.[import.meta.env.VITOPS_SITE_ENV ?? 'production']?.url;
   const isForm = /multipart\/form-data|application\/x-www-form-urlencoded/.test(
     request.headers.get('content-type') ?? '',
   );
@@ -255,8 +257,13 @@ export const POST: APIRoute = async ({ request, locals }) => {
         }
       : {}),
     // The request's own origin: a cross-site form post carries a different `Origin` and is
-    // refused. Set `site.domains.canonical` and this follows it instead.
-    ...(context.canonical ? {} : { allowedOrigin: new URL(request.url).origin }),
+    // refused. The build's own environment URL wins (stage posts from stage.vitops.ca, not the
+    // canonical domain); otherwise `site.domains.canonical`, otherwise the request's origin.
+    ...(envUrl
+      ? { allowedOrigin: new URL(envUrl).origin }
+      : context.canonical
+        ? {}
+        : { allowedOrigin: new URL(request.url).origin }),
     rateLimit: { store: rateLimitStore },
     redirectTo: sent,
     errorRedirectTo: failed,
