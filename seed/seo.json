@@ -132,5 +132,11 @@
   "website-accessibility": {
     "title": "Website accessibility for Ontario businesses (AODA)",
     "description": "Every website we build meets Ontario’s accessibility standard (WCAG 2.0 AA). Already have a site? We can refresh it to meet AODA. Free review."
+  },
+  "data-privacy": {
+    "description": "We set up your privacy policy, cookie notice and contact forms so your website handles personal information properly under PIPEDA, CASL and Law 25."
+  },
+  "accessibility": {
+    "description": "Our commitment to an accessible website: the WCAG 2.1 AA standard we follow under AODA, known limits, and how to tell us about a barrier."
   }
 }
