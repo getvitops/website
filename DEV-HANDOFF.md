@@ -40,8 +40,13 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
   as repo secrets. Then delete `skip-schema: true` from `sync-stage.yml`.
 - **Optional:** add `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` so a sync copies media as well. The first
   copy was done by hand.
-- **Stage worker secrets:** the Turnstile secret and the CRM tokens are per worker. Run
-  `vp exec vitops setup turnstile` and `vp exec vitops crm connect`, which write to every worker.
+- **Stage worker secrets:** the Turnstile secret and the CRM tokens are per worker. Turnstile is done
+  (secret rotated and written to prod and stage on 2026-12-13; `vitops setup turnstile --rotate-secret`
+  does the same from alpha.18). The CRM tokens are not on stage yet: run `vp exec vitops crm connect`.
+- **Stage Site URL (alpha.18):** a stage copied before alpha.18 kept production's `site:url` and
+  `emdash:site_url`, so stage magic links and invites point at prod. Check the stage `options` table,
+  or delete both rows (`DELETE FROM options WHERE name IN ('site:url', 'emdash:site_url');` on the
+  stage D1). Copies from now on fix this themselves.
 - **Server-side Google Ads** (`site.ads.google.reporting: "server"`): it does nothing until Google Ads
   is enabled. Then fill `conversionActionId` and add the `VITOPS_GOOGLE_ADS_CLIENT_ID`,
   `_CLIENT_SECRET` and `_REFRESH_TOKEN` Worker secrets (the refresh token needs the `datamanager`
@@ -51,6 +56,12 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
   `vp exec node scripts/apply-seed-pages.mjs --url=https://stage.vitops.ca --token=<stage token> --slugs=privacy`,
   check it on stage, then run the same command with the prod URL and token **after** the code deploy. The
   generated French policy already says this.
+- **Privacy meta description:** the English `/privacy` entry has no SEO description, so it falls back
+  to the tagline (generated legal pages such as `/fr/confidentialite` now carry their own). Fill it in
+  the admin's SEO panel.
+- **Web manifest:** `public/site.webmanifest` is a static file from November with
+  `display: "standalone"`, so the site stays installable. The toolkit's new default (`browser`) applies
+  only to a manifest it generates; delete the static file or change `display` if you want that.
 - **After the PR to `main` lands:**
   - Make `main` the default branch.
   - Delete the `dev` branch, the `DEV_D1_ID` / `VITOPS_DEV_D1_ID` secrets, and the
