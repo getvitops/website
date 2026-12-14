@@ -38,7 +38,12 @@ export default defineConfig({
   // response from the content it read and purges those tags when an editor publishes, so a
   // publish is visible on the next request with no build. See AGENTS.md.
   cache,
-  routeRules,
+  // Astro matches route rules by URL path, so the toolkit's `/[...slug]` rule (one day) also
+  // covers `/_emdash/...`. EmDash's sign-in redirect carries no `private, no-store`, so an
+  // anonymous visit to /_emdash/admin/device cached its 302 to the login page and every editor,
+  // signed in or not, was sent there (stage, 2026-12-13). The more specific rule wins and keeps
+  // the admin and API out of the edge cache. Drop it once @getvitops/emdash ships the same rule.
+  routeRules: { ...routeRules, '/_emdash/[...path]': { maxAge: 0 } },
   // The build's environment, for Layout.astro: anything but production is noindex in code, because
   // a stage sync copies production's `site:staging = false` setting over stage's.
   vite: { define: { 'import.meta.env.VITOPS_SITE_ENV': JSON.stringify(siteEnv) } },
