@@ -1,7 +1,15 @@
 ---
 import { decodeSlug } from 'emdash';
 import { PortableText } from 'emdash/ui';
-import { LEGAL_TAG, LegalPage, entrySlug, loadEntry, resolveLegalDoc, setPageCache } from '@getvitops/emdash/astro';
+import {
+  LEGAL_TAG,
+  LegalPage,
+  entryDescription,
+  entrySlug,
+  loadEntry,
+  resolveLegalDoc,
+  setPageCache,
+} from '@getvitops/emdash/astro';
 import config from '../../vitops.json' with { type: 'json' };
 import PageBlocks from '../components/PageBlocks.astro';
 import Layout from '../layouts/Layout.astro';
@@ -60,7 +68,13 @@ const updatedBlock = isLegal ? body.find((b) => /^last updated/i.test(blockText(
 const legalBody = (updatedBlock ? body.filter((b) => b !== updatedBlock) : body) as PortableTextValue;
 ---
 
-<Layout title={title} entry={page ?? undefined} canonical={canonical} contentLang={fallbackLocale}>
+<Layout
+  title={title}
+  description={page ? entryDescription(page.data) : legal?.description}
+  entry={page ?? undefined}
+  canonical={canonical}
+  contentLang={fallbackLocale}
+>
   {
     legal ? (
       // The generated document opens with its own <h1>.

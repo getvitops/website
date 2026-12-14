@@ -1,5 +1,5 @@
 ---
-import { loadEntry } from '@getvitops/emdash/astro';
+import { entryDescription, loadEntry } from '@getvitops/emdash/astro';
 import { PortableText } from 'emdash/ui';
 import LocalBusiness from '@getvitops/astro/schemas/LocalBusiness.astro';
 import config from '../../vitops.json' with { type: 'json' };
@@ -29,7 +29,7 @@ const layout = page?.data.layout as unknown[] | undefined;
 const content = page?.data.content as PortableTextValue | undefined;
 ---
 
-<Layout entry={page ?? undefined}>
+<Layout description={page ? entryDescription(page.data) : undefined} entry={page ?? undefined}>
   <!-- Facts come from `organization` in vitops.json. Hours, logo and social profiles are not set yet. -->
   <LocalBusiness
     type="ProfessionalService"
