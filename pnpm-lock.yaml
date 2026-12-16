@@ -6,154 +6,200 @@ importers:
   .:
     configDependencies: {}
     packageManagerDependencies:
+      '@pnpm/exe':
+        specifier: 12.29.0
+        version: 12.29.0
       pnpm:
-        specifier: 12.18.0
-        version: 12.18.0
+        specifier: 12.29.0
+        version: 12.29.0
 
 packages:
 
-  '@pnpm/exe.android-arm64@12.18.0':
-    resolution: {integrity: sha512-fOF6IwgvnUKEmVedGqiAsNPfN2Ry8GvaqzSQOiF3RJFbpBfPKO/6YT54s1GjToyYinRxw9preHHPe4y2N3SzhA==}
+  '@pnpm/exe.android-arm64@12.29.0':
+    resolution: {integrity: sha512-ZmPIJSxTwkYLwBTkxkv41jKaNUFL9+0u1rTSrYs+PJo+WJGYQ58LJhMZhaqFWmItcf+yczBevOAVb/FfNPe2Yw==}
     cpu: [arm64]
     os: [android]
 
-  '@pnpm/exe.android-x64@12.18.0':
-    resolution: {integrity: sha512-6OiolnaCsB3/GcJ9XNrenbUH3zFHRJ+5QynrMUUEyThbgnnCzWxa199hpQlOmxN4rAXuYQ0IYgWFNUZxyzg31Q==}
+  '@pnpm/exe.android-x64@12.29.0':
+    resolution: {integrity: sha512-GmerSw4ZcDDwWLBovWyx9G/BW+NqMTa1a0c5shkbga/8ONTlL0zdR0cDeFoP24u2TFq8KehAEmYdyAf8W+BZNA==}
     cpu: [x64]
     os: [android]
 
-  '@pnpm/exe.darwin-arm64@12.18.0':
-    resolution: {integrity: sha512-zkq+4YzVIX39ETYLyC3W7LY7MpHEU/J3nRhHl4i2yPld2Cf2+rEKRh3ejJ4AmaQ77HHJLCktY4Z3jq0fpcxFXg==}
+  '@pnpm/exe.darwin-arm64@12.29.0':
+    resolution: {integrity: sha512-TORKHG9GItCv7/14kQ6zZXSn/bygexOmhQGQnGHNVMjOZnIGO//3tgyXFJGYUhsVCst9F3JllzvWfFikxpE9HA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@pnpm/exe.darwin-x64@12.18.0':
-    resolution: {integrity: sha512-qMsL9qx92unOTa6hgkfiTJv8ceZaTx0IQg7InhYDVX2ZrTECujaVEEVypnJK5m3eGUsP1KD7Y4qIgleCwfRsYw==}
+  '@pnpm/exe.darwin-x64@12.29.0':
+    resolution: {integrity: sha512-/zm+wzVr5L3KUXobSRf7o2XKKxwF4wuD+b0XiuvvU2vRvRi8QsBgDr1YBkZekaHzl879Rnmqa1KJOxcriby0eA==}
     cpu: [x64]
     os: [darwin]
 
-  '@pnpm/exe.freebsd-x64@12.18.0':
-    resolution: {integrity: sha512-/9vy/4ms52cU4MjZ5NhHd6N2d9L9W0kARf5/ff2tweAHu0VeUzs/0qp/7ZHFuddm2Wa/m0AKQoPum9AVUCqKsw==}
+  '@pnpm/exe.freebsd-x64@12.29.0':
+    resolution: {integrity: sha512-XhKuxemgNKnVofGv/p0CLD16h6pCxwYmueBYEU4perAa7aGLlMlXb8LiuXozH1rDEg0TdHu1hUSGH38sX/NHsQ==}
     cpu: [x64]
     os: [freebsd]
 
-  '@pnpm/exe.linux-arm64-musl@12.18.0':
-    resolution: {integrity: sha512-Vp+TIMPPyackVCXkOdEKH/RmAn/r07EcIyrgZYQK7VrkksqZOie0GnWIx+85mPqeFEYCRtXIZAFJ9L4ceTndDg==}
+  '@pnpm/exe.linux-arm64-musl@12.29.0':
+    resolution: {integrity: sha512-QLxTQdIv48YhEDVpqjjWPO1DHOalo0mHKf64yxwFpItf0M1oJS9+DdGj2OKB6g65ZIB9RAsImV4rOl66Zm/VqQ==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/exe.linux-arm64@12.18.0':
-    resolution: {integrity: sha512-2dpyVBCHT+FfpuQh9i+7MXAqNWYLCvD5vYr5p6Eimxoga8USLnjbUgyj72AOrO0hjc5ri3TEFP3jiyBHjkSZpQ==}
+  '@pnpm/exe.linux-arm64@12.29.0':
+    resolution: {integrity: sha512-tejnXtwjwGTI/vmQU5oX5ixkL0EWtLh0Hdi2o+ULaMNxMHMX4nYmV6WXOI4btYxHpC1bz3vx9XhVl4urDg5I3g==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-ppc64@12.18.0':
-    resolution: {integrity: sha512-BBOOOfNJ2QwIIya3eKqOjiN4WNTszfRz7HCvw9XggcT7+ftMjNP8XJ/GfW+ltCBeUFR9d8WBVsr2m/NLjX2CZQ==}
+  '@pnpm/exe.linux-loong64@12.29.0':
+    resolution: {integrity: sha512-Ygo4BKonDop7DmVHOsR6WAdMQbZRGAGbfKByn1GCdpH6F34rDUnsWgife3T4llhy4eNcDMp7KDgkhs3qve+rfw==}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
+  '@pnpm/exe.linux-ppc64@12.29.0':
+    resolution: {integrity: sha512-wVfbR0Tydxj2Fpa/Cc3jQl0slz3FnPhjzuQ36qLgG1fgNLw5T4kfGjjJenXjZuJMXSKDyJM62TlFQ6aBMtoQ9g==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-riscv64@12.18.0':
-    resolution: {integrity: sha512-7kMN77xSOYJX8GPSH5RbNAc5oM61LMmcSUukDDUwllnZPXm8GRPskCNsTWy8SCw01Kr1FB+5SwGNMiTdiziLNQ==}
+  '@pnpm/exe.linux-riscv64@12.29.0':
+    resolution: {integrity: sha512-NSR1TLEBufeEyMay1wJFJHcYEcUUxsmN9rtItggiXRKRf2bVI5OxEL7K+QG2PCY7vPc5Nie6Rg6AsHlw9wExnQ==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-s390x@12.18.0':
-    resolution: {integrity: sha512-htuSCpEcmDzhKoJqXbPkvfr176dBHU0QIF5mWcRiqxRXAB/1JoYiMYotfjWpk+ztgpB9qlx4XnWlLFAf7gzc6g==}
+  '@pnpm/exe.linux-s390x@12.29.0':
+    resolution: {integrity: sha512-w6q9l2BTxBw1GlhYFHES8bxD8PvAFMb9EUH9ZlTkl39jowuKsOhW1buvLCGbj1U8V1mpHQ3hARG10OnxIu4n6g==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-x64-musl@12.18.0':
-    resolution: {integrity: sha512-Uj+vzfIQ62kDP10x36yHZIXVs5ohdNtiPYwn5FhCLlNScHPo0OAI+ShGDtLofiBXKE7umu71Jmjm7N8a8zVcDw==}
+  '@pnpm/exe.linux-x64-musl@12.29.0':
+    resolution: {integrity: sha512-zUBAx9QItglXuR1ds6BYCNi/K+jYzIshfOUZca8wrbarVv9l6dsck7YDTV5Lu/I5slG5+N83wo7txij9azzdnQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/exe.linux-x64@12.18.0':
-    resolution: {integrity: sha512-OJ+X2wcraldCwj75pCIerWARQSRpdfj0eBTs/2ODyhfeW46ylOnjTIE/GKra6Mn6E72/gBmXS8igrUioa+F9fQ==}
+  '@pnpm/exe.linux-x64@12.29.0':
+    resolution: {integrity: sha512-mDruKCmsGUqjfdPn8UuE8f/AyzOnM4jOOcV+biMlUwTZ2JnmZJ2z0Jn0aszNxaMiBR7np8qKvUq+hp+zHYbTQQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.win32-arm64@12.18.0':
-    resolution: {integrity: sha512-wEY6jiACGcbhhi5yD59doHqNTndS7AaujaPmtWAu1DKkHru2hy5fJ9yUGecW72Ypaw2/I3BEprfMOopap2NQtw==}
+  '@pnpm/exe.netbsd-x64@12.29.0':
+    resolution: {integrity: sha512-kDApgDB2yTTGVbF8JvjdKA+hBSMLrJHImYhRoHoIgvGJw5AZ5SyVImXV3ulZxncYnUTF6390UfO5DG9Yp7seCg==}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@pnpm/exe.win32-arm64@12.29.0':
+    resolution: {integrity: sha512-R5Hdr1GMPRQX6gkpYEjkkLZWCJobRKu0hfmQ+F3Fk9wlc3WXBRXYlr9w7eE7/QCAIUOIyO/UW9p8hhlzYOXiHg==}
     cpu: [arm64]
     os: [win32]
 
-  '@pnpm/exe.win32-x64@12.18.0':
-    resolution: {integrity: sha512-5FJkghO7RLRkQpWxeVEygW9XsmnNuxzPfXbgwFWCHsFyFhpDn/vOdL88ToQEM0Kt5igdW5s6U0/IDH8Dvkt3pg==}
+  '@pnpm/exe.win32-x64@12.29.0':
+    resolution: {integrity: sha512-5tZodpAuQ2IDOP3sCDBJwjeq9C0y0vycMOoAUdQzX1urqIcusSRaDy4rwooBLyXZPDbN/0z71kqLTgLfJ9k0MQ==}
     cpu: [x64]
     os: [win32]
 
-  pnpm@12.18.0:
-    resolution: {integrity: sha512-nXiC1dyCFH7PxOBiqjSDTgrQKWcQoYN6ERWuASEn02txCeMhrBWYod0KZVl2gbHpmRfhLtDXSerpEYeUM2O+sw==}
+  '@pnpm/exe@12.29.0':
+    resolution: {integrity: sha512-/kmNye5Os0hsLVyDzP2+/BPPylLPPp7hJVyjrpBpatU9wqFqUiQbNNHBUL6oB12RLxzYEekRZqPSfNbPtItC0A==}
+    engines: {node: '>=18'}
+    hasBin: true
+
+  pnpm@12.29.0:
+    resolution: {integrity: sha512-3q6a4pKKUXx0tiL0aCmoYSZcAk2KJvCQDVUaiU8CaVG4w6i/oJzM2hUtNUra4p/eozZn9nrWsZwHlFClI5oocQ==}
     engines: {node: '>=18'}
     hasBin: true
 
 snapshots:
 
-  '@pnpm/exe.android-arm64@12.18.0':
+  '@pnpm/exe.android-arm64@12.29.0':
     optional: true
 
-  '@pnpm/exe.android-x64@12.18.0':
+  '@pnpm/exe.android-x64@12.29.0':
     optional: true
 
-  '@pnpm/exe.darwin-arm64@12.18.0':
+  '@pnpm/exe.darwin-arm64@12.29.0':
     optional: true
 
-  '@pnpm/exe.darwin-x64@12.18.0':
+  '@pnpm/exe.darwin-x64@12.29.0':
     optional: true
 
-  '@pnpm/exe.freebsd-x64@12.18.0':
+  '@pnpm/exe.freebsd-x64@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-arm64-musl@12.18.0':
+  '@pnpm/exe.linux-arm64-musl@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-arm64@12.18.0':
+  '@pnpm/exe.linux-arm64@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-ppc64@12.18.0':
+  '@pnpm/exe.linux-loong64@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-riscv64@12.18.0':
+  '@pnpm/exe.linux-ppc64@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-s390x@12.18.0':
+  '@pnpm/exe.linux-riscv64@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-x64-musl@12.18.0':
+  '@pnpm/exe.linux-s390x@12.29.0':
     optional: true
 
-  '@pnpm/exe.linux-x64@12.18.0':
+  '@pnpm/exe.linux-x64-musl@12.29.0':
     optional: true
 
-  '@pnpm/exe.win32-arm64@12.18.0':
+  '@pnpm/exe.linux-x64@12.29.0':
     optional: true
 
-  '@pnpm/exe.win32-x64@12.18.0':
+  '@pnpm/exe.netbsd-x64@12.29.0':
     optional: true
 
-  pnpm@12.18.0:
+  '@pnpm/exe.win32-arm64@12.29.0':
+    optional: true
+
+  '@pnpm/exe.win32-x64@12.29.0':
+    optional: true
+
+  '@pnpm/exe@12.29.0':
     optionalDependencies:
-      '@pnpm/exe.android-arm64': 12.18.0
-      '@pnpm/exe.android-x64': 12.18.0
-      '@pnpm/exe.darwin-arm64': 12.18.0
-      '@pnpm/exe.darwin-x64': 12.18.0
-      '@pnpm/exe.freebsd-x64': 12.18.0
-      '@pnpm/exe.linux-arm64': 12.18.0
-      '@pnpm/exe.linux-arm64-musl': 12.18.0
-      '@pnpm/exe.linux-ppc64': 12.18.0
-      '@pnpm/exe.linux-riscv64': 12.18.0
-      '@pnpm/exe.linux-s390x': 12.18.0
-      '@pnpm/exe.linux-x64': 12.18.0
-      '@pnpm/exe.linux-x64-musl': 12.18.0
-      '@pnpm/exe.win32-arm64': 12.18.0
-      '@pnpm/exe.win32-x64': 12.18.0
+      '@pnpm/exe.android-arm64': 12.29.0
+      '@pnpm/exe.android-x64': 12.29.0
+      '@pnpm/exe.darwin-arm64': 12.29.0
+      '@pnpm/exe.darwin-x64': 12.29.0
+      '@pnpm/exe.freebsd-x64': 12.29.0
+      '@pnpm/exe.linux-arm64': 12.29.0
+      '@pnpm/exe.linux-arm64-musl': 12.29.0
+      '@pnpm/exe.linux-loong64': 12.29.0
+      '@pnpm/exe.linux-ppc64': 12.29.0
+      '@pnpm/exe.linux-riscv64': 12.29.0
+      '@pnpm/exe.linux-s390x': 12.29.0
+      '@pnpm/exe.linux-x64': 12.29.0
+      '@pnpm/exe.linux-x64-musl': 12.29.0
+      '@pnpm/exe.netbsd-x64': 12.29.0
+      '@pnpm/exe.win32-arm64': 12.29.0
+      '@pnpm/exe.win32-x64': 12.29.0
+
+  pnpm@12.29.0:
+    optionalDependencies:
+      '@pnpm/exe.android-arm64': 12.29.0
+      '@pnpm/exe.android-x64': 12.29.0
+      '@pnpm/exe.darwin-arm64': 12.29.0
+      '@pnpm/exe.darwin-x64': 12.29.0
+      '@pnpm/exe.freebsd-x64': 12.29.0
+      '@pnpm/exe.linux-arm64': 12.29.0
+      '@pnpm/exe.linux-arm64-musl': 12.29.0
+      '@pnpm/exe.linux-loong64': 12.29.0
+      '@pnpm/exe.linux-ppc64': 12.29.0
+      '@pnpm/exe.linux-riscv64': 12.29.0
+      '@pnpm/exe.linux-s390x': 12.29.0
+      '@pnpm/exe.linux-x64': 12.29.0
+      '@pnpm/exe.linux-x64-musl': 12.29.0
+      '@pnpm/exe.netbsd-x64': 12.29.0
+      '@pnpm/exe.win32-arm64': 12.29.0
+      '@pnpm/exe.win32-x64': 12.29.0
 
 ---
 lockfileVersion: '9.0'
@@ -194,8 +240,8 @@ importers:
         specifier: 9.0.0-alpha.21
         version: 9.0.0-alpha.21
       '@getvitops/emdash':
-        specifier: 2.0.0-alpha.22
-        version: 2.0.0-alpha.22(a17a72a88d6dc3440b3850bf03e35fc3)
+        specifier: 2.0.0-alpha.23
+        version: 2.0.0-alpha.23(a17a72a88d6dc3440b3850bf03e35fc3)
       '@getvitops/skills':
         specifier: 0.1.0-alpha.10
         version: 0.1.0-alpha.10
@@ -236,6 +282,9 @@ importers:
       lighthouse:
         specifier: ^13.8.0
         version: 13.8.0(supports-color@10.2.2)
+      node:
+        specifier: runtime:^24.11.0
+        version: runtime:24.24.0
       playwright:
         specifier: ^1.66.0
         version: 1.66.0
@@ -1101,10 +1150,6 @@ packages:
     engines: {node: '>=24'}
     hasBin: true
 
-  '@getvitops/config@9.0.0-alpha.20':
-    resolution: {integrity: sha512-a0V4vkK41gFX8agruJ9yETtccl1pyCJlMH1krsO4oFyIhI6nMlK+si6RstbCpy8dd6qM+dn09D2X3tXt4nrBDQ==}
-    engines: {node: '>=24'}
-
   '@getvitops/config@9.0.0-alpha.21':
     resolution: {integrity: sha512-q8MbqHNlk2HRdaDqftNmN7Y44Nq9/PpArdyoKKd3ZNuOAkIvMU8/kYwo47AKMQcSMw0GkjCrqRgAgEzT/VkIjQ==}
     engines: {node: '>=24'}
@@ -1113,16 +1158,16 @@ packages:
     resolution: {integrity: sha512-1ohPp1E0RpyM/2g8MsfotAWeWcXNYj3+u71gwYFbGQo0C8T1ur2rWEUUwpXfx+0XYsF2DEaHk4oEZny4jsAbpA==}
     engines: {node: '>=24'}
 
-  '@getvitops/emdash@2.0.0-alpha.22':
-    resolution: {integrity: sha512-UpN5qO2UFe3Le5WZj8NR9Qe4HxhZQtdBcPNJJwNJyKHZccxWNVUbBMlPoaxqbIgXnXBvD/Z4N2gcUJXnOLB6Lg==}
+  '@getvitops/emdash@2.0.0-alpha.23':
+    resolution: {integrity: sha512-l0hYeDeOBB8hgy5WpTB/WHSHbtCid1WErdRncU6q/gjz38thIpa5R9wU7RpuIbfenyoV2jk7rxKxuRzFnQnFLQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@astrojs/cloudflare': '>=14'
       '@astrojs/react': '>=7'
       '@emdash-cms/admin': '>=1.5.0 <2'
       '@emdash-cms/cloudflare': '>=1.3.0 <2'
-      '@getvitops/astro': '>=9.0.0-alpha.6'
-      '@getvitops/core': '>=9.0.0-alpha.6'
+      '@getvitops/astro': '>=9.0.0-alpha.21'
+      '@getvitops/core': '>=9.0.0-alpha.21'
       astro: '>=7.4'
       emdash: '>=1.3.0 <2'
       react: '>=19'
@@ -1141,10 +1186,6 @@ packages:
       react-dom:
         optional: true
 
-  '@getvitops/generator@9.0.0-alpha.20':
-    resolution: {integrity: sha512-YZD6Q+Gmm7cWlJK6umPA4fFD5qiYl5ZCHyYxCf0h9tcDcTjfuC0HCcVe2bC0DS+oX78HFhlnbrBCJ4bLxAaoSg==}
-    engines: {node: '>=24'}
-
   '@getvitops/generator@9.0.0-alpha.21':
     resolution: {integrity: sha512-sFM/6+RD8Par4ph6jaFhgGQms42nmpndMlS0hrw3r+UolVq+fYMcLGQAitjadgm61ykPYZZb1KIDouoFlwThuA==}
     engines: {node: '>=24'}
@@ -1152,21 +1193,6 @@ packages:
   '@getvitops/skills@0.1.0-alpha.10':
     resolution: {integrity: sha512-N3kZl0G8GHUXK9Fc9vv3J0HLqhIk7KP6bDXGLai+NbPnWegt+TDWEUUWtsiicI6bVmoENfZ+/EmQNEhE4V/iXA==}
     engines: {node: '>=24'}
-
-  '@getvitops/utils@9.0.0-alpha.20':
-    resolution: {integrity: sha512-MLARJumZc0hvBNpzrr0raTP0VvDB1QVHBpfEB/NB5mbs+r7L7u7mH/njm9WKW3HUMq4dyi49OhEjjA8SSBnuvg==}
-    engines: {node: '>=24'}
-    peerDependencies:
-      '@axe-core/playwright': '>=4.10.0'
-      lighthouse: '>=13.0.0'
-      playwright: '>=1.50.0'
-    peerDependenciesMeta:
-      '@axe-core/playwright':
-        optional: true
-      lighthouse:
-        optional: true
-      playwright:
-        optional: true
 
   '@getvitops/utils@9.0.0-alpha.21':
     resolution: {integrity: sha512-pyFc9bK3NCBkLxN0tuvdfLHnPZlvW4K6bxxjath+SAwHX5qujd/87Sof2iikBthmbxUkkceRmrI6+BpZ1Tbgpg==}
@@ -4224,6 +4250,138 @@ packages:
   node-mock-http@1.0.5:
     resolution: {integrity: sha512-KQyt/wLjG3TAc7DOUhpqWzgd4ERxR80JOlTK5VE5R1S12IaPVN5qkj4klBce9HPG1Njuup4Sb5bljaT34lIyjw==}
 
+  node@runtime:24.24.0:
+    resolution:
+      type: variations
+      variants:
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-xs4Z4eNk3XPpqEjH85kmG522+MCECkvb81BQ1uw7v7o=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-aix-ppc64.tar.gz
+          targets:
+            - cpu: ppc64
+              os: aix
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-pynge3oEeA6vZXVEqwptbCWmSgb4NcvEyvUNn+QSbhQ=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz
+          targets:
+            - cpu: arm64
+              os: darwin
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-WE6Op6KK5hvXTVUMI4gwJrb+v3wN7zVYig/2ISiHUnI=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-darwin-x64.tar.gz
+          targets:
+            - cpu: x64
+              os: darwin
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-tvZoHjVg5NYf+81mhuJWQGJCdvS2soAVZHu+7g+5pag=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-arm64.tar.gz
+          targets:
+            - cpu: arm64
+              os: linux
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-pS83c+U1QqLw8ik03MJiuTu3gAfOYNOBGIko3qT11a0=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-ppc64le.tar.gz
+          targets:
+            - cpu: ppc64le
+              os: linux
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-DNJW+vCTknIdPKIn+J3wo3PzQwXaUdviZhfeyesv2Y8=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-s390x.tar.gz
+          targets:
+            - cpu: s390x
+              os: linux
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-0ZJdbmMaIYK0mCsP1pTk6KWu3uPa4myC1fR7E6zGFrY=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64-musl.tar.gz
+          targets:
+            - cpu: x64
+              os: linux
+              libc: musl
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-3eEKOp3Es6lC7NCu8yLdntOthp7r55iM+6gQHv1uqTc=
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64.tar.gz
+          targets:
+            - cpu: x64
+              os: linux
+        - resolution:
+            archive: zip
+            bin:
+              node: node.exe
+            integrity: sha256-4YK9ECamgRxe8i2DgNzAu7eABvdS7pEfgw+bQY4Noi8=
+            prefix: node-v24.24.0-win-arm64
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-win-arm64.zip
+          targets:
+            - cpu: arm64
+              os: win32
+        - resolution:
+            archive: zip
+            bin:
+              node: node.exe
+            integrity: sha256-l83g5vK/xEQizbN+pQfKBvJXuL1whS7lMtRGhORlYfw=
+            prefix: node-v24.24.0-win-x64
+            type: binary
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-win-x64.zip
+          targets:
+            - cpu: x64
+              os: win32
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-lc2tM90rN0clDUb/DgQ8CL5GUJlpCn1c6C0HdmKTEEk=
+            type: binary
+            url: https://unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-arm64-musl.tar.gz
+          targets:
+            - cpu: arm64
+              os: linux
+              libc: musl
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-iEk6CfbC5cHZYGuWqJIMCWRc75EckMOgnvN8lhPT0/A=
+            type: binary
+            url: https://unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64-musl.tar.gz
+          targets:
+            - cpu: x64
+              os: linux
+              libc: musl
+    version: 24.24.0
+    hasBin: true
+
   normalize-path@3.0.0:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
     engines: {node: '>=0.10.0'}
@@ -6407,11 +6565,6 @@ snapshots:
       - lighthouse
       - playwright
 
-  '@getvitops/config@9.0.0-alpha.20':
-    dependencies:
-      '@zod/mini': 4.6.7(zod@4.6.7)
-      zod: 4.6.7
-
   '@getvitops/config@9.0.0-alpha.21':
     dependencies:
       '@zod/mini': 4.6.7(zod@4.6.7)
@@ -6419,12 +6572,12 @@ snapshots:
 
   '@getvitops/core@9.0.0-alpha.21': {}
 
-  '@getvitops/emdash@2.0.0-alpha.22(a17a72a88d6dc3440b3850bf03e35fc3)':
+  '@getvitops/emdash@2.0.0-alpha.23(a17a72a88d6dc3440b3850bf03e35fc3)':
     dependencies:
       '@emdash-cms/admin': 1.7.1(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(echarts@6.1.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       '@getvitops/astro': 9.0.0-alpha.21(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@tailwindcss/vite@4.3.5(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)))(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(astro@7.5.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)(tailwindcss@4.3.5)
-      '@getvitops/generator': 9.0.0-alpha.20(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)
-      '@getvitops/utils': 9.0.0-alpha.20(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)
+      '@getvitops/generator': 9.0.0-alpha.21(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)
+      '@getvitops/utils': 9.0.0-alpha.21(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)
       astro: 7.5.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)
       emdash: 1.7.1(@astrojs/react@7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(@voidzero-dev/vite-plus-core@1.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity@2.0.2(@atcute/lexicons@2.1.1)(typescript@6.0.3))(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(astro@7.5.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1))(date-fns@4.4.0)(echarts@6.1.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       sanitize-html: 2.18.2
@@ -6435,20 +6588,6 @@ snapshots:
       '@getvitops/core': 9.0.0-alpha.21
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@axe-core/playwright'
-      - '@types/node'
-      - lighthouse
-      - playwright
-
-  '@getvitops/generator@9.0.0-alpha.20(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)':
-    dependencies:
-      '@getvitops/config': 9.0.0-alpha.20
-      '@getvitops/utils': 9.0.0-alpha.20(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)
-      '@iconify/utils': 3.1.8
-      '@zod/mini': 4.6.7(zod@4.6.7)
-      lightningcss: 1.33.0
-      zod: 4.6.7
     transitivePeerDependencies:
       - '@axe-core/playwright'
       - '@types/node'
@@ -6470,23 +6609,6 @@ snapshots:
       - playwright
 
   '@getvitops/skills@0.1.0-alpha.10': {}
-
-  '@getvitops/utils@9.0.0-alpha.20(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)':
-    dependencies:
-      '@getvitops/config': 9.0.0-alpha.20
-      colorjs.io: 0.7.1
-      parse5: 8.1.1
-      png-to-ico: 3.0.2
-      postcss: 8.5.35
-      postcss-selector-parser: 7.2.1
-      purgecss: 9.1.0
-      sharp: 0.35.6(@types/node@26.6.12)
-    optionalDependencies:
-      '@axe-core/playwright': 4.14.1(playwright-core@1.66.0)
-      lighthouse: 13.8.0(supports-color@10.2.2)
-      playwright: 1.66.0
-    transitivePeerDependencies:
-      - '@types/node'
 
   '@getvitops/utils@9.0.0-alpha.21(@axe-core/playwright@4.14.1(playwright-core@1.66.0))(@types/node@26.6.12)(lighthouse@13.8.0(supports-color@10.2.2))(playwright@1.66.0)':
     dependencies:
@@ -9303,6 +9425,8 @@ snapshots:
     optional: true
 
   node-mock-http@1.0.5: {}
+
+  node@runtime:24.24.0: {}
 
   normalize-path@3.0.0: {}
 

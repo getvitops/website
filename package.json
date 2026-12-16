@@ -27,7 +27,7 @@
     "@emdash-cms/cloudflare": "^1.7.1",
     "@getvitops/astro": "9.0.0-alpha.21",
     "@getvitops/core": "9.0.0-alpha.21",
-    "@getvitops/emdash": "2.0.0-alpha.22",
+    "@getvitops/emdash": "2.0.0-alpha.23",
     "@getvitops/skills": "0.1.0-alpha.10",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.0",
@@ -50,7 +50,22 @@
     "vite-plus": "catalog:",
     "wrangler": "^4.173.1"
   },
-  "packageManager": "pnpm@12.18.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^24.11.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": "^24.11.0"
+  },
+  "packageManager": "pnpm@12.29.0",
   "emdash": {
     "seed": "seed/seed.json"
   }
