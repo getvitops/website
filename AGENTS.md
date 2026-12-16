@@ -32,7 +32,7 @@ touching routing, the schema or many pages) go through **stage** first:
 1. `vp exec vitops emdash db snapshot --out .snapshots/prod-<date> --target prod` (gitignored backup).
 2. Refresh stage from prod if it has drifted: run the "Sync stage from prod" workflow
    (`sync-stage.yml`), or locally `STAGE_D1_ID=<id> vp exec vitops emdash db copy --target stage`
-   then `vp exec vitops emdash db mark-synced --target stage`. `db guard-stage` reports whether stage
+   then `vp exec vitops emdash db mark-synced --target stage`. `db guard --target stage` reports whether stage
    holds work a copy would discard.
 3. Push the work to the `stage` branch: `deploy-stage.yml` builds with `VITOPS_SITE_ENV=stage`, runs
    EmDash migrations on the stage database (a rehearsal on real prod data) and deploys
@@ -89,23 +89,12 @@ Lessons from building it that the generic rules above don't state:
 
 <!-- vitops:start -->
 
-Built with the Vitops design system (`@getvitops/*`); tokens and site facts live in `vitops.json`.
-Prefer its classes and patterns over hand-written CSS. Load the skill that matches the task:
+Built with Vitops (`@getvitops/*`); tokens and site facts live in `vitops.json`.
+Page UI, in this order:
 
-- [emdash-building-pages](.agents/skills/emdash-building-pages/SKILL.md) — Use when authoring or changing a page's layout or content on this EmDash site — composing `vitops_*` blocks
-- [emdash-contact-form](.agents/skills/emdash-contact-form/SKILL.md) — Use when adding or changing a form, fixing submissions that don't arrive, setting up notifications, CRM or Turnstile
-- [emdash-content-and-deploys](.agents/skills/emdash-content-and-deploys/SKILL.md) — Use for any deploy or build problem, stale or missing content, "my publish isn't live", scheduled posts, previews
-- [emdash-custom-blocks](.agents/skills/emdash-custom-blocks/SKILL.md) — Use before creating, renaming or deleting any block type or `src/components/blocks/*` renderer
-- [vitops-accessibility](.agents/skills/vitops-accessibility/SKILL.md) — Load when building or reviewing pages, components, colour, forms, media or PDFs; when a client asks about AODA, WCAG
-- [vitops-ads](.agents/skills/vitops-ads/SKILL.md) — Use when adding or changing a Google/Meta/LinkedIn/TikTok/Microsoft/Reddit/Pinterest/Snapchat pixel
-- [vitops-compliance](.agents/skills/vitops-compliance/SKILL.md) — Load at the start of any client engagement, when a client mentions compliance, AODA, CASL, Law 25, PIPEDA, GDPR
-- [vitops-consent](.agents/skills/vitops-consent/SKILL.md) — Use before gating, adding or changing any non-essential third-party tag, cookie, embed
-- [vitops-csp](.agents/skills/vitops-csp/SKILL.md) — Use when changing `public/_headers` or `src/middleware
-- [vitops-design-system](.agents/skills/vitops-design-system/SKILL.md) — Use when styling or authoring pages or components (choosing utility/pattern classes, colours, spacing, typography)
-- [vitops-privacy](.agents/skills/vitops-privacy/SKILL.md) — Use when a site collects personal information (forms, newsletters, email marketing, CRM), runs analytics, cookies
-- [vitops-report-issue](.agents/skills/vitops-report-issue/SKILL.md) — Use when a vitops command errors or prints wrong output, a toolchain warning says something is deprecated
-- [vitops-see-the-page](.agents/skills/vitops-see-the-page/SKILL.md) — How to look at a rendered page of this site
-- [vitops-ux-laws](.agents/skills/vitops-ux-laws/SKILL.md) — Load when asked whether a design is good, usable or conventional, or to critique
+1. The pattern's EmDash block (`vitops_*`). Minor tweaks use its escape hatches: `theme`, `className` (existing classes), `style` (defined CSS variables only).
+2. An HTML block built from framework classes and `wc-*` elements, only for a bespoke design no block can express.
+   Templates use the same patterns' Astro components. No new CSS files, components or literal colours for page UI.
+   Look up before writing: `vp exec vitops docs pattern <name>`, `vp exec vitops docs tokens`.
 
-Reference, rendered from this project: `vp exec vitops docs [topic]` (no topic lists them).
 <!-- vitops:end -->

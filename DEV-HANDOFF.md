@@ -41,7 +41,7 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
 - **Optional:** add `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` so a sync copies media as well. The first
   copy was done by hand.
 - **Stage worker secrets:** the Turnstile secret and the CRM tokens are per worker. Turnstile is done
-  (secret rotated and written to prod and stage on 2026-12-13; `vitops setup turnstile --rotate-secret`
+  (secret rotated and written to prod and stage on 2026-12-13; `vitops turnstile setup --rotate-secret`
   does the same from alpha.18). The CRM tokens are not on stage yet: run `vp exec vitops crm connect`.
 - **Stage Site URL (alpha.18):** a stage copied before alpha.18 kept production's `site:url` and
   `emdash:site_url`, so stage magic links and invites point at prod. Check the stage `options` table,
@@ -59,6 +59,14 @@ production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can
 - **Privacy meta description:** the English `/privacy` entry has no SEO description, so it falls back
   to the tagline (generated legal pages such as `/fr/confidentialite` now carry their own). Fill it in
   the admin's SEO panel.
+- **Literal colours in `site.css` (alpha.21 lint):** `vitops lint --strict` now fails on literal
+  colours. The 46 mockup colours in `src/site.css` (`#0f151e`, `#ff8a80`, `#fff`, …) are marked
+  `/* vitops-lint-ignore: mockup colour, map to a token */` so the build passes unchanged. Map each to
+  a palette or role token (`vp exec vitops docs tokens color`) and check the page visually, then drop
+  the marker. Two dead rules were removed with no visual change: the `.vt-band__icon` border (it read
+  an undefined `--tone-fill`, so it never drew) and the `font:` shorthand on the small pine badge (it
+  ended in `inherit`, which is invalid there, so it never applied). If either look was wanted, restore
+  it with `--tone-solid` and `font-weight: 600; font-size: 0.7rem; line-height: 1`.
 - **Web manifest:** `public/site.webmanifest` is a static file from November with
   `display: "standalone"`, so the site stays installable. The toolkit's new default (`browser`) applies
   only to a manifest it generates; delete the static file or change `display` if you want that.

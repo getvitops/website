@@ -2,7 +2,7 @@
  * The site's one on-demand endpoint: contact-form posts (the `vitops_form` block) and the
  * conversion beacons (`<Tracking />`, `tel:`/`mailto:` clicks) all arrive here.
  *
- * Public pages are cached at the edge (see .agents/skills/emdash-content-and-deploys); this route
+ * Public pages are cached at the edge (see .agents/skills/vitops-emdash-content-and-deploys); this route
  * is a POST that must run on each request, so it is never cached. The Cloudflare adapter handles it
  * in the Worker beside the EmDash admin.
  *
