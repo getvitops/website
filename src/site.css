@@ -1739,11 +1739,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   flex: 1 1 28%;
   block-size: 2.25rem;
   border: 1px solid var(--color-border-neutral-muted);
-  border-block-start: 2px solid var(--color-amber-300);
+  border-block-start: 2px solid var(--color-pine-400);
   border-radius: 0.375rem;
 }
 .vt-flowd__mini i:nth-child(-n + 3) {
-  border-block-start-color: var(--color-pine-400);
+  border-block-start-color: var(--color-amber-300);
 }
 /* Client portal: six features in a compact list, beside a mock of the portal. */
 .vt-cp {
@@ -2000,7 +2000,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   background: var(--color-pine-400);
 }
 .vt-get > .card:nth-child(2) .card__title::before {
-  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
 }
 .vt-get > .card:nth-child(3) .card__title::before {
   background: var(--color-amber-300);
@@ -2044,7 +2044,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
-/* Industry cards: two dot bullets (pine = software, amber = marketing), a mono tools line, a Learn more link. */
+/* Industry cards: two dot bullets (amber = marketing, first; pine = software), a mono tools line, a Learn more link. */
 .vt-ind > .card .list--check .list__item {
   border: 0;
   padding-block: 0.125rem;
@@ -2057,10 +2057,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.5rem;
   margin-inline-end: 0.5rem;
   border: 0;
-  background: var(--color-pine-400);
+  background: var(--color-amber-300);
 }
 .vt-ind > .card .list--check .list__item:nth-child(2)::before {
-  background: var(--color-amber-300);
+  background: var(--color-pine-400);
 }
 .vt-ind > .card .list--check .list__item:nth-child(3) {
   margin-block-start: 0.5rem;
@@ -2130,57 +2130,6 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Pricing ───────────────────────────────────────────────────────────────────────────────────────── */
-/* Jump links under the hero: one paragraph of links shown as outline pills with a coloured dot. */
-#top .section__body > p {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.625rem;
-}
-#top .section__body > p a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.9rem;
-  border: 1px solid var(--color-border-neutral-muted);
-  border-radius: 999px;
-  font-size: var(--text-s);
-  color: var(--color-text-neutral);
-  text-decoration: none;
-}
-#top .section__body > p a::before {
-  content: '';
-  inline-size: 0.5rem;
-  block-size: 0.5rem;
-  border-radius: 50%;
-  background: var(--color-pine-400);
-}
-#top .section__body > p a:nth-child(2)::before {
-  background: var(--color-amber-300);
-}
-#top .section__body > p a:nth-child(3)::before {
-  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
-}
-#top .section__body > p a:nth-child(4)::before {
-  background: var(--color-text-neutral-muted);
-}
-/* Licence plan: the plan card on the left, the estimator card on the right. */
-#software .section__body {
-  display: grid;
-  gap: var(--space-m) var(--space-l);
-  align-items: start;
-}
-@media (min-width: 64rem) {
-  #software .section__body {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  }
-  #software .section__body > .callout {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-  }
-  #software .section__body > .pricing-grid {
-    grid-column: 1;
-  }
-}
 /* Plan cards: filled ticks on every feature, amber on the marketing plans. */
 .vt-plan .pricing-card__feature {
   position: relative;
@@ -2323,10 +2272,6 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   background: transparent;
   padding: 0;
   font-weight: 600;
-}
-#software .callout.vt-strip {
-  display: grid;
-  align-content: start;
 }
 /* "Projects and advice": the hourly rate large at the end of the row. */
 #oneoff .section__inner {

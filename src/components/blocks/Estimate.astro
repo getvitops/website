@@ -15,7 +15,7 @@ const PRICING = {
     growth: { name: 'Growth', monthly: 149, setup: 500, licences: 10 },
   },
   notes: {
-    own: 'Choose any mix of software and marketing services.',
+    own: 'Choose any mix of marketing and software services.',
     startup:
       'For early-stage and low-tech businesses: a one-page website, domain, business email, your Google profile and 5 managed licences.',
     growth:
@@ -90,26 +90,6 @@ const marketing: [string, string, string, string?][] = [
             <p class="text-neutral-muted" data-out="pkgnote">{PRICING.notes.own}</p>
           </fieldset>
 
-          <fieldset class="vt-est__panel rhythm" data-group="it">
-            <legend class="font-heading text-pine-400">Managed software</legend>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="mit">
-              <span><input type="checkbox" name="mit" checked /> Managed software, $4 per licence</span>
-              <span class="text-neutral-muted">No minimum</span>
-            </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
-              <span>Licences</span>
-              <input type="number" name="licences" value="10" min="0" max="1000" inputmode="numeric" />
-            </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="faster">
-              <span><input type="checkbox" name="faster" /> Faster response</span>
-              <span class="text-neutral-muted">$10 per user, included in Growth</span>
-            </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="users" hidden>
-              <span>Users <span class="text-neutral-muted">(for faster response)</span></span>
-              <input type="number" name="users" value="5" min="1" max="500" inputmode="numeric" />
-            </label>
-          </fieldset>
-
           <fieldset class="vt-est__panel rhythm" data-group="mk">
             <legend class="font-heading text-amber-300">Digital Marketing</legend>
             <div class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="web">
@@ -138,23 +118,40 @@ const marketing: [string, string, string, string?][] = [
               ))
             }
           </fieldset>
+
+          <fieldset class="vt-est__panel rhythm" data-group="it">
+            <legend class="font-heading text-pine-400">Managed software</legend>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="mit">
+              <span><input type="checkbox" name="mit" /> Managed software, $4 per licence</span>
+              <span class="text-neutral-muted">No minimum</span>
+            </label>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
+              <span>Licences</span>
+              <input type="number" name="licences" value="10" min="0" max="1000" inputmode="numeric" />
+            </label>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="faster">
+              <span><input type="checkbox" name="faster" /> Faster response</span>
+              <span class="text-neutral-muted">$10 per user, included in Growth</span>
+            </label>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="users" hidden>
+              <span>Users <span class="text-neutral-muted">(for faster response)</span></span>
+              <input type="number" name="users" value="5" min="1" max="500" inputmode="numeric" />
+            </label>
+          </fieldset>
         </div>
 
         <aside class="vt-est__panel rhythm vt-est__out" aria-labelledby="vt-est-title">
           <p id="vt-est-title" class="font-eyebrow text-neutral-muted">Your estimate</p>
           <div aria-live="polite" class="rhythm">
             <p class="vt-est__total flex items-baseline gap-xs">
-              <b class="font-title" data-out="total">$40</b><span class="text-neutral-muted">/month</span>
+              <b class="font-title" data-out="total">$0</b><span class="text-neutral-muted">/month</span>
             </p>
-            <div data-out="lines">
-              <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>Managed software, 10 licences</span><b>$40</b></p>
-            </div>
-            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$200</b></p>
+            <div data-out="lines"></div>
+            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$0</b></p>
             <p data-out="dash" class="text-neutral-muted">
-              Add $361 a month to include the Business Health Dashboard.
+              Add $401 a month to include the Business Health Dashboard.
             </p>
             <ul class="rhythm text-neutral-muted" data-out="notes">
-              <li>Managed software setup is waived with a yearly commitment.</li>
               <li>Taxes extra. Your final quote may differ.</li>
             </ul>
           </div>
@@ -221,26 +218,12 @@ const marketing: [string, string, string, string?][] = [
       });
       out('pkgnote').textContent = P.notes[pkg];
 
+      // Lines follow the site's order: the package, then marketing, then Managed software.
       if (!own) {
         const k = P.packages[pkg];
         monthly += k.monthly;
         setup += k.setup;
         lines.push([`${k.name} package`, k.monthly]);
-        const extra = Math.max(0, licences - k.licences);
-        if (extra) lines.push([`Extra licences, ${extra}`, extra * P.perLicence]);
-        monthly += extra * P.perLicence;
-      } else if (itOn) {
-        const it = licences * P.perLicence;
-        monthly += it;
-        lines.push([`Managed software, ${licences} licences`, it]);
-        setup += P.itSetup;
-        notes.push('Managed software setup is waived with a yearly commitment.');
-      }
-      if (itOn) {
-        if (checked('faster') && !growth) {
-          monthly += P.faster * users;
-          lines.push(['Faster response', P.faster * users]);
-        }
       }
       const web = Number(radio('web'));
       if (own && web) {
@@ -259,8 +242,24 @@ const marketing: [string, string, string, string?][] = [
         lines.push([label, price]);
         if (id === 'ads') ads = true;
       }
-      if (!own) notes.push('Email licences are billed at the vendor’s price.');
       if (ads) notes.push('Ad spend is billed separately, with no markup.');
+      if (!own) {
+        const k = P.packages[pkg];
+        const extra = Math.max(0, licences - k.licences);
+        if (extra) lines.push([`Extra licences, ${extra}`, extra * P.perLicence]);
+        monthly += extra * P.perLicence;
+      } else if (itOn) {
+        const it = licences * P.perLicence;
+        monthly += it;
+        lines.push([`Managed software, ${licences} licences`, it]);
+        setup += P.itSetup;
+        notes.push('Managed software setup is waived with a yearly commitment.');
+      }
+      if (itOn && checked('faster') && !growth) {
+        monthly += P.faster * users;
+        lines.push(['Faster response', P.faster * users]);
+      }
+      if (!own) notes.push('Email licences are billed at the vendor’s price.');
       notes.push('Taxes extra. Your final quote may differ.');
 
       out('total').textContent = money(monthly);

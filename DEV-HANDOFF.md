@@ -83,6 +83,20 @@ until a French translation is published (create it in the admin). The language s
 `@getvitops/astro` once there are French pages to switch to. The generated French legal pages use
 `<LegalPage>`, not the site's own legal hero.
 
+## Marketing first, and the pricing tabs (2026-12-17)
+
+Where a page names both service lines, digital marketing now comes first, then managed software.
+The content edits are `scripts/apply-marketing-first.mjs` (run on stage on 2026-12-17; run it on
+production after the code deploy). The code half is the estimator, the dashboard figure, the
+position-based dot colours in `src/site.css` and `public/llms.txt`.
+
+**Pricing tabs are an HTML block until the toolkit can do this.** `/pricing` shows Packages, Websites
+and Software as tabs, with the marketing services below as "Add-on services". `vitops_tabs` panels
+take text only, so the plan cards can't be `vitops_pricing` blocks inside a tab. They are one HTML
+block in the hero section: a `<wc-tabs>` with the markup `<Pricing>` renders. To change a price or a
+feature, edit that HTML block in the admin (the `pricing-card` lists). Once the toolkit has a tabs
+block whose panels hold other blocks, rebuild the three panels with `vitops_pricing` blocks.
+
 ## Also for the developer (once, before the items below)
 
 1. Add `src/components/blocks/attrs.ts` (done in this repo) and deploy the renderers that use it. Each

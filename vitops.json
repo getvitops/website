@@ -615,12 +615,12 @@
             "label": "I’m interested in",
             "options": [
               {
-                "label": "Managed software",
-                "value": "Managed software"
-              },
-              {
                 "label": "Digital Marketing",
                 "value": "Digital Marketing"
+              },
+              {
+                "label": "Managed software",
+                "value": "Managed software"
               },
               {
                 "label": "A package",
