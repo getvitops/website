@@ -51,11 +51,17 @@
     "wrangler": "^4.173.1"
   },
   "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.29.0",
-      "onFail": "download"
-    },
+    "packageManager": [
+      {
+        "name": "pnpm",
+        "version": "12.29.0",
+        "onFail": "download"
+      },
+      {
+        "name": "npm",
+        "onFail": "ignore"
+      }
+    ],
     "runtime": {
       "name": "node",
       "version": "^24.11.0",
