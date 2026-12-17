@@ -97,6 +97,12 @@ block in the hero section: a `<wc-tabs>` with the markup `<Pricing>` renders. To
 feature, edit that HTML block in the admin (the `pricing-card` lists). Once the toolkit has a tabs
 block whose panels hold other blocks, rebuild the three panels with `vitops_pricing` blocks.
 
+**Website plan changes (same day).** Plus is $149 ($124 a month paid yearly, Growth upgrade +$110),
+with a strategy review every 3 months, priority response times, an accessibility review on every
+change and 4 small edits a month; Essentials leads with "A fast, modern, secure website". Content:
+`scripts/apply-plus-plan.mjs`, run **after** `apply-marketing-first.mjs` (it edits the tabs block). The
+estimator on this branch already prices Plus at $149.
+
 ## Also for the developer (once, before the items below)
 
 1. Add `src/components/blocks/attrs.ts` (done in this repo) and deploy the renderers that use it. Each
