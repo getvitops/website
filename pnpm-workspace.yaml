@@ -34,9 +34,7 @@ peerDependencyRules:
     - vite
   allowedVersions:
     vite: '*'
-# Toolkit skills are linked by `vitops agents sync` (prepare), not by pnpm.
-permissions:
-  '@getvitops/emdash':
-    skills: false
-  '@getvitops/skills':
-    skills: false
+# Agent skills come from the `skills` package (and `vitops agents sync` in prepare), never from
+# pnpm: no skill directories, so pnpm links no dependency's skills and asks for no approval.
+skills:
+  dirs: []
