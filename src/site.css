@@ -2137,7 +2137,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 @property --vt-feature-line {
   syntax: '<length>';
   inherits: true;
-  initial-value: 1.5rem;
+  initial-value: 24px; /* must not depend on font size, or the whole rule is dropped */
 }
 .vt-plan .pricing-card__feature {
   --vt-feature-line: 1lh;
