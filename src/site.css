@@ -2322,9 +2322,9 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border: 1px solid var(--color-pine-400);
   color: var(--color-pine-400);
 }
-[data-pillar='software'] .callout.vt-strip .cta,
-#marketing .callout.vt-strip .cta,
-.vt-strip--link .cta {
+/* Strip buttons and links follow the page pillar: amber on software pages, pine elsewhere
+   (incl. the pricing page's marketing add-ons, #marketing). */
+[data-pillar='software'] .callout.vt-strip .cta {
   border-color: var(--color-amber-300);
   color: var(--color-amber-300);
 }
@@ -2362,10 +2362,6 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   #oneoff .section__inner {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-#marketing > .centered .section__kicker,
-#marketing .section__head .section__kicker {
-  color: var(--color-amber-300);
 }
 #oneoff .section__inner {
   row-gap: var(--space-s);
