@@ -696,7 +696,7 @@
   max-inline-size: 42rem;
   color: var(--color-text-neutral-muted, inherit);
 }
-/* The marketing pages carry amber accents (set as --accent-color on the section); their primary button follows. */
+/* Software pages carry amber accents (set as --accent-color on the section); their primary button follows. */
 .section[style*='--accent-color: var(--color-amber'] .cta {
   background-color: var(--color-amber-300);
   color: var(--color-amber-300-on, #0f151e);
@@ -1247,11 +1247,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   }
 }
 
-/* ── Spec G2: kicker labels are coloured by pillar (software pine, marketing amber); headings stay white ── */
+/* ── Spec G2: kicker labels are coloured by pillar (software amber, marketing and shared pages pine); headings stay white ── */
 .section__kicker {
   color: var(--color-pine-400);
 }
-[data-pillar='marketing'] .section__kicker {
+[data-pillar='software'] .section__kicker {
   color: var(--color-amber-300);
 }
 
@@ -1311,14 +1311,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   }
 }
 
-/* ── Spec G10: the submit button fills the form in the pillar colour (amber on marketing pages) ── */
+/* ── Spec G10: the submit button fills the form in the pillar colour (amber on software pages) ── */
 .form-block button.cta {
   inline-size: 100%;
   background: var(--color-pine-400);
   border-color: var(--color-pine-400);
   color: #0f151e;
 }
-[data-pillar='marketing'] .form-block button.cta {
+[data-pillar='software'] .form-block button.cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
 }
@@ -1597,8 +1597,8 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 
 /* ── Digital marketing ─────────────────────────────────────────────────────────────────────────────── */
 /* Links in the service rows and category cards follow the pillar colour. */
-[data-pillar='marketing'] .vt-rows .link,
-[data-pillar='marketing'] .vt-cats .link {
+[data-pillar='software'] .vt-rows .link,
+[data-pillar='software'] .vt-cats .link {
   color: var(--color-amber-300);
 }
 /* "Customers check you out in more than one place": six steps in a row, each with a tag under its title. */
@@ -1612,7 +1612,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-size: var(--text-xs);
 }
 #journey .section__body > p em,
-[data-pillar='marketing'] .vt-figure__text em {
+[data-pillar='software'] .vt-figure__text em {
   font-style: normal;
   color: var(--color-amber-300);
 }
@@ -1624,7 +1624,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding-block: 0.9rem;
 }
 /* Industries link as an outline button in the pillar colour (Digital marketing, About). */
-[data-pillar='marketing'] #industries .section__body > a {
+[data-pillar='software'] #industries .section__body > a {
   justify-self: start;
   padding: 0.65rem 1.1rem;
   border: 1px solid var(--color-amber-300);
@@ -1632,15 +1632,15 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-amber-300);
   text-decoration: none;
 }
-/* The dashboard section's button is amber on marketing pages. */
-[data-pillar='marketing'] #dash .cta {
+/* The dashboard section's button is amber on software pages. */
+[data-pillar='software'] #dash .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
   color: #0f151e;
 }
 
 /* Prose links take the pillar colour (the framework uses the pine UI accent everywhere). */
-[data-pillar='marketing'] .section__body > p a:not(.cta):not(.btn) {
+[data-pillar='software'] .section__body > p a:not(.cta):not(.btn) {
   color: var(--color-amber-300);
 }
 
@@ -2055,7 +2055,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
-/* Industry cards: two dot bullets (pine = software, amber = marketing), a mono tools line, a Learn more link. */
+/* Industry cards: two dot bullets (amber = software, pine = marketing), a mono tools line, a Learn more link. */
 .vt-ind > .card .list--check .list__item {
   border: 0;
   padding-block: 0.125rem;
@@ -2068,10 +2068,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.5rem;
   margin-inline-end: 0.5rem;
   border: 0;
-  background: var(--color-pine-400);
+  background: var(--color-amber-300);
 }
 .vt-ind > .card .list--check .list__item:nth-child(2)::before {
-  background: var(--color-amber-300);
+  background: var(--color-pine-400);
 }
 .vt-ind > .card .list--check .list__item:nth-child(3) {
   margin-block-start: 0.5rem;
@@ -2122,7 +2122,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   box-shadow: none;
   padding-block: var(--space-xl);
 }
-[data-pillar='marketing'] .callout.vt-ctab {
+[data-pillar='software'] .callout.vt-ctab {
   background: radial-gradient(
     ellipse at center,
     color-mix(in oklab, var(--color-amber-300) 10%, transparent),
@@ -2322,7 +2322,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border: 1px solid var(--color-pine-400);
   color: var(--color-pine-400);
 }
-[data-pillar='marketing'] .callout.vt-strip .cta,
+[data-pillar='software'] .callout.vt-strip .cta,
 #marketing .callout.vt-strip .cta,
 .vt-strip--link .cta {
   border-color: var(--color-amber-300);
@@ -3068,7 +3068,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding-inline-start: var(--space-m);
   border-inline-start: 2px solid var(--color-pine-400);
 }
-[data-pillar='marketing'] .vt-pitems li {
+[data-pillar='software'] .vt-pitems li {
   border-inline-start-color: var(--color-amber-300);
 }
 .vt-pitems b {
@@ -3118,7 +3118,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   line-height: 1.55;
 }
 #pstrip .section__body > p::before,
-[data-pillar='marketing'] #pstrip .section__body > p::before {
+[data-pillar='software'] #pstrip .section__body > p::before {
   content: '';
   position: absolute;
   inset-inline-start: 0;
@@ -3151,23 +3151,23 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-text-neutral);
 }
 /* Marketing panels: amber ticks, a light "white card" tone for mock emails and posts, score rings, calendars. */
-[data-pillar='marketing'] .vt-panel__mark {
+[data-pillar='software'] .vt-panel__mark {
   background: color-mix(in oklab, var(--color-amber-300) 16%, transparent);
   border-color: var(--color-amber-300);
   color: var(--color-amber-300);
 }
-[data-pillar='marketing'] .vt-panel__progress i,
-[data-pillar='marketing'] .vt-panel--good .vt-panel__bar b {
+[data-pillar='software'] .vt-panel__progress i,
+[data-pillar='software'] .vt-panel--good .vt-panel__bar b {
   background: var(--color-amber-300);
 }
-[data-pillar='marketing'] .vt-panel--good .vt-panel__bar b {
+[data-pillar='software'] .vt-panel--good .vt-panel__bar b {
   background: none;
   color: var(--color-amber-300);
 }
-[data-pillar='marketing'] .vt-panel--good {
+[data-pillar='software'] .vt-panel--good {
   border-color: color-mix(in oklab, var(--color-amber-300) 55%, transparent);
 }
-[data-pillar='marketing'] .vt-panel__row.is-good .vt-panel__tag {
+[data-pillar='software'] .vt-panel__row.is-good .vt-panel__tag {
   background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
 }
 .vt-panel--light {
@@ -3258,7 +3258,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-panel__cta {
   margin-block-start: var(--space-s);
 }
-[data-pillar='marketing'] .vt-panel__cta .cta {
+[data-pillar='software'] .vt-panel__cta .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
   color: #0f151e;
@@ -3787,38 +3787,38 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 /* Item 18: on marketing pages every button, link and icon is amber. Green stays for "good" values
    (good panels, `.is-good` rows), and for links to Managed software pages. */
 /* a. Decorative bullet dots (SEO, Data privacy, Website accessibility lists). */
-[data-pillar='marketing']
+[data-pillar='software']
   .vt-panel:not(.vt-panel--good)
   .vt-panel__row.has-dot:not(.is-good)
   .vt-panel__mark {
   background: var(--color-amber-300);
 }
 /* b. Button pills inside mock emails and posts (light panels only; dark panels keep the pine "good" pill). */
-[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag {
+[data-pillar='software'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag {
   background: color-mix(in oklab, var(--color-amber-300) 14%, transparent);
   border-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
   color: var(--color-amber-300);
 }
 /* c. Panel stat figures ("50+ employees in Ontario"). */
-[data-pillar='marketing'] .vt-pstats b {
+[data-pillar='software'] .vt-pstats b {
   color: var(--color-amber-300);
 }
 /* d. "Estimate your cost ›" under the sample dashboard (only that link; Managed software links stay pine). */
-[data-pillar='marketing'] .font-caption a.text-pine-400[href='/estimate'] {
+[data-pillar='software'] .font-caption a.text-pine-400[href='/estimate'] {
   color: var(--color-amber-300);
 }
 /* e. The header's "Talk to us" button, with matching hover and focus states. */
-[data-pillar='marketing'] .masthead .cta {
+[data-pillar='software'] .masthead .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
   color: #0f151e;
 }
 @media (hover: hover) {
-  [data-pillar='marketing'] .masthead .cta:hover {
+  [data-pillar='software'] .masthead .cta:hover {
     background-color: color-mix(in oklab, var(--color-amber-300) 85%, white);
   }
 }
-[data-pillar='marketing'] .masthead .cta:focus-visible {
+[data-pillar='software'] .masthead .cta:focus-visible {
   box-shadow: 0 0 0 3px var(--color-amber-300);
 }
 
@@ -3853,9 +3853,9 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-panel--light.vt-panel--good .vt-panel__bar b {
   color: var(--color-pine-700);
 }
-[data-pillar='marketing'] .vt-panel--light .vt-panel__mark,
-[data-pillar='marketing'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag,
-[data-pillar='marketing'] .vt-panel--light.vt-panel--good .vt-panel__bar b,
+[data-pillar='software'] .vt-panel--light .vt-panel__mark,
+[data-pillar='software'] .vt-panel--light .vt-panel__row.is-good .vt-panel__tag,
+[data-pillar='software'] .vt-panel--light.vt-panel--good .vt-panel__bar b,
 .vt-panel--light .vt-panel__row.is-warn :is(.vt-panel__mark, .vt-panel__tag, .vt-panel__big) {
   color: var(--color-amber-700);
 }

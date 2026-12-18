@@ -43,7 +43,26 @@ interface Props {
 
 const { title, description, image, entry, collection = 'pages', pageType = 'website', crumbs: givenCrumbs } = Astro.props;
 const settings = await getSiteSettings();
-// Pillar colour (spec G2): marketing pages use amber accents, everything else pine. CSS reads `data-pillar`.
+// Pillar colour (spec G2, swapped 2026-12-17): software pages use amber accents; marketing pages and the
+// shared/neutral pages ('brand') use pine. CSS reads `data-pillar`.
+const SOFTWARE = new Set([
+  'managed-software',
+  'software-selection-setup',
+  'software-bookkeeping-payroll',
+  'software-communication',
+  'software-crm',
+  'software-hr',
+  'software-invoicing',
+  'software-job-tracking',
+  'software-productivity',
+  'licences-cost-control',
+  'support-vendor-management',
+  'joining-and-leaving',
+  'connected-software',
+  'backup-security',
+  '_backup-security',
+  'ai',
+]);
 const MARKETING = new Set([
   'digital-marketing',
   'websites',
@@ -55,7 +74,8 @@ const MARKETING = new Set([
   'data-privacy',
   'website-accessibility',
 ]);
-const pillar = MARKETING.has(Astro.url.pathname.replace(/^\/|\/$/g, '')) ? 'marketing' : 'software';
+const pagePath = Astro.url.pathname.replace(/^\/|\/$/g, '');
+const pillar = MARKETING.has(pagePath) ? 'marketing' : SOFTWARE.has(pagePath) ? 'software' : 'brand';
 // getSiteSettings().title is the editable, client-facing display name (set in
 // the EmDash admin) — it wins whenever it's set. resolveOrganizationName(config)
 // is the fallback rather than a second hardcoded string, so a fresh scaffold
