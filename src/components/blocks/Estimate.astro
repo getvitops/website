@@ -26,7 +26,8 @@ const PRICING = {
   faster: 10,
   itSetup: 200,
   webSetup: 500,
-  dashboardAbove: 400,
+  dashboardAbove: 500,
+  dashboard: 200,
   services: {
     seo: ['SEO and AI search', 600],
     bp: ['Business profiles', 100],
@@ -138,6 +139,14 @@ const marketing: [string, string, string, string?][] = [
               <input type="number" name="users" value="5" min="1" max="500" inputmode="numeric" />
             </label>
           </fieldset>
+
+          <fieldset class="vt-est__panel rhythm" data-group="dash">
+            <legend class="font-heading">Business Health Dashboard</legend>
+            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
+              <span><input type="checkbox" name="dash" /> Add the dashboard, ${PRICING.dashboard} a month</span>
+              <span class="text-neutral-muted">Free when your plan is over ${PRICING.dashboardAbove}</span>
+            </label>
+          </fieldset>
         </div>
 
         <aside class="vt-est__panel rhythm vt-est__out" aria-labelledby="vt-est-title">
@@ -149,7 +158,8 @@ const marketing: [string, string, string, string?][] = [
             <div data-out="lines"></div>
             <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$0</b></p>
             <p data-out="dash" class="text-neutral-muted">
-              Add $401 a month to include the Business Health Dashboard.
+              Add the Business Health Dashboard for ${PRICING.dashboard} a month, or add
+              ${PRICING.dashboardAbove + 1} a month to your plan to get it free.
             </p>
             <ul class="rhythm text-neutral-muted" data-out="notes">
               <li>Taxes extra. Your final quote may differ.</li>
@@ -177,6 +187,7 @@ const marketing: [string, string, string, string?][] = [
     itSetup: number;
     webSetup: number;
     dashboardAbove: number;
+    dashboard: number;
     services: Record<string, [string, number]>;
     examples: Record<string, { pkg: string; licences: number }>;
   };
@@ -262,6 +273,18 @@ const marketing: [string, string, string, string?][] = [
       if (!own) notes.push('Email licences are billed at the vendor’s price.');
       notes.push('Taxes extra. Your final quote may differ.');
 
+      // The dashboard is free once the rest of the plan is over the threshold; below it, it costs
+      // P.dashboard if picked. The threshold is measured without the dashboard itself.
+      const plan = monthly;
+      const dashFree = plan > P.dashboardAbove;
+      const dashBought = !dashFree && checked('dash');
+      if (dashFree) lines.push(['Business Health Dashboard, included', 0]);
+      else if (dashBought) {
+        monthly += P.dashboard;
+        lines.push(['Business Health Dashboard', P.dashboard]);
+      }
+      const toFree = money(P.dashboardAbove + 1 - plan);
+
       out('total').textContent = money(monthly);
       out('setup').textContent = money(setup);
       out('lines').replaceChildren(
@@ -276,10 +299,11 @@ const marketing: [string, string, string, string?][] = [
           return p;
         }),
       );
-      out('dash').textContent =
-        monthly > P.dashboardAbove
-          ? 'Business Health Dashboard included.'
-          : `Add ${money(P.dashboardAbove + 1 - monthly)} a month to include the Business Health Dashboard.`;
+      out('dash').textContent = dashFree
+        ? 'Business Health Dashboard included free.'
+        : dashBought
+          ? `Add ${toFree} a month to your plan and the dashboard is free.`
+          : `Add the Business Health Dashboard for ${money(P.dashboard)} a month, or add ${toFree} a month to your plan to get it free.`;
       out('notes').replaceChildren(
         ...notes.map((n) => {
           const li = document.createElement('li');
@@ -298,7 +322,7 @@ const marketing: [string, string, string, string?][] = [
         if (!ex) return;
         (f.elements.namedItem('pkg') as RadioNodeList).value = ex.pkg;
         (f.elements.namedItem('web') as RadioNodeList).value = '0';
-        for (const id of ['faster', 'seo', 'bp', 'dir', 'rev', 'soc', 'ads'])
+        for (const id of ['faster', 'seo', 'bp', 'dir', 'rev', 'soc', 'ads', 'dash'])
           el(id).checked = false;
         el('mit').checked = true;
         el('licences').value = String(ex.licences);

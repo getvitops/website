@@ -103,6 +103,15 @@ change and 4 small edits a month; Essentials leads with "A fast, modern, secure 
 `scripts/apply-plus-plan.mjs`, run **after** `apply-marketing-first.mjs` (it edits the tabs block). The
 estimator on this branch already prices Plus at $149.
 
+**Business Health Dashboard price (same day).** $200 a month on its own, included free when the rest
+of the monthly plan totals over $500 (was: included over $400, no price of its own). Content:
+`scripts/apply-dashboard-price.mjs` (every page that states the rule, and the pricing add-on card's
+tag). The estimator has a dashboard checkbox and the $500 threshold.
+
+**Production order:** after the stage → main deploy, run `apply-marketing-first.mjs`, then
+`apply-plus-plan.mjs`, then `apply-dashboard-price.mjs`, each with `--url=https://vitops.ca` and a
+production token (`--dry-run` first).
+
 ## Also for the developer (once, before the items below)
 
 1. Add `src/components/blocks/attrs.ts` (done in this repo) and deploy the renderers that use it. Each
