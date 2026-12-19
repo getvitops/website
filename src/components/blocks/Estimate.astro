@@ -23,11 +23,10 @@ const PRICING = {
   },
   perLicence: 4,
   plusUpgrade: 110,
-  faster: 10,
   itSetup: 200,
   webSetup: 500,
-  dashboardAbove: 500,
-  dashboard: 200,
+  dashboardAbove: 400,
+  dashboard: 150,
   services: {
     seo: ['SEO and AI search', 600],
     bp: ['Business profiles', 100],
@@ -130,14 +129,6 @@ const marketing: [string, string, string, string?][] = [
               <span>Licences</span>
               <input type="number" name="licences" value="10" min="0" max="1000" inputmode="numeric" />
             </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="faster">
-              <span><input type="checkbox" name="faster" /> Faster response</span>
-              <span class="text-neutral-muted">$10 per user, included in Growth</span>
-            </label>
-            <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="users" hidden>
-              <span>Users <span class="text-neutral-muted">(for faster response)</span></span>
-              <input type="number" name="users" value="5" min="1" max="500" inputmode="numeric" />
-            </label>
           </fieldset>
 
           <fieldset class="vt-est__panel rhythm" data-group="dash">
@@ -183,7 +174,6 @@ const marketing: [string, string, string, string?][] = [
     notes: Record<string, string>;
     perLicence: number;
     plusUpgrade: number;
-    faster: number;
     itSetup: number;
     webSetup: number;
     dashboardAbove: number;
@@ -207,7 +197,6 @@ const marketing: [string, string, string, string?][] = [
     function draw() {
       const pkg = radio('pkg');
       const licences = num('licences', 0);
-      const users = num('users', 1);
       const lines: [string, number][] = [];
       const notes: string[] = [];
       let monthly = 0;
@@ -218,10 +207,7 @@ const marketing: [string, string, string, string?][] = [
       const growth = pkg === 'growth';
       const startup = pkg === 'startup';
       const itOn = !startup && !growth ? checked('mit') : true;
-      const addOns = checked('faster') && !growth;
       show('[data-row="mit"]', own);
-      show('[data-row="users"]', addOns);
-      show('[data-row="faster"]', !growth);
       show('[data-row="web"]', !startup);
       show('[data-row="bp"]', !growth);
       f.querySelectorAll<HTMLElement>('[data-own]').forEach((s) => {
@@ -266,10 +252,6 @@ const marketing: [string, string, string, string?][] = [
         setup += P.itSetup;
         notes.push('Managed software setup is waived with a yearly commitment.');
       }
-      if (itOn && checked('faster') && !growth) {
-        monthly += P.faster * users;
-        lines.push(['Faster response', P.faster * users]);
-      }
       if (!own) notes.push('Email licences are billed at the vendor’s price.');
       notes.push('Taxes extra. Your final quote may differ.');
 
@@ -313,6 +295,13 @@ const marketing: [string, string, string, string?][] = [
       );
     }
 
+    // Picking a package starts the licence count at what the package includes, so nothing shows as extra.
+    f.querySelectorAll<HTMLInputElement>('input[name="pkg"]').forEach((r) =>
+      r.addEventListener('change', () => {
+        const k = P.packages[r.value];
+        if (k) el('licences').value = String(k.licences);
+      }),
+    );
     f.addEventListener('input', draw);
     f.addEventListener('change', draw);
     f.addEventListener('submit', (e) => e.preventDefault());
@@ -322,11 +311,10 @@ const marketing: [string, string, string, string?][] = [
         if (!ex) return;
         (f.elements.namedItem('pkg') as RadioNodeList).value = ex.pkg;
         (f.elements.namedItem('web') as RadioNodeList).value = '0';
-        for (const id of ['faster', 'seo', 'bp', 'dir', 'rev', 'soc', 'ads', 'dash'])
+        for (const id of ['seo', 'bp', 'dir', 'rev', 'soc', 'ads', 'dash'])
           el(id).checked = false;
         el('mit').checked = true;
         el('licences').value = String(ex.licences);
-        el('users').value = '5';
         draw();
       }),
     );
