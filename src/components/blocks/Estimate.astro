@@ -148,7 +148,7 @@ const marketing: [string, string, string, string?][] = [
               <b class="font-title" data-out="total">$0</b><span class="text-neutral-muted">/month</span>
             </p>
             <div data-out="lines"></div>
-            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s"><span>One-time setup</span><b data-out="setup">$0</b></p>
+            <p class="vt-est__line flex flex-wrap items-center justify-between gap-s" data-out="setupline" hidden><span>One-time setup</span><b data-out="setup">$0</b></p>
             <p data-out="dash" class="text-neutral-muted">
               Add the Business Health Dashboard for ${PRICING.dashboard} a month, or add
               ${PRICING.dashboardAbove + 1} a month to your plan to get it free.
@@ -272,6 +272,8 @@ const marketing: [string, string, string, string?][] = [
 
       out('total').textContent = money(monthly);
       out('setup').textContent = money(setup);
+      // Marketing services have no setup fee, so the line only shows once something with one is picked.
+      out('setupline').hidden = setup === 0;
       out('lines').replaceChildren(
         ...lines.map(([label, price]) => {
           const p = document.createElement('p');
