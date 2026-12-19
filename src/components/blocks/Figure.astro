@@ -75,7 +75,7 @@ const industries: Array<{ name: string; line: string; tiles: Mt[] }> = [
     tiles: [
       ['New bookings', '142', '▲ 12 from last month', 'up'],
       ['No-show rate', '4%', '▼ 2% from last month', 'up'],
-      ['Google rating', '4.9', '18 new reviews', 'up'],
+      ['Google rating', '4.9', '▲ 18 new reviews', 'up'],
     ],
   },
   {
@@ -269,8 +269,8 @@ const industries: Array<{ name: string; line: string; tiles: Mt[] }> = [
                 <p>{ind.line}</p>
                 {ind.tiles.map(([k, v, d, st]) => (
                   <div class="vt-mtile">
-                    <span>{k}</span>
-                    <b>{v}</b>
+                    <span>{k}</span>{' '}
+                    <b>{v}</b>{' '}
                     <em class={st === 'warn' ? 'is-warn' : 'is-up'}>{d}</em>
                   </div>
                 ))}
