@@ -47,10 +47,11 @@ const packages = [
   ['startup', 'Micro'],
   ['growth', 'Growth'],
 ];
+// [value, Build your own label, Growth label, Micro label]. Micro's one-page website can't be upgraded.
 const web = [
-  ['0', 'None', ''],
-  ['39', 'Essentials ($39)', 'Essentials (included)'],
-  ['149', 'Plus ($149)', 'Plus (+$90)'],
+  ['0', 'None', '', 'One-page (included)'],
+  ['39', 'Essentials ($39)', 'Essentials (included)', ''],
+  ['149', 'Plus ($149)', 'Plus (+$90)', ''],
 ];
 const marketing: [string, string, string, string?][] = [
   ['seo', 'SEO and AI search', '$600'],
@@ -96,10 +97,10 @@ const marketing: [string, string, string, string?][] = [
               <span id="vt-est-web">Website plan</span>
               <span class="cluster" role="group" aria-labelledby="vt-est-web">
                 {
-                  web.map(([v, label, grown]) => (
+                  web.map(([v, label, grown, micro]) => (
                     <label class="tag" data-web={v}>
                       <input type="radio" name="web" value={v} checked={v === '0'} />
-                      <span data-own={label} data-growth={grown}>
+                      <span data-own={label} data-growth={grown} data-startup={micro}>
                         {label}
                       </span>
                     </label>
@@ -208,11 +209,12 @@ const marketing: [string, string, string, string?][] = [
       const startup = pkg === 'startup';
       const itOn = !startup && !growth ? checked('mit') : true;
       show('[data-row="mit"]', own);
-      show('[data-row="web"]', !startup);
       show('[data-web="0"]', !growth);
+      show('[data-web="39"], [data-web="149"]', !startup);
       show('[data-row="bp"]', !growth);
       f.querySelectorAll<HTMLElement>('[data-own]').forEach((s) => {
-        s.textContent = growth ? s.dataset.growth || s.dataset.own || '' : s.dataset.own || '';
+        const pick = growth ? s.dataset.growth : startup ? s.dataset.startup : '';
+        s.textContent = pick || s.dataset.own || '';
       });
       out('pkgnote').textContent = P.notes[pkg];
 
@@ -298,15 +300,15 @@ const marketing: [string, string, string, string?][] = [
 
     // Picking a package starts the licence count at what the package includes, so nothing shows as extra;
     // Build your own starts at 0.
-    // Growth includes the Essentials website, so it starts there; leaving Growth drops that website again.
+    // The website starts at what the package includes: Essentials for Growth, the one-page site for Micro
+    // (value 0, shown as "One-page (included)"), none for Build your own.
     const webRadio = () => f.elements.namedItem('web') as RadioNodeList;
     let lastPkg = radio('pkg');
     f.querySelectorAll<HTMLInputElement>('input[name="pkg"]').forEach((r) =>
       r.addEventListener('change', () => {
         const k = P.packages[r.value];
         el('licences').value = String(k ? k.licences : 0);
-        if (r.value === 'growth') webRadio().value = '39';
-        else if (lastPkg === 'growth' && webRadio().value === '39') webRadio().value = '0';
+        if (r.value !== lastPkg) webRadio().value = r.value === 'growth' ? '39' : '0';
         lastPkg = r.value;
       }),
     );
