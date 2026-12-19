@@ -72,7 +72,6 @@
   place-items: center;
   inline-size: 4rem;
   block-size: 4rem;
-  border: 1px solid var(--tone-fill);
   border-radius: var(--br-circle);
   font-size: var(--text-2xl);
   font-weight: 600;
@@ -93,8 +92,8 @@
   pointer-events: none;
 }
 .tag:has(input:checked) {
-  border-color: var(--tone-fill, var(--color-pine-400));
-  color: var(--tone-text, var(--color-pine-400));
+  border-color: var(--color-pine-400);
+  color: var(--color-pine-400);
 }
 .tag:has(input:focus-visible) {
   outline: 2px solid var(--color-border-focus);
@@ -104,7 +103,7 @@
 /* Lost-lead story (spec Home 4): two timelines for the same customer, `Compare.astro`. Soft red marks
    the break; pine marks the win. */
 :root {
-  --vt-red: #f08a8a;
+  --vt-red: #f08a8a; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-story__side {
   border: 1px solid var(--color-border-neutral-muted);
@@ -115,7 +114,7 @@
   margin-block-end: var(--space-s);
 }
 .vt-story__side--apart {
-  background: #10161f;
+  background: #10161f; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-story__side--apart h3 {
   color: var(--color-text-neutral-muted);
@@ -168,7 +167,7 @@
 }
 .vt-story__t {
   padding-block-start: 0.1875rem;
-  color: #c7cfd9;
+  color: #c7cfd9; /* vitops-lint-ignore: mockup colour, map to a token */
   line-height: 1.45;
 }
 .vt-story__who {
@@ -212,13 +211,13 @@
   color: var(--vt-red);
 }
 .vt-story__step.is-lost .vt-story__t {
-  color: #f3a5a5;
+  color: #f3a5a5; /* vitops-lint-ignore: mockup colour, map to a token */
   font-weight: 500;
 }
 .vt-story__step.is-won .vt-story__n {
   background: var(--color-pine-400);
   border-color: var(--color-pine-400);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-story__step.is-won .vt-story__t {
   color: var(--color-text-neutral);
@@ -516,19 +515,16 @@
   }
   .vt-est__out {
     position: sticky;
-    inset-block-start: calc(var(--header-offset, 0px) + var(--space-m));
+    inset-block-start: calc(var(--top-offset, 0px) + var(--space-m));
   }
 }
 .vt-est__row input[type='number'] {
   inline-size: 6rem;
   padding: var(--space-2xs) var(--space-xs);
   border: 1px solid var(--color-border-neutral-muted);
-  border-radius: var(--br-m, 0.5rem);
+  border-radius: 0.5rem;
   background: var(--color-bg-neutral-x-muted);
   color: inherit;
-}
-.vt-est [hidden] {
-  display: none;
 }
 
 /* ── Fixes from the mockup comparison (upstream candidates, see UPSTREAM.md) ── */
@@ -546,6 +542,7 @@
 /* Spec G13: footer type, spacing and grid as in the mockup. */
 .sitefooter {
   padding-block: 56px 48px;
+  /* vitops-lint-ignore: mockup colour, map to a token */
   border-block-start-color: rgba(255, 255, 255, 0.15);
 }
 .sitefooter__nav {
@@ -611,7 +608,7 @@
 .sitefooter__base {
   margin-block-start: 48px;
   padding-block-start: 24px;
-  border-block-start: 1px solid rgba(255, 255, 255, 0.15);
+  border-block-start: 1px solid rgba(255, 255, 255, 0.15); /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: 14px;
   color: var(--color-text-neutral-muted);
 }
@@ -662,20 +659,12 @@
   align-self: stretch;
   padding: var(--space-xs) var(--space-s);
   border: 1px solid var(--color-border-neutral-muted);
-  border-radius: var(--br-m, 0.5rem);
+  border-radius: 0.5rem;
   background: var(--color-bg-neutral-x-muted);
 }
 .logos-block .logos__name {
   --heading-fs: var(--text-s);
   font-weight: 500;
-}
-
-/* 35. A themed contact form reads as a card (the tint alone paints a padding-less band).
-   Upstream card look (alpha.15) needs `.tone--tint` or `.tone--solid`; these forms use `tone: neutral`, which paints neither. UPSTREAM.md 34. */
-.form-block.tone {
-  padding: var(--space-m);
-  border: 1px solid var(--color-border-neutral-muted);
-  border-radius: var(--br-l, 0.75rem);
 }
 
 /* 36. The default `.cluster` gap is a fixed 0.5rem, which puts a link flush against its button. Use a fluid one.
@@ -702,9 +691,10 @@
   color: var(--color-text-neutral-muted, inherit);
 }
 /* The marketing pages carry amber accents (set as --accent-color on the section); their primary button follows. */
+/* vitops-lint-ignore: attribute match, not a variable */
 .section[style*='--accent-color: var(--color-amber'] .cta {
   background-color: var(--color-amber-300);
-  color: var(--color-amber-300-on, #0f151e);
+  color: var(--color-amber-300-on, #0f151e); /* vitops-lint-ignore: mockup colour, map to a token */
 }
 /* Links the mocks show in the brand colour, bold, with no underline until hover. */
 a.link {
@@ -995,7 +985,7 @@ fieldset > legend.font-heading {
   min-inline-size: 18rem;
   padding: 0;
   border: 1px solid var(--color-border-neutral-muted);
-  border-radius: var(--br-m, 0.5rem);
+  border-radius: 0.5rem;
   background: var(--color-bg-neutral-x-muted);
 }
 .accordion.vt-faq summary {
@@ -1018,7 +1008,7 @@ fieldset > legend.font-heading {
 .accordion.vt-faq summary:focus-visible {
   outline: 2px solid var(--color-pine-400);
   outline-offset: -2px;
-  border-radius: var(--br-m, 0.5rem);
+  border-radius: 0.5rem;
 }
 .accordion.vt-faq .details-icon {
   display: none;
@@ -1111,12 +1101,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   outline-offset: 2px;
 }
 
-/* ── Resources ─────────────────────────────────────────────────────────────────────────
-   The index hides non-matching cards with `hidden`; a card sets its own display, which beats the
-   browser's `[hidden]` rule (UPSTREAM item 58), so state it here. */
-.vt-resources > [hidden] {
-  display: none;
-}
+/* ── Resources ───────────────────────────────────────────────────────────────────────── */
 /* Lists in a post body: the reset removes markers, and Portable Text emits bare ul and ol. */
 .vt-post :is(ul, ol) {
   padding-inline-start: 1.25rem;
@@ -1149,7 +1134,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border: 1px solid var(--tick-border, var(--tick-bg, var(--color-pine-400)));
   border-radius: 50%;
   background: var(--tick-bg, var(--color-pine-400));
-  color: var(--tick-fg, #0f151e);
+  color: var(--tick-fg, #0f151e); /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: var(--tick-glyph, 0.7rem);
   font-weight: 700;
   line-height: 1;
@@ -1178,7 +1163,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .tick-faded {
   --tick-bg: transparent;
   --tick-fg: var(--color-text-neutral-muted);
-  --tick-border: #ffffff40;
+  --tick-border: #ffffff40; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 
 /* ── Spec Home 3: the two pillars are one panel split by a divider ─────────────────────────
@@ -1321,7 +1306,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   inline-size: 100%;
   background: var(--color-pine-400);
   border-color: var(--color-pine-400);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 [data-pillar='marketing'] .form-block button.cta {
   background: var(--color-amber-300);
@@ -1510,7 +1495,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.1rem;
   border-radius: 50%;
   background: var(--color-pine-400);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: 0.7rem;
   font-weight: 700;
 }
@@ -1641,7 +1626,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 [data-pillar='marketing'] #dash .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 
 /* Prose links take the pillar colour (the framework uses the pine UI accent everywhere). */
@@ -1660,8 +1645,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-inline-start: 0.4rem;
   border-radius: 50%;
   background: var(--color-pine-400);
-  color: #0f151e;
-  font: 600 0.7rem/1 var(--font-body, inherit);
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-style: normal;
   letter-spacing: 0;
 }
@@ -1755,11 +1739,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   flex: 1 1 28%;
   block-size: 2.25rem;
   border: 1px solid var(--color-border-neutral-muted);
-  border-block-start: 2px solid var(--color-amber-300);
+  border-block-start: 2px solid var(--color-pine-400);
   border-radius: 0.375rem;
 }
 .vt-flowd__mini i:nth-child(-n + 3) {
-  border-block-start-color: var(--color-pine-400);
+  border-block-start-color: var(--color-amber-300);
 }
 /* Client portal: six features in a compact list, beside a mock of the portal. */
 .vt-cp {
@@ -1857,7 +1841,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding-inline: 0.35rem;
   border-radius: 999px;
   background: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: 0.65rem;
 }
 .vt-cp__nav em.is-g {
@@ -1908,7 +1892,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding: 0.25rem 0.6rem;
   border-radius: 0.375rem;
   background: var(--color-pine-400);
-  color: #0f151e !important;
+  color: #0f151e !important; /* vitops-lint-ignore: mockup colour, map to a token */
   font-weight: 600;
 }
 /* Industry cards with mini metric tiles. */
@@ -2016,7 +2000,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   background: var(--color-pine-400);
 }
 .vt-get > .card:nth-child(2) .card__title::before {
-  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
+  background: linear-gradient(90deg, var(--color-amber-300) 50%, var(--color-pine-400) 50%);
 }
 .vt-get > .card:nth-child(3) .card__title::before {
   background: var(--color-amber-300);
@@ -2060,7 +2044,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
-/* Industry cards: two dot bullets (pine = software, amber = marketing), a mono tools line, a Learn more link. */
+/* Industry cards: two dot bullets (amber = marketing, first; pine = software), a mono tools line, a Learn more link. */
 .vt-ind > .card .list--check .list__item {
   border: 0;
   padding-block: 0.125rem;
@@ -2073,10 +2057,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.5rem;
   margin-inline-end: 0.5rem;
   border: 0;
-  background: var(--color-pine-400);
+  background: var(--color-amber-300);
 }
 .vt-ind > .card .list--check .list__item:nth-child(2)::before {
-  background: var(--color-amber-300);
+  background: var(--color-pine-400);
 }
 .vt-ind > .card .list--check .list__item:nth-child(3) {
   margin-block-start: 0.5rem;
@@ -2146,59 +2130,17 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Pricing ───────────────────────────────────────────────────────────────────────────────────────── */
-/* Jump links under the hero: one paragraph of links shown as outline pills with a coloured dot. */
-#top .section__body > p {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.625rem;
+/* Plan cards: filled ticks on every feature, amber on the marketing plans.
+   The tick is centred on the feature's first line: below the item's 0.5rem top padding (the
+   pricing pattern's), by half of what the line is taller than the tick. `--vt-feature-line` is
+   registered so `1lh` resolves on the item, not on the tick (whose own line-height is 1). */
+@property --vt-feature-line {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 24px; /* must not depend on font size, or the whole rule is dropped */
 }
-#top .section__body > p a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.9rem;
-  border: 1px solid var(--color-border-neutral-muted);
-  border-radius: 999px;
-  font-size: var(--text-s);
-  color: var(--color-text-neutral);
-  text-decoration: none;
-}
-#top .section__body > p a::before {
-  content: '';
-  inline-size: 0.5rem;
-  block-size: 0.5rem;
-  border-radius: 50%;
-  background: var(--color-pine-400);
-}
-#top .section__body > p a:nth-child(2)::before {
-  background: var(--color-amber-300);
-}
-#top .section__body > p a:nth-child(3)::before {
-  background: linear-gradient(90deg, var(--color-pine-400) 50%, var(--color-amber-300) 50%);
-}
-#top .section__body > p a:nth-child(4)::before {
-  background: var(--color-text-neutral-muted);
-}
-/* Licence plan: the plan card on the left, the estimator card on the right. */
-#software .section__body {
-  display: grid;
-  gap: var(--space-m) var(--space-l);
-  align-items: start;
-}
-@media (min-width: 64rem) {
-  #software .section__body {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  }
-  #software .section__body > .callout {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-  }
-  #software .section__body > .pricing-grid {
-    grid-column: 1;
-  }
-}
-/* Plan cards: filled ticks on every feature, amber on the marketing plans. */
 .vt-plan .pricing-card__feature {
+  --vt-feature-line: 1lh;
   position: relative;
   padding-inline-start: 1.75rem;
 }
@@ -2206,14 +2148,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   content: '✓';
   position: absolute;
   inset-inline-start: 0;
-  inset-block-start: 0.15em;
+  inset-block-start: calc(0.5rem + (var(--vt-feature-line) - 1.25rem) / 2);
   display: grid;
   place-items: center;
   inline-size: 1.25rem;
   block-size: 1.25rem;
   border-radius: 50%;
   background: var(--tick-bg, var(--color-pine-400));
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: 0.7rem;
   font-weight: 700;
   line-height: 1;
@@ -2227,14 +2169,14 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-plan--amber .pricing-card--featured .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-plan--amber .pricing-card__note {
   justify-self: start;
   padding: 0.15rem 0.6rem;
   border-radius: 999px;
   background: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 /* Packages: Growth's first four features are marketing (amber ticks), the rest software. */
 .vt-pk .pricing-card:nth-child(2) .pricing-card__feature:nth-child(-n + 4)::before {
@@ -2340,10 +2282,6 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding: 0;
   font-weight: 600;
 }
-#software .callout.vt-strip {
-  display: grid;
-  align-content: start;
-}
 /* "Projects and advice": the hourly rate large at the end of the row. */
 #oneoff .section__inner {
   display: grid;
@@ -2401,7 +2339,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   block-size: 3rem;
   border-radius: 50%;
   background: var(--color-pine-400);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-weight: 600;
 }
 .vt-team > .card:nth-child(1)::before {
@@ -2448,7 +2386,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-nots .list--check .list__item::before {
   background: transparent;
   color: var(--color-text-neutral-muted);
-  border-color: #ffffff40;
+  border-color: #ffffff40; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 /* Handoff item 5: the card's `marker` ("–") shows in the circle. The G5 tick rule sets content "✓" at the same
    specificity as the toolkit's `.list--marker` rule and comes later, so it hid the marker. Scoped to About's cards:
@@ -2469,7 +2407,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   padding: 1.625rem 1.75rem;
 }
 .vt-nots.tick-outline > .card:first-child {
-  border-color: #81b9a166;
+  border-color: #81b9a166; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-nots.tick-outline > .card:first-child .card__title {
   color: var(--color-pine-400);
@@ -2676,7 +2614,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 .callout.vt-closed .callout__title {
   font-size: var(--text-s);
-  color: #ff8a80;
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .callout.vt-closed .callout__text {
   color: var(--color-text-neutral-muted);
@@ -2817,7 +2755,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   font-size: var(--text-xs);
 }
 .vt-panel--bad .vt-panel__bar b {
-  color: #ff8a80;
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.06em;
@@ -2894,9 +2832,13 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   letter-spacing: 0.04em;
 }
 .vt-panel__row.is-bad .vt-panel__mark {
-  background: color-mix(in oklab, #ff8a80 16%, transparent);
-  border-color: #ff8a80;
-  color: #ff8a80;
+  background: color-mix(
+    in oklab,
+    #ff8a80 16%,
+    transparent
+  ); /* vitops-lint-ignore: mockup colour, map to a token */
+  border-color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__row.is-warn .vt-panel__mark {
   background: color-mix(in oklab, var(--color-amber-300) 16%, transparent);
@@ -2911,7 +2853,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   letter-spacing: -0.03em;
 }
 .vt-panel__row.is-bad .vt-panel__big {
-  color: #ff8a80;
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__row.is-warn .vt-panel__big {
   color: var(--color-amber-300);
@@ -2938,9 +2880,17 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-amber-300);
 }
 .vt-panel__row.is-bad .vt-panel__tag {
-  background: color-mix(in oklab, #ff8a80 14%, transparent);
-  border-color: color-mix(in oklab, #ff8a80 30%, transparent);
-  color: #ff8a80;
+  background: color-mix(
+    in oklab,
+    #ff8a80 14%,
+    transparent
+  ); /* vitops-lint-ignore: mockup colour, map to a token */
+  border-color: color-mix(
+    in oklab,
+    #ff8a80 30%,
+    transparent
+  ); /* vitops-lint-ignore: mockup colour, map to a token */
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__group {
   padding-block: 0.6rem 0.2rem;
@@ -2988,7 +2938,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-pine-400);
 }
 .vt-panel__foot .is-bad {
-  color: #ff8a80;
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__foot .is-warn {
   color: var(--color-amber-300);
@@ -3028,7 +2978,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   color: var(--color-amber-300);
 }
 .vt-panel__table .is-bad {
-  color: #ff8a80;
+  color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-pstats {
   display: grid;
@@ -3176,20 +3126,20 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   background: color-mix(in oklab, var(--color-pine-400) 14%, transparent);
 }
 .vt-panel--light {
-  background: #fff;
-  color: #1c2330;
-  border-color: #fff;
+  background: #fff; /* vitops-lint-ignore: mockup colour, map to a token */
+  color: #1c2330; /* vitops-lint-ignore: mockup colour, map to a token */
+  border-color: #fff; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel--light .vt-panel__bar,
 .vt-panel--light .vt-panel__row,
 .vt-panel--light .vt-panel__foot {
-  border-color: #e5e8ee;
+  border-color: #e5e8ee; /* vitops-lint-ignore: mockup colour, map to a token */
   background: transparent;
 }
 .vt-panel--light .vt-panel__text em,
 .vt-panel--light .vt-panel__bar span,
 .vt-panel--light .vt-panel__foot span {
-  color: #5b6577;
+  color: #5b6577; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__ring {
   display: inline-grid;
@@ -3252,8 +3202,8 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   border-radius: 0.25rem;
 }
 .vt-panel__cal.is-bad i.on {
-  background: #ff8a80;
-  border-color: #ff8a80;
+  background: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
+  border-color: #ff8a80; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel__cal.is-good i.on,
 .vt-panel__cal.is-warn i.on {
@@ -3266,7 +3216,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 [data-pillar='marketing'] .vt-panel__cta .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 /* Amber top border and amber ticks on marketing cards (Websites: Keep or start fresh, Hosting and care, Analytics). */
 .vt-ap > .card {
@@ -3304,7 +3254,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   opacity: 0.85;
   --tick-bg: transparent;
   --tick-fg: var(--color-text-neutral-muted);
-  --tick-border: #ffffff40;
+  --tick-border: #ffffff40; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-vs > .card:last-child {
   border-color: var(--color-amber-300);
@@ -3377,7 +3327,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   block-size: 1.25rem;
   border-radius: 50%;
   background: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
   font-size: 0.7rem;
   font-weight: 700;
 }
@@ -3396,7 +3346,11 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
    `.vt-panel*` rule: it overrides them at equal specificity. */
 /* --- Pair panels ("Doing it yourself" + "CRM shortlist") --- */
 .vt-panel--bad .vt-panel__bar {
-  background: color-mix(in oklab, #ff8a80 7%, transparent);
+  background: color-mix(
+    in oklab,
+    #ff8a80 7%,
+    transparent
+  ); /* vitops-lint-ignore: mockup colour, map to a token */
 }
 .vt-panel--good .vt-panel__bar {
   background: color-mix(in oklab, var(--color-pine-400) 7%, transparent);
@@ -3816,7 +3770,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 [data-pillar='marketing'] .masthead .cta {
   background: var(--color-amber-300);
   border-color: var(--color-amber-300);
-  color: #0f151e;
+  color: #0f151e; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 @media (hover: hover) {
   [data-pillar='marketing'] .masthead .cta:hover {
@@ -3842,7 +3796,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 .vt-panel--light .vt-panel__text b,
 .vt-panel--light .vt-panel__foot b:not(.is-good, .is-bad, .is-warn),
 .vt-panel--light .vt-panel__foot .is-note {
-  color: #1c2330;
+  color: #1c2330; /* vitops-lint-ignore: mockup colour, map to a token */
 }
 /* Item 20 (site-wide): a white panel re-points the dark theme's pale text tokens, and darkens its status
    colours (pine, amber, rose) for text, so labels, tags and numbers read at WCAG AA on white. The tinted

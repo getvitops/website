@@ -1,0 +1,25 @@
+# Deploys the `stage` branch to the stage worker (<name>-stage, and stage.<domain> once the
+# domain is routed). Stage is a copy of production for trying a change before it ships; production
+# deploys from `main` (deploy.yml).
+#
+# Required repo secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
+name: Deploy stage
+
+on:
+  push:
+    branches: [stage]
+
+concurrency:
+  group: deploy-stage
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    uses: getvitops/design-system/.github/workflows/site-deploy-emdash.yml@37372ecb3a0075c806eaea1c1e0324cfd78807ce # main 2026-12-06: v1 predates site-env (stage)
+    with:
+      environment: stage
+      site-env: stage
+      health-check-url: 'https://stage.vitops.ca'
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

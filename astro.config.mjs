@@ -1,7 +1,6 @@
-import { cacheCloudflare } from '@astrojs/cloudflare/cache';
 import react from '@astrojs/react';
 import { cloudflareEmail } from '@emdash-cms/cloudflare/plugins';
-import vitops from '@getvitops/astro';
+import vitops, { i18nFromConfig } from '@getvitops/astro';
 import { resolveOrganizationName } from '@getvitops/astro/routes';
 import { vitopsEmdash, vitopsHosting } from '@getvitops/emdash';
 import { defineConfig } from 'astro/config';
@@ -15,6 +14,11 @@ import config from './vitops.json' with { type: 'json' };
 // "EmDash plugin as the design-system editing surface".
 const organizationName = resolveOrganizationName(config) ?? 'My EmDash Site';
 
+// Which environment this build is for: `production` (main, deploy.yml) or `stage` (the stage
+// branch, deploy-stage.yml sets VITOPS_SITE_ENV=stage). It picks site.environments.<env> for
+// canonicals and robots, and stops a stage worker's design-system edits being pushed to main.
+const siteEnv = process.env.VITOPS_SITE_ENV ?? 'production';
+
 // Hosting seam: adapter + EmDash database/storage for the configured target.
 // Default 'cloudflare' (Workers + D1 + R2 — see wrangler.jsonc / src/worker.ts).
 // To move to a Node host (VPS / docker-compose / k8s) later:
@@ -22,7 +26,7 @@ const organizationName = resolveOrganizationName(config) ?? 'My EmDash Site';
 // then pass { target: 'node' } here (or set the HOSTING env var, which wins).
 // Content lives in the database and media in storage, so switching hosts is a
 // data migration, not a rewrite — see README "Hosting".
-const { adapter, database, storage } = await vitopsHosting();
+const { adapter, database, storage, cache, routeRules } = await vitopsHosting();
 
 export default defineConfig({
   output: 'server',
@@ -33,7 +37,16 @@ export default defineConfig({
   // Public pages render on demand and are cached at the edge (Workers Cache). EmDash tags each
   // response from the content it read and purges those tags when an editor publishes, so a
   // publish is visible on the next request with no build. See AGENTS.md.
-  cache: { provider: cacheCloudflare() },
+  cache,
+  // The toolkit's route rules, including `/_emdash/[...path]` (maxAge 0) so the admin and API never
+  // reach the edge cache (@getvitops/emdash 2.0.0-alpha.20).
+  routeRules,
+  // The build's environment, for Layout.astro: anything but production is noindex in code, because
+  // a stage sync copies production's `site:staging = false` setting over stage's.
+  vite: { define: { 'import.meta.env.VITOPS_SITE_ENV': JSON.stringify(siteEnv) } },
+  // English at /, French under /fr (site.locales). Stated here because EmDash reads `i18n` in its
+  // own setup hook, before vitops() could derive it.
+  i18n: i18nFromConfig(config),
   image: {
     layout: 'constrained',
     responsiveStyles: true,
@@ -61,15 +74,22 @@ export default defineConfig({
       // through Cloudflare Email Sending (the EMAIL binding in wrangler.jsonc).
       // Magic link is how an editor gets into a site whose database was copied
       // from another origin: a passkey only works at the origin it was
-      // registered on, so a dev database refreshed from prod
-      // (the sync-dev workflow) would otherwise lock everyone out of dev. The
+      // registered on, so a stage database copied from prod
+      // (`vitops setup stage`, sync-stage.yml) would otherwise lock everyone out of stage. The
       // cloned users already exist, so the same email signs in on both origins.
       // `from` must be on a domain onboarded with Cloudflare Email Sending —
       // `npx vitops email setup send.<your-domain>` — and is usually the
       // subdomain, not the apex (see AGENTS.md's "Sender-domain onboarding").
       // Without it, magic link answers "Email is not configured".
       plugins: [
-        vitopsEmdash({ designSystemEditor: { config } }),
+        vitopsEmdash({
+          designSystemEditor: { config, siteEnv },
+          // /fr/confidentialite etc.: legal documents generated from site.legal, per language. An
+          // English entry at /privacy or /terms still wins over the generated document.
+          legal: true,
+          // site.notifications.persist: the Leads admin page (search, export, erase submissions).
+          leads: Boolean(config.site?.notifications?.persist),
+        }),
         cloudflareEmail({
           from: { email: 'cms@send.vitops.ca', name: organizationName },
         }),
@@ -95,7 +115,7 @@ export default defineConfig({
       // there instead of a bare design-system.json. legal/fonts/search/ads/
       // reviews all read the same file (see AGENTS.md's "Client onboarding").
       css: { format: 'tailwind', inject: false, input: 'vitops.json' },
-      site: { input: 'vitops.json' },
+      site: { input: 'vitops.json', siteEnv },
       // Writes design-manifest.json + editor assets to public/vitops/ for the
       // EmDash /design-system admin page (without loading the editor publicly).
       editorManifest: true,
