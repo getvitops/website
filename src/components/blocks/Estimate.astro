@@ -127,7 +127,7 @@ const marketing: [string, string, string, string?][] = [
             </label>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
               <span>Licences</span>
-              <input type="number" name="licences" value="10" min="0" max="1000" inputmode="numeric" />
+              <input type="number" name="licences" value="0" min="0" max="1000" inputmode="numeric" />
             </label>
           </fieldset>
 
@@ -209,6 +209,7 @@ const marketing: [string, string, string, string?][] = [
       const itOn = !startup && !growth ? checked('mit') : true;
       show('[data-row="mit"]', own);
       show('[data-row="web"]', !startup);
+      show('[data-web="0"]', !growth);
       show('[data-row="bp"]', !growth);
       f.querySelectorAll<HTMLElement>('[data-own]').forEach((s) => {
         s.textContent = growth ? s.dataset.growth || s.dataset.own || '' : s.dataset.own || '';
@@ -295,11 +296,18 @@ const marketing: [string, string, string, string?][] = [
       );
     }
 
-    // Picking a package starts the licence count at what the package includes, so nothing shows as extra.
+    // Picking a package starts the licence count at what the package includes, so nothing shows as extra;
+    // Build your own starts at 0.
+    // Growth includes the Essentials website, so it starts there; leaving Growth drops that website again.
+    const webRadio = () => f.elements.namedItem('web') as RadioNodeList;
+    let lastPkg = radio('pkg');
     f.querySelectorAll<HTMLInputElement>('input[name="pkg"]').forEach((r) =>
       r.addEventListener('change', () => {
         const k = P.packages[r.value];
-        if (k) el('licences').value = String(k.licences);
+        el('licences').value = String(k ? k.licences : 0);
+        if (r.value === 'growth') webRadio().value = '39';
+        else if (lastPkg === 'growth' && webRadio().value === '39') webRadio().value = '0';
+        lastPkg = r.value;
       }),
     );
     f.addEventListener('input', draw);
@@ -310,7 +318,8 @@ const marketing: [string, string, string, string?][] = [
         const ex = P.examples[b.dataset.ex || ''];
         if (!ex) return;
         (f.elements.namedItem('pkg') as RadioNodeList).value = ex.pkg;
-        (f.elements.namedItem('web') as RadioNodeList).value = '0';
+        (f.elements.namedItem('web') as RadioNodeList).value = ex.pkg === 'growth' ? '39' : '0';
+        lastPkg = ex.pkg;
         for (const id of ['seo', 'bp', 'dir', 'rev', 'soc', 'ads', 'dash'])
           el(id).checked = false;
         el('mit').checked = true;
