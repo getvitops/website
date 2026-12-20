@@ -121,9 +121,9 @@ const marketing: [string, string, string, string?][] = [
           </fieldset>
 
           <fieldset class="vt-est__panel rhythm" data-group="it">
-            <legend class="font-heading text-pine-400">Managed software</legend>
+            <legend class="font-heading text-pine-400">Managed Software</legend>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s" data-row="mit">
-              <span><input type="checkbox" name="mit" /> Managed software, $4 per licence</span>
+              <span><input type="checkbox" name="mit" /> Managed Software, $4 per licence</span>
               <span class="text-neutral-muted">No minimum</span>
             </label>
             <label class="vt-est__row flex flex-wrap items-center justify-between gap-s">
@@ -251,9 +251,9 @@ const marketing: [string, string, string, string?][] = [
       } else if (itOn) {
         const it = licences * P.perLicence;
         monthly += it;
-        lines.push([`Managed software, ${licences} licences`, it]);
+        lines.push([`Managed Software, ${licences} licences`, it]);
         setup += P.itSetup;
-        notes.push('Managed software setup is waived with a yearly commitment.');
+        notes.push('Managed Software setup is waived with a yearly commitment.');
       }
       if (!own) notes.push('Email licences are billed at the vendor’s price.');
       notes.push('Taxes extra. Your final quote may differ.');

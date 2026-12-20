@@ -9,7 +9,7 @@ export const KIND_LABELS: Record<string, string> = {
 };
 
 export const TOPIC_LABELS: Record<string, string> = {
-  'managed-software': 'Managed software',
+  'managed-software': 'Managed Software',
   'digital-marketing': 'Digital marketing',
   funding: 'Funding',
 };

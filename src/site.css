@@ -3905,3 +3905,15 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   -webkit-backdrop-filter: blur(16px) saturate(1.4);
   backdrop-filter: blur(16px) saturate(1.4);
 }
+
+/* Phones: keep small labels at 12px or more ("(optional)" on forms, the sample portal and flow labels,
+   the home page story tags). They measured 10.4 to 11.2px at 375px wide. */
+@media (max-width: 40rem) {
+  .form-group__label .form-group__optional,
+  .vt-flows__arrow span,
+  .vt-flows__out .vt-flows__tick,
+  .vt-cp__main .vt-cp__h,
+  .vt-story__step .vt-story__who {
+    font-size: 0.75rem;
+  }
+}

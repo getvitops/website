@@ -4,7 +4,7 @@
 
 /** Service pages (path slug to schema.org Service name). */
 export const SERVICE_NAMES: Record<string, string> = {
-  'managed-software': 'Managed software',
+  'managed-software': 'Managed Software',
   'software-selection-setup': 'Business software selection and setup',
   'connected-software': 'Connected business software',
   'joining-and-leaving': 'Employee account onboarding and offboarding',
