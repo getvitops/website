@@ -2044,7 +2044,7 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
 }
 
 /* ── Industries ────────────────────────────────────────────────────────────────────────────────────── */
-/* Industry cards: two dot bullets (amber = marketing, first; pine = software), a mono tools line, a Learn more link. */
+/* Industry cards: two dot bullets (pine = marketing, first; amber = software; swapped 2026-12-19 to match the pillar colours), a mono tools line, a Learn more link. */
 .vt-ind > .card .list--check .list__item {
   border: 0;
   padding-block: 0.125rem;
@@ -2057,10 +2057,10 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-block-start: 0.5rem;
   margin-inline-end: 0.5rem;
   border: 0;
-  background: var(--color-amber-300);
+  background: var(--color-pine-400);
 }
 .vt-ind > .card .list--check .list__item:nth-child(2)::before {
-  background: var(--color-pine-400);
+  background: var(--color-amber-300);
 }
 .vt-ind > .card .list--check .list__item:nth-child(3) {
   margin-block-start: 0.5rem;
