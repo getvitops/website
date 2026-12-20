@@ -19,7 +19,7 @@ export const SERVICE_NAMES: Record<string, string> = {
   'software-productivity': 'Microsoft 365 and Google Workspace setup',
   'software-bookkeeping-payroll': 'Bookkeeping and payroll software setup',
   'software-job-tracking': 'Field service and job tracking software setup',
-  'digital-marketing': 'Digital marketing',
+  'digital-marketing': 'Digital Marketing',
   websites: 'Web design and website care',
   ads: 'Google and Meta ads management',
   'seo-ai-search': 'SEO and AI search optimization',
