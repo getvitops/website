@@ -3899,3 +3899,9 @@ fieldset.form-group > .custom-check:has(input:focus-visible) {
   margin-inline-start: auto;
   min-inline-size: 0;
 }
+
+/* Sticky header: the glass masthead is 72% opaque, so page text showed through it. Blur what scrolls behind. */
+.masthead--glass {
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+}
