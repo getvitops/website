@@ -160,6 +160,66 @@ content path.
     a `head` slot, which the scaffolded layout lacks. **Fix:** ship a post layout and list block, fill the dates and
     author (from the byline) in the emitted `BlogPosting`, and give the Portable Text output a documented class.
 
+### Blocks without an `@getvitops/astro` component (2026-12-05)
+
+61. **Most `@getvitops/emdash` blocks have no standalone Astro component.** Checked against `blockComponents` in
+    `emdash/src/astro/index.ts`. Only 12 of the 28 blocks are thin adapters over an `@getvitops/astro` component:
+    `location` (`LocationPage`), `entries`, `form` (`ContactForm`), `tabs`, `reviews` (`Carousel`, `Marquee`,
+    `ReviewCard`, `Subgrid`), `gallery`, `carousel`, `marquee`, `nav` (`SiteNav`), `tree`, `cards` (`Cards`,
+    `Subgrid`) and `stats` (`Counter`). The rest:
+    - **Half-split (3).** `hero` imports only `ScrollCue`; `accordion` and `testimonial` import only the JSON-LD
+      schema (`schemas/FAQ`, `schemas/Review`). The visible markup is duplicated inside the block.
+    - **Markup only (8).** `actionLink`, `badges`, `callout`, `details`, `embed`, `logos`, `pricing` and `steps` are
+      framework CSS classes written inside the block renderer. No Astro component exists for a non-EmDash site.
+    - **Bare web component (3).** `banner` (`wc-dismissable`), `copyButton` (`wc-copy`) and `imageCompare`
+      (`wc-image-compare`) emit the element directly, with no typed-props wrapper.
+    - **Structural, fine as is (2 plus `section`).** `band` and `widgetArea` (and `vitops_section` in
+      `blockTypeComponents`) depend on Portable Text and EmDash widget areas, so they belong in the plugin.
+
+    Name clashes to avoid: `astro/Details.astro` is a nav dropdown (`label` plus `items`), not the `vitops_details`
+    block's native `<details>`; `astro/Stepper.astro` is a one-step-at-a-time form, not `vitops_steps` (an `<ol>` on
+    the `.steps` pattern). **Effect:** those patterns are not reusable outside EmDash (Astro-only, Bricks, plain
+    CSS) and do not appear in `vitops docs components`, so the "diff your markup against the component list" step
+    cannot find them. **Fix:** move the markup-only and half-split renderers into `@getvitops/astro/components`
+    (`Callout`, `Pricing`, `Steps`, `Logos`, `Badges`, `Banner`, and the visible parts of `Hero`, `Accordion` and
+    `Testimonial`), leaving each block a field-mapping adapter like the 12 above. Bare web-component blocks can
+    follow, lower priority. File upstream through the `vitops-report-issue` skill.
+
+### Prod-first and the stage CLI, alpha.17 (2026-12-12)
+
+Found while moving this site to prod-first with `vitops setup stage` and the `db … --target stage`
+commands. File through the `vitops-report-issue` skill.
+
+62. **`vitops setup stage` names resources from `package.json`, everything else from `wrangler.jsonc`.**
+    `setup stage` uses `projectName()` (the package name, here `vitops-website`) for `<name>-stage` and
+    `<name>-media-stage`, and for the stage `defaultUrl`. `db copy`, `guard-stage` and
+    `emdash wrangler --env stage` derive the stage database from wrangler's `database_name` and the worker
+    name (`vitops-ca-v2`). When they differ, `setup stage` creates `vitops-website-stage` and every later
+    command looks for `vitops-ca-v2-stage`, which does not exist. **Workaround here:** renamed the
+    package to `vitops-ca-v2`. **Fix:** derive the stage names from wrangler in `setup stage` too, or
+    refuse when the package name and the wrangler names disagree.
+63. **The generated stage workflows call `@v1`, which has no stage support.** `deploy-stage.yml` passes
+    `site-env: stage` to `site-deploy-emdash.yml@v1`, but the `v1` tag predates that input, and
+    `site-sync-stage.yml` does not exist at `v1`. The first stage push fails. **Workaround here:** both
+    pinned to design-system `main@37372ec`. **Fix:** move `v1` (or cut `v2`) when the scaffold starts
+    depending on a new input.
+64. **No stage-to-prod path for content.** The CLI copies prod → stage only. A large change that needs
+    content or schema edits must be done twice (stage, then prod) by hand or by a site script. **Ask:** a
+    `vitops emdash schema diff|apply --from stage --to prod` (the promote workflow's schema diff, as a
+    command) and a way to replay selected entries, behind the production approval.
+65. **`db copy --target stage` does not look the stage database up by name.** Without `STAGE_D1_ID` in
+    the environment it fails with "The target database id is not set.", while `emdash wrangler --env
+    stage` finds the same database through `wrangler d1 info`. Make them agree.
+66. **Media is skipped silently without R2 S3 keys.** `setup stage` copied the database and printed
+    "Skipped media", leaving every image broken on stage. With few objects, `wrangler r2 object get/put`
+    (or the R2 REST API with the Cloudflare token the command already has) would do. Copied by hand here
+    (2 objects).
+67. **`setup stage` does not mark the fresh copy as synced,** so the first `sync-stage` run and
+    `db guard-stage` report "no sync marker" and need `--force` on a database that is an exact copy.
+    Call `mark-synced` after the initial copy. The guard's messages also still say "Dev".
+68. **`setup stage` rewrites `vitops.json` with `JSON.stringify`,** expanding every inline array. Patch
+    the one key, or run the formatter after.
+
 ## Local block registry
 
 All site-local blocks are `local (frozen)`: they are bespoke site code, not upstream candidates. Add no new `vt_*` types; compose with `vitops_*` blocks, HTML blocks and widget areas instead. Retire one only when its content can be rebuilt from those.

@@ -36,11 +36,9 @@ public/vitops/
 # dotenv environment variable files
 
 # agent skills linked from @getvitops/skills by `skills experimental_sync` (see skills-lock.json)
-# (the `vitops-` and `emdash-` prefixes are reserved for toolkit skills)
+# (the `vitops-` prefix is reserved for toolkit skills)
 .agents/skills/vitops-*
-.agents/skills/emdash-*
 .claude/skills/vitops-*
-.claude/skills/emdash-*
 # `skills experimental_sync` also leaves a duplicate `pnpm-@getvitops+skills-*` link per skill
 .agents/skills/pnpm-*
 .claude/skills/pnpm-*
@@ -54,3 +52,6 @@ mockups-responsive/
 .compare/
 .compare-all/
 .compare-local/
+
+# Database snapshots (vitops emdash db snapshot): contain user and lead data
+.snapshots/

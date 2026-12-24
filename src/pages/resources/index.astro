@@ -12,7 +12,7 @@ if (error) throw error;
 if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 
 const cards = posts.map((post) => {
-  const data = post.data as Record<string, unknown>;
+  const data = post.data as unknown as Record<string, unknown>;
   return {
     href: `/resources/${post.id}`,
     title: String(data.title ?? ''),
@@ -26,7 +26,7 @@ const cards = posts.map((post) => {
 const kinds = [...new Set(cards.map((c) => c.kind))].filter((k) => KIND_LABELS[k]);
 const topics = [...new Set(cards.map((c) => c.topic))].filter((t) => TOPIC_LABELS[t]);
 const description =
-  'Plain-language guides on business software, websites and digital marketing for small businesses in Ontario and across Canada, from the Vitops team.';
+  'Plain-language guides on digital marketing, websites and business software for small businesses in Ontario and across Canada, from the Vitops team.';
 ---
 
 <Layout title="Resources" description={description}>

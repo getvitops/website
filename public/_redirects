@@ -8,6 +8,9 @@
 /pages/* /:splat 301
 /managed-it /managed-software 301
 /business-software /software-selection-setup 301
+# Old pillar slugs, renamed 2026-09-05 (2880a8f); back office folded into the bookkeeping page
+/digital-presence /digital-marketing 301
+/back-office /software-bookkeeping-payroll 301
 
 # Old managed IT services section. No catch-all here: a splat rule outranked the exact rules below on
 # the Workers static assets platform, and these seven are every old page.

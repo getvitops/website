@@ -1,5 +1,5 @@
 {
-  "name": "vitops-website",
+  "name": "vitops-ca-v2",
   "version": "0.0.1",
   "private": true,
   "type": "module",
@@ -10,10 +10,11 @@
     "pull-content": "node scripts/pull-content.mjs",
     "prepare-local-db": "vitops emdash prepare-db",
     "deploy": "vitops email check && node scripts/pull-content.mjs && vitops emdash prepare-db && vitops emdash build && emdash migrate --wrangler-config wrangler.jsonc && wrangler deploy",
-    "deploy:dev": "vitops email check && node scripts/pull-content.mjs && vitops emdash prepare-db && vitops emdash build && node scripts/build-dev-wrangler.mjs && emdash migrate --wrangler-config dist/server/wrangler.dev.json && wrangler deploy --config dist/server/wrangler.dev.json",
-    "init:github": "vitops setup repo",
-    "init:hosting": "vitops setup hosting",
-    "setup": "vitops setup all",
+    "deploy:stage": "VITOPS_SITE_ENV=stage vitops email check && VITOPS_SITE_ENV=stage vitops emdash prepare-db && VITOPS_SITE_ENV=stage vitops emdash build && vitops emdash wrangler --env stage && emdash migrate --wrangler-config dist/server/wrangler.stage.json && wrangler deploy --config dist/server/wrangler.stage.json",
+    "init:github": "vitops repo setup",
+    "init:hosting": "vitops hosting setup",
+    "init:stage": "vitops stage setup",
+    "setup": "vitops setup",
     "typecheck": "astro check",
     "build:css": "vitops generate -i vitops.json -f tailwind -o src/styles",
     "lint:design": "vitops lint -i vitops.json -f tailwind --strict",
@@ -21,35 +22,56 @@
     "prepare": "vp config && playwright cli install --skills && vitops agents sync -i vitops.json"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
-    "@astrojs/react": "^7.1.9",
-    "@emdash-cms/cloudflare": "^1.6.0",
-    "@getvitops/astro": "alpha",
-    "@getvitops/core": "alpha",
-    "@getvitops/emdash": "alpha",
-    "@getvitops/skills": "alpha",
+    "@astrojs/cloudflare": "^14.4.11",
+    "@astrojs/react": "^7.1.10",
+    "@emdash-cms/cloudflare": "^1.7.1",
+    "@getvitops/astro": "9.0.0-alpha.21",
+    "@getvitops/core": "9.0.0-alpha.21",
+    "@getvitops/emdash": "2.0.0-alpha.23",
+    "@getvitops/skills": "0.1.0-alpha.10",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
-    "emdash": "^1.6.0",
+    "astro": "^7.5.0",
+    "emdash": "^1.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@cloudflare/workers-types": "^4.20260702.1",
-    "@getvitops/cli": "alpha",
+    "@getvitops/cli": "9.0.0-alpha.21",
     "@iconify-json/fa7-solid": "^1.2.5",
-    "lighthouse": "^13.6.0",
-    "playwright": "^1.65.1",
-    "skills": "^1.9.0",
+    "lighthouse": "^13.8.0",
+    "playwright": "^1.66.0",
+    "skills": "^1.10.1",
     "typescript": "^6.0.3",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "^4.167.0"
+    "wrangler": "^4.173.1"
   },
-  "packageManager": "pnpm@12.18.0",
+  "devEngines": {
+    "packageManager": [
+      {
+        "name": "pnpm",
+        "version": "12.29.0",
+        "onFail": "download"
+      },
+      {
+        "name": "npm",
+        "onFail": "ignore"
+      }
+    ],
+    "runtime": {
+      "name": "node",
+      "version": "^24.11.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": "^24.11.0"
+  },
+  "packageManager": "pnpm@12.29.0",
   "emdash": {
     "seed": "seed/seed.json"
   }

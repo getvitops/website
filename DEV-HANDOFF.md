@@ -30,6 +30,88 @@ A widget area edit is also live on cached pages only after the toolkit change th
 `vitops_widgetArea` pages with the area's cache hint. Until then, an edit to a shared widget may not
 show until each page is republished.
 
+## Prod-first and the alpha.17 upgrade (2026-12-12)
+
+The site is now prod-first, with a stage worker at https://stage.vitops.ca that is pulled from
+production. `AGENTS.md` ("Branch model") gives the flow. Steps only a person can do:
+
+- **Stage admin:** turn on Settings → General → Staging (so EmDash serves noindex and `Disallow: /`).
+- **Sync secrets:** mint an API token in each admin and store `EMDASH_TOKEN_STAGE` and `EMDASH_TOKEN_PROD`
+  as repo secrets. Then delete `skip-schema: true` from `sync-stage.yml`.
+- **Optional:** add `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` so a sync copies media as well. The first
+  copy was done by hand.
+- **Stage worker secrets:** the Turnstile secret and the CRM tokens are per worker. Turnstile is done
+  (secret rotated and written to prod and stage on 2026-12-13; `vitops turnstile setup --rotate-secret`
+  does the same from alpha.18). The CRM tokens are not on stage yet: run `vp exec vitops crm connect`.
+- **Stage Site URL (alpha.18):** a stage copied before alpha.18 kept production's `site:url` and
+  `emdash:site_url`, so stage magic links and invites point at prod. Check the stage `options` table,
+  or delete both rows (`DELETE FROM options WHERE name IN ('site:url', 'emdash:site_url');` on the
+  stage D1). Copies from now on fix this themselves.
+- **Server-side Google Ads** (`site.ads.google.reporting: "server"`): it does nothing until Google Ads
+  is enabled. Then fill `conversionActionId` and add the `VITOPS_GOOGLE_ADS_CLIENT_ID`,
+  `_CLIENT_SECRET` and `_REFRESH_TOKEN` Worker secrets (the refresh token needs the `datamanager`
+  scope). Run `vp exec vitops ads setup` for the platform-side steps.
+- **Privacy policy (blocks the prod merge):** the lead log stores form submissions for 2 years, and the
+  English `/privacy` entry must say so. The updated text is in `seed/seed.json`. Apply it with
+  `vp exec node scripts/apply-seed-pages.mjs --url=https://stage.vitops.ca --token=<stage token> --slugs=privacy`,
+  check it on stage, then run the same command with the prod URL and token **after** the code deploy. The
+  generated French policy already says this.
+- **Privacy meta description:** the English `/privacy` entry has no SEO description, so it falls back
+  to the tagline (generated legal pages such as `/fr/confidentialite` now carry their own). Fill it in
+  the admin's SEO panel.
+- **Literal colours in `site.css` (alpha.21 lint):** `vitops lint --strict` now fails on literal
+  colours. The 46 mockup colours in `src/site.css` (`#0f151e`, `#ff8a80`, `#fff`, …) are marked
+  `/* vitops-lint-ignore: mockup colour, map to a token */` so the build passes unchanged. Map each to
+  a palette or role token (`vp exec vitops docs tokens color`) and check the page visually, then drop
+  the marker. Two dead rules were removed with no visual change: the `.vt-band__icon` border (it read
+  an undefined `--tone-fill`, so it never drew) and the `font:` shorthand on the small pine badge (it
+  ended in `inherit`, which is invalid there, so it never applied). If either look was wanted, restore
+  it with `--tone-solid` and `font-weight: 600; font-size: 0.7rem; line-height: 1`.
+- **Web manifest:** `public/site.webmanifest` is a static file from November with
+  `display: "standalone"`, so the site stays installable. The toolkit's new default (`browser`) applies
+  only to a manifest it generates; delete the static file or change `display` if you want that.
+- **After the PR to `main` lands:**
+  - Make `main` the default branch.
+  - Delete the `dev` branch, the `DEV_D1_ID` / `VITOPS_DEV_D1_ID` secrets, and the
+    `vitops-ca-v2-dev` worker and its D1 database.
+  - Check that prod's `/robots.txt` allows indexing.
+
+French: `site.locales.fr` is on. The legal documents are generated in French (`/fr/confidentialite`,
+…), and the `<html lang>` follows the URL. There are no French marketing pages yet. A `/fr/<page>`
+with no translation serves the English text, marked `lang="en"`, with its canonical on the English URL,
+until a French translation is published (create it in the admin). The language switcher is not in the header yet: add `LanguageSwitcher` from
+`@getvitops/astro` once there are French pages to switch to. The generated French legal pages use
+`<LegalPage>`, not the site's own legal hero.
+
+## Marketing first, and the pricing tabs (2026-12-17)
+
+Where a page names both service lines, digital marketing now comes first, then managed software.
+The content edits are `scripts/apply-marketing-first.mjs` (run on stage on 2026-12-17; run it on
+production after the code deploy). The code half is the estimator, the dashboard figure, the
+position-based dot colours in `src/site.css` and `public/llms.txt`.
+
+**Pricing tabs are an HTML block until the toolkit can do this.** `/pricing` shows Packages, Websites
+and Software as tabs, with the marketing services below as "Add-on services". `vitops_tabs` panels
+take text only, so the plan cards can't be `vitops_pricing` blocks inside a tab. They are one HTML
+block in the hero section: a `<wc-tabs>` with the markup `<Pricing>` renders. To change a price or a
+feature, edit that HTML block in the admin (the `pricing-card` lists). Once the toolkit has a tabs
+block whose panels hold other blocks, rebuild the three panels with `vitops_pricing` blocks.
+
+**Website plan changes (same day).** Plus is $149 ($124 a month paid yearly, Growth upgrade +$110),
+with a strategy review every 3 months, priority response times, an accessibility review on every
+change and 4 small edits a month; Essentials leads with "A fast, modern, secure website". Content:
+`scripts/apply-plus-plan.mjs`, run **after** `apply-marketing-first.mjs` (it edits the tabs block). The
+estimator on this branch already prices Plus at $149.
+
+**Business Health Dashboard price (same day).** $200 a month on its own, included free when the rest
+of the monthly plan totals over $500 (was: included over $400, no price of its own). Content:
+`scripts/apply-dashboard-price.mjs` (every page that states the rule, and the pricing add-on card's
+tag). The estimator has a dashboard checkbox and the $500 threshold.
+
+**Production order:** after the stage → main deploy, run `apply-marketing-first.mjs`, then
+`apply-plus-plan.mjs`, then `apply-dashboard-price.mjs`, each with `--url=https://vitops.ca` and a
+production token (`--dry-run` first).
+
 ## Also for the developer (once, before the items below)
 
 1. Add `src/components/blocks/attrs.ts` (done in this repo) and deploy the renderers that use it. Each

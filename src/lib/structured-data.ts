@@ -4,7 +4,7 @@
 
 /** Service pages (path slug to schema.org Service name). */
 export const SERVICE_NAMES: Record<string, string> = {
-  'managed-software': 'Managed software',
+  'managed-software': 'Managed Software',
   'software-selection-setup': 'Business software selection and setup',
   'connected-software': 'Connected business software',
   'joining-and-leaving': 'Employee account onboarding and offboarding',
@@ -19,7 +19,7 @@ export const SERVICE_NAMES: Record<string, string> = {
   'software-productivity': 'Microsoft 365 and Google Workspace setup',
   'software-bookkeeping-payroll': 'Bookkeeping and payroll software setup',
   'software-job-tracking': 'Field service and job tracking software setup',
-  'digital-marketing': 'Digital marketing',
+  'digital-marketing': 'Digital Marketing',
   websites: 'Web design and website care',
   ads: 'Google and Meta ads management',
   'seo-ai-search': 'SEO and AI search optimization',
